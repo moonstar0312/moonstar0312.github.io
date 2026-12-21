@@ -15,7 +15,12 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} 홈">
-        <span class="brand-mark" aria-hidden="true">소</span>
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="20" height="20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M36.5 16.5a15.5 15.5 0 1 0 11 26.2A12.5 12.5 0 0 1 36.5 16.5Z" fill="#ffffff"/>
+            <path d="M44.5 14l1.5 4.2 4.2 1.5-4.2 1.5-1.5 4.2-1.5-4.2-4.2-1.5 4.2-1.5L44.5 14Z" fill="#fde68a"/>
+          </svg>
+        </span>
         <span class="brand-text">{{ site.title }}</span>
       </a>
       <nav class="site-nav" aria-label="주요 메뉴">
