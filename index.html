@@ -3,6 +3,8 @@ layout: default
 ---
 {% assign savings_posts = site.posts | where: "group", "savings" | sort: "priority" %}
 {% assign car_posts = site.posts | where: "group", "car" | sort: "priority" %}
+<p class="hero-kicker" style="margin: 18px 0 10px;">소다파파가 공유하는 공식자료로 확인한 다양한 생활정보</p>
+
 <section class="group-cards" aria-label="카테고리">
   <a class="group-card group-card-savings" href="{{ '/savings/' | relative_url }}">
     <span class="group-card-count">({{ savings_posts.size }})</span>
