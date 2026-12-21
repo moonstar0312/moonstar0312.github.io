@@ -1,11 +1,11 @@
-title: 생활 절약 노트
+title: 소다파파의 정보공유
 tagline: 생활 절약·지원금과 차량관리, 공식 자료로 확인한 생활 정보
 description: 정부 지원금·환급금·캐시백·세금 절약과 자동차 정비·관리 기준을 공식 안내를 확인해 쉽게 정리한 블로그입니다.
 url: "https://moonstar0312.github.io"
 baseurl: ""
 lang: ko-KR
 timezone: Asia/Seoul
-author: 생활 절약 노트
+author: 소다파파의 정보공유
 
 markdown: kramdown
 highlighter: rouge
