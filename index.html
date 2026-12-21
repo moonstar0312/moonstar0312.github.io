@@ -1,6 +1,8 @@
 ---
 layout: default
 ---
+{% assign savings_posts = site.posts | where: "group", "savings" | sort: "priority" %}
+{% assign car_posts = site.posts | where: "group", "car" | sort: "priority" %}
 <section class="hero">
   <p class="hero-kicker">공식 자료로 확인한 생활 정보</p>
   <h1 class="hero-title">{{ site.title }}</h1>
@@ -9,21 +11,21 @@ layout: default
 
 <section class="group-cards" aria-label="카테고리">
   <a class="group-card group-card-savings" href="{{ '/savings/' | relative_url }}">
-    <span class="group-card-count">10편</span>
+    <span class="group-card-count">({{ savings_posts.size }})</span>
     <h2>생활 절약·지원금</h2>
     <p>숨은 환급금, 카드포인트, 지원금, 캐시백, 연말정산 절약</p>
   </a>
   <a class="group-card group-card-car" href="{{ '/car/' | relative_url }}">
-    <span class="group-card-count">10편</span>
+    <span class="group-card-count">({{ car_posts.size }})</span>
     <h2>차량관리</h2>
     <p>소모품 교체주기, 오일·배터리·타이어·브레이크·월동준비</p>
   </a>
 </section>
 
 <div class="filter-bar" role="group" aria-label="카테고리 필터">
-  <button type="button" class="filter-btn is-active" data-filter="all">전체 20편</button>
-  <button type="button" class="filter-btn" data-filter="savings">생활 절약·지원금 10편</button>
-  <button type="button" class="filter-btn" data-filter="car">차량관리 10편</button>
+  <button type="button" class="filter-btn is-active" data-filter="all">전체 ({{ site.posts.size }})</button>
+  <button type="button" class="filter-btn" data-filter="savings">생활 절약·지원금 ({{ savings_posts.size }})</button>
+  <button type="button" class="filter-btn" data-filter="car">차량관리 ({{ car_posts.size }})</button>
 </div>
 
 <section class="post-section" data-group="savings" id="savings">
