@@ -24,6 +24,7 @@ layout: default
     <p class="post-meta">
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y년 %m월 %d일" }}</time>
       <span aria-hidden="true">·</span> 약 {{ page.content | strip_html | remove: " " | size | divided_by: 500 | plus: 1 }}분 읽기
+      <span aria-hidden="true">·</span> <span class="post-view" data-view-path="{{ page.url }}">조회 -</span>
     </p>
     {% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
   </header>

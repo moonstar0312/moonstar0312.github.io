@@ -30,6 +30,7 @@
         <span class="post-card-meta">
           <time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: "%Y.%m.%d" }}</time>
           <span aria-hidden="true">·</span> 약 {{ p.content | strip_html | remove: " " | size | divided_by: 500 | plus: 1 }}분 읽기
+          <span aria-hidden="true">·</span> <span class="post-view" data-view-path="{{ p.url }}">조회 -</span>
         </span>
       </div>
       <h3 class="post-card-title">{{ p.title }}</h3>

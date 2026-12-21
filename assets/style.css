@@ -248,6 +248,15 @@ main { padding: 22px 18px 48px; }
 .site-footer { border-top: 1px solid var(--line); background: #fff; padding: 22px 0 28px; color: var(--muted); font-size: .84rem; }
 .footer-nav { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 0 0 10px; }
 .footer-nav a { color: var(--muted); }
+.site-stats {
+  display: inline-flex; align-items: center; gap: 8px;
+  margin: 0 0 12px; padding: 6px 14px;
+  background: var(--bg); border: 1px solid var(--line); border-radius: 999px;
+  font-size: .82rem; color: var(--muted);
+}
+.site-stats strong { color: var(--text); font-weight: 700; }
+.site-stats-sep { opacity: .6; }
+.post-view { color: var(--muted); }
 .footer-note { margin: 0 0 10px; line-height: 1.65; }
 .copyright { margin: 0; color: #8b9895; }
 

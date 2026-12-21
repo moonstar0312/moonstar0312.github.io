@@ -46,10 +46,16 @@
         <a href="{{ '/privacy/' | relative_url }}">개인정보처리방침</a>
         <a href="{{ '/contact/' | relative_url }}">문의</a>
       </p>
+      <p class="site-stats" id="site-stats" aria-label="방문자 조회수">
+        <span>오늘 <strong id="views-today">-</strong></span>
+        <span class="site-stats-sep" aria-hidden="true">·</span>
+        <span>전체 <strong id="views-total">-</strong></span>
+      </p>
       <p class="footer-note">이 블로그의 글은 공개된 공식 안내를 바탕으로 정리한 일반 정보입니다. 제도·금액·일정은 변경될 수 있으므로 실제 신청·납부 전에는 반드시 해당 기관의 최신 공지와 본인 조건을 확인하세요.</p>
       <p class="copyright">© {{ site.time | date: "%Y" }} {{ site.title }}</p>
     </div>
   </footer>
+  <script data-goatcounter="https://moonstar0312.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
   <script src="{{ '/assets/main.js' | relative_url }}" defer></script>
 </body>
 </html>
