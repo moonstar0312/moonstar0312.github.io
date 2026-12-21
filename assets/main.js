@@ -192,6 +192,18 @@
     });
   }
 
+  // 본문 외부 링크(공식 사이트·지도 검색 등)는 새 창에서 열기
+  var contentLinks = document.querySelectorAll('.post-content a[href^="http"]');
+  contentLinks.forEach(function (a) {
+    try {
+      var linkUrl = new URL(a.getAttribute('href'), location.href);
+      if (linkUrl.hostname !== location.hostname) {
+        a.target = '_blank';
+        a.rel = 'noopener';
+      }
+    } catch (e) {}
+  });
+
   var viewNodes = document.querySelectorAll('[data-view-path]');
   viewNodes.forEach(function (el) {
     var rawPath = el.getAttribute('data-view-path') || '';
