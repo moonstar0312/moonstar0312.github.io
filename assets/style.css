@@ -532,3 +532,44 @@ main { padding: 22px 18px 48px; }
   text-decoration: none;
 }
 .post-content a.map-btn:hover { background: #ffd9ad; text-decoration: none; }
+
+/* 우측 고정 플로팅 뒤로가기 버튼 (게시글 본문) */
+.floating-back-btn {
+  position: fixed;
+  right: 20px;
+  bottom: max(24px, env(safe-area-inset-bottom));
+  z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 46px;
+  padding: 0 16px 0 12px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--brand);
+  color: #fff;
+  font-family: inherit;
+  font-size: .92rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(30, 58, 95, .28), 0 2px 6px rgba(15, 23, 42, .12);
+  transition: transform .12s ease, background .15s ease, box-shadow .15s ease;
+}
+.floating-back-btn:hover {
+  background: var(--brand-dark);
+  box-shadow: 0 8px 24px rgba(21, 42, 69, .36), 0 2px 6px rgba(15, 23, 42, .16);
+}
+.floating-back-btn:active {
+  transform: scale(.96);
+}
+@media (max-width: 719px) {
+  .floating-back-btn {
+    right: 14px;
+    bottom: max(18px, env(safe-area-inset-bottom));
+    min-height: 44px;
+    padding: 0 14px 0 10px;
+    font-size: .88rem;
+  }
+}

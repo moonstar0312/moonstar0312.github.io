@@ -240,6 +240,21 @@
     if (a.textContent && a.textContent.indexOf('📷') !== -1) a.classList.add('map-btn');
   });
 
+  // 우측 고정 플로팅 뒤로가기 버튼 (같은 사이트에서 왔으면 history.back, 직접 진입이면 카테고리 목록)
+  var floatingBackBtn = document.getElementById('floating-back-btn');
+  if (floatingBackBtn) {
+    floatingBackBtn.addEventListener('click', function () {
+      var fallback = floatingBackBtn.getAttribute('data-fallback-url') || '/';
+      try {
+        if (window.history.length > 1 && document.referrer && new URL(document.referrer).origin === window.location.origin) {
+          window.history.back();
+          return;
+        }
+      } catch (e) {}
+      window.location.href = fallback;
+    });
+  }
+
   var viewNodes = document.querySelectorAll('[data-view-path]');
   viewNodes.forEach(function (el) {
     var rawPath = el.getAttribute('data-view-path') || '';
