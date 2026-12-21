@@ -68,6 +68,10 @@ description: "국토교통부 자동차365 일반 기준과 제조사 설명서�
 모든 차에 5,000km가 정답은 아닙니다. 다만 도심 단거리 반복·정체·터보 엔진이라면 제조사 가혹 조건(5,000~7,500km 또는 6개월)과 일치할 수 있으니 내 주행 환경을 기준으로 판단하세요.
 
 **Q. 설명서는 어디서 보나요?**
-현대는 ownersmanual.hyundai.com, 기아는 ownersmanual.kia.com에서 차종·연식을 고르면 됩니다. 글로브박스의 종이 설명서도 같은 내용입니다.
+현대는 [ownersmanual.hyundai.com](https://ownersmanual.hyundai.com), 기아는 [ownersmanual.kia.com](https://ownersmanual.kia.com)에서 차종·연식을 고르면 됩니다. 글로브박스의 종이 설명서도 같은 내용입니다.
 
 > 근거: 국토교통부·한국교통안전공단 자동차365 '자동차 정비 주기 안내', 현대·기아 2026년형 웹 취급설명서 '정기 점검 주기'. 2026년 12월 기준입니다.
+
+### 공식 확인처
+
+[현대자동차](https://www.hyundai.com) · [기아](https://www.kia.com)

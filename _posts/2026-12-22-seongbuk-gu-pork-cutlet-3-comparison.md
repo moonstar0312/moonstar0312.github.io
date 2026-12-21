@@ -8,11 +8,11 @@ region_sido: 서울
 region_sigungu: 성북구
 description: "성북구의 옛날 경양식 돈까스집 3곳을 가격·주차·영업시간·대표 정식 기준으로 비교했습니다. 1994년 금왕돈까스, 1978년 온달왕돈까스, 현대백화점 미아점 정돈까지 담았습니다."
 ---
-성북구에는 푸근한 옛날 경양식 돈까스집이 여럿 있습니다. 두툼한 등심이 아니라 얇게 펴 튀긴 고기 위에 소스를 듬뿍 올린 '추억의 돈까스'를 파는 집들인데, 가격과 주차 조건이 서로 달라 취향에 맞게 고르면 좋습니다. 이 글에서는 성북동 **[금왕돈까스](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EA%B8%88%EC%99%95%EB%8F%88%EA%B9%8C%EC%8A%A4)**, 성신여대 **[온달왕돈까스](https://map.naver.com/p/search/%EC%98%A8%EB%8B%AC%EC%99%95%EB%8F%88%EA%B9%8C%EC%8A%A4%EC%B9%98%ED%82%A8%ED%98%B8%ED%94%84)**, 미아사거리 **[정돈](https://map.naver.com/p/search/%EC%A0%95%EB%8F%88%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90)**을 3대장으로 놓고 비교합니다.
+성북구에는 푸근한 옛날 경양식 돈까스집이 여럿 있습니다. 두툼한 등심이 아니라 얇게 펴 튀긴 고기 위에 소스를 듬뿍 올린 '추억의 돈까스'를 파는 집들인데, 가격과 주차 조건이 서로 달라 취향에 맞게 고르면 좋습니다. 이 글에서는 성북동 **[금왕돈까스](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EA%B8%88%EC%99%95%EB%8F%88%EA%B9%8C%EC%8A%A4) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EA%B8%88%EC%99%95%EB%8F%88%EA%B9%8C%EC%8A%A4)**, 성신여대 **[온달왕돈까스](https://map.naver.com/p/search/%EC%98%A8%EB%8B%AC%EC%99%95%EB%8F%88%EA%B9%8C%EC%8A%A4%EC%B9%98%ED%82%A8%ED%98%B8%ED%94%84) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%98%A8%EB%8B%AC%EC%99%95%EB%8F%88%EA%B9%8C%EC%8A%A4%EC%B9%98%ED%82%A8%ED%98%B8%ED%94%84)**, 미아사거리 **[정돈](https://map.naver.com/p/search/%EC%A0%95%EB%8F%88%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%A0%95%EB%8F%88%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90)**을 3대장으로 놓고 비교합니다.
 
 ## 성북구 돈까스 3대장 비교표
 
-| 항목 | [금왕돈까스](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EA%B8%88%EC%99%95%EB%8F%88%EA%B9%8C%EC%8A%A4) 본점 | [온달왕돈까스](https://map.naver.com/p/search/%EC%98%A8%EB%8B%AC%EC%99%95%EB%8F%88%EA%B9%8C%EC%8A%A4%EC%B9%98%ED%82%A8%ED%98%B8%ED%94%84)치킨호프 | [정돈](https://map.naver.com/p/search/%EC%A0%95%EB%8F%88%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) ([현대백화점 미아점](https://map.naver.com/p/search/%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) B1) |
+| 항목 | [금왕돈까스](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EA%B8%88%EC%99%95%EB%8F%88%EA%B9%8C%EC%8A%A4) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EA%B8%88%EC%99%95%EB%8F%88%EA%B9%8C%EC%8A%A4) 본점 | [온달왕돈까스](https://map.naver.com/p/search/%EC%98%A8%EB%8B%AC%EC%99%95%EB%8F%88%EA%B9%8C%EC%8A%A4%EC%B9%98%ED%82%A8%ED%98%B8%ED%94%84) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%98%A8%EB%8B%AC%EC%99%95%EB%8F%88%EA%B9%8C%EC%8A%A4%EC%B9%98%ED%82%A8%ED%98%B8%ED%94%84)치킨호프 | [정돈](https://map.naver.com/p/search/%EC%A0%95%EB%8F%88%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%A0%95%EB%8F%88%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) ([현대백화점 미아점](https://map.naver.com/p/search/%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) [📷 사진·메뉴](https://map.naver.com/p/search/%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) B1) |
 | --- | --- | --- | --- |
 | 위치 | 성북로 138 (성북동) | 동소문로20가길 38 (동선동1가) | 동소문로 315 현대백화점 미아점 B1 |
 | 가까운 역 | 한성대입구역 6번 출구(버스 1111·2112) | 성신여대입구역 1번 출구 도보 1분 | 길음역 10번 출구·미아사거리역 4번 출구 도보 7분 |
@@ -48,17 +48,17 @@ description: "성북구의 옛날 경양식 돈까스집 3곳을 가격·주차�
 
 ## 3. 정돈 — 현대백화점 미아점 푸드코트 돈카츠
 
-**주소**: 서울 성북구 동소문로 315 [현대백화점 미아점](https://map.naver.com/p/search/%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) B1
+**주소**: 서울 성북구 동소문로 315 [현대백화점 미아점](https://map.naver.com/p/search/%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) B1 [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/search/%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90)
 
 현대백화점 미아점 지하 1층 푸드코트의 돈카츠 매장입니다. 등심 돈카츠 16,000원으로, 백화점 쇼핑이나 아이 동반 외식과 함께 가기 좋습니다.
 
 - **시간**: 10:30~20:00 (백화점 영업시간 기준)
 - **주차**: 백화점 주차장 이용(최초 30분 무료, 1만원 이상 1시간·3만원 이상 2시간·5만원 이상 3시간 무료)
-- **팁**: 백화점 9층 식당가의 [사보텐](https://map.naver.com/p/search/%EC%82%AC%EB%B3%B4%ED%85%90%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90)(사보텐 정식 19,000원)과 함께 비교해 보면 선택지가 넓습니다
+- **팁**: 백화점 9층 식당가의 [사보텐](https://map.naver.com/p/search/%EC%82%AC%EB%B3%B4%ED%85%90%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90)(사보텐 정식 19,000원)과 함께 비교해 보면 선택지가 넓습니다 [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/search/%EC%82%AC%EB%B3%B4%ED%85%90%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90)
 
 ## 그 밖의 돈까스 선택지
 
-- **[이공김밥](https://map.naver.com/p/search/%EC%9D%B4%EA%B3%B5%EA%B9%80%EB%B0%A5%20%EC%95%88%EC%95%94%EB%B3%B8%EC%A0%90) 안암본점**: 등심돈가스 7,500원, 치즈돈가스 8,000원, 고구마돈가스 7,500원 — 김밥집에서 가볍게 먹는 가성비 돈가스
+- **[이공김밥](https://map.naver.com/p/search/%EC%9D%B4%EA%B3%B5%EA%B9%80%EB%B0%A5%20%EC%95%88%EC%95%94%EB%B3%B8%EC%A0%90) 안암본점**: 등심돈가스 7,500원, 치즈돈가스 8,000원, 고구마돈가스 7,500원 — 김밥집에서 가볍게 먹는 가성비 돈가스 [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/search/%EC%9D%B4%EA%B3%B5%EA%B9%80%EB%B0%A5%20%EC%95%88%EC%95%94%EB%B3%B8%EC%A0%90)
 - **사보텐 현대백화점 미아점**: 사보텐 정식 19,000원, 시그니처 카츠 17,000원, 카츠나베 14,500원 — 통카츠 전문 브랜드
 - **다이닝코드 기준 성북구 돈까스·우동 분류 식당**을 지도 앱에서 '성북구 돈까스'로 검색하면 동네별 선택지를 더 볼 수 있습니다
 
@@ -68,8 +68,8 @@ description: "성북구의 옛날 경양식 돈까스집 3곳을 가격·주차�
 | --- | --- |
 | 성북동 나들이·관광 겸 식사 | 금왕돈까스 |
 | 1만 원 이하 가성비·혼밥 | 온달왕돈까스 |
-| 아이와 쇼핑·주차 편의 | 정돈, [사보텐](https://map.naver.com/p/search/%EC%82%AC%EB%B3%B4%ED%85%90%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90)(현대백화점 미아점) |
-| 7,500원대 가볍게 | [이공김밥](https://map.naver.com/p/search/%EC%9D%B4%EA%B3%B5%EA%B9%80%EB%B0%A5%20%EC%95%88%EC%95%94%EB%B3%B8%EC%A0%90) 등심돈가스 |
+| 아이와 쇼핑·주차 편의 | 정돈, [사보텐](https://map.naver.com/p/search/%EC%82%AC%EB%B3%B4%ED%85%90%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%82%AC%EB%B3%B4%ED%85%90%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90)(현대백화점 미아점) |
+| 7,500원대 가볍게 | [이공김밥](https://map.naver.com/p/search/%EC%9D%B4%EA%B3%B5%EA%B9%80%EB%B0%A5%20%EC%95%88%EC%95%94%EB%B3%B8%EC%A0%90) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%9D%B4%EA%B3%B5%EA%B9%80%EB%B0%A5%20%EC%95%88%EC%95%94%EB%B3%B8%EC%A0%90) 등심돈가스 |
 
 ## 방문 전 체크리스트
 

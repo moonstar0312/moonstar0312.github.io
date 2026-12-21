@@ -192,7 +192,42 @@
     });
   }
 
-  // 본문 외부 링크(공식 사이트·지도 검색 등)는 새 창에서 열기
+  // 홈 상단 방문·읽음 위젯 (GoatCounter 실측값만 표시)
+  var wgToday = document.getElementById('wg-today');
+  var wgTotal = document.getElementById('wg-total');
+  var wgReads = document.getElementById('wg-reads');
+  if (wgTotal) {
+    fetchCount('TOTAL', '').then(function (val) { if (val !== null) wgTotal.textContent = val; });
+  }
+  if (wgToday) {
+    fetchCount('TOTAL', 'start=' + getKstToday()).then(function (val) { if (val !== null) wgToday.textContent = val; });
+  }
+  if (wgReads) {
+    var pathsEl = document.getElementById('post-paths');
+    if (pathsEl) {
+      try {
+        var postPaths = JSON.parse(pathsEl.textContent || '[]');
+        var readSum = 0, readOk = 0, pIdx = 0, CONC = 6;
+        var runBatch = function () {
+          if (!Array.isArray(postPaths) || pIdx >= postPaths.length) return Promise.resolve();
+          var batch = postPaths.slice(pIdx, pIdx + CONC);
+          pIdx += CONC;
+          return Promise.all(batch.map(function (p) {
+            return fetchCount(String(p).split('/').map(encodeURIComponent).join('/'), '');
+          })).then(function (vals) {
+            vals.forEach(function (v) { if (v !== null) { readOk++; readSum += parseInt(v, 10) || 0; } });
+            wgReads.textContent = readOk ? String(readSum) : '-';
+            return runBatch();
+          });
+        };
+        if (Array.isArray(postPaths) && postPaths.length) {
+          runBatch().then(function () { wgReads.textContent = readOk ? String(readSum) : '-'; });
+        }
+      } catch (e) {}
+    }
+  }
+
+  // 본문 외부 링크(공식 사이트·지도 검색 등)는 새 창에서 열기 + 지도 버튼 스타일
   var contentLinks = document.querySelectorAll('.post-content a[href^="http"]');
   contentLinks.forEach(function (a) {
     try {
@@ -202,6 +237,7 @@
         a.rel = 'noopener';
       }
     } catch (e) {}
+    if (a.textContent && a.textContent.indexOf('📷') !== -1) a.classList.add('map-btn');
   });
 
   var viewNodes = document.querySelectorAll('[data-view-path]');

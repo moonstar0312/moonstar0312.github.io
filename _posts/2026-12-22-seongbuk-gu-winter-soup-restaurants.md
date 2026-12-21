@@ -14,12 +14,12 @@ description: "영하권에 생각나는 성북구 국물·탕 맛집을 모았�
 
 | 식당 | 동네 | 국물 종류 | 대표 메뉴(가격) | 영업시간·휴무 | 주차 |
 | --- | --- | --- | --- | --- | --- |
-| [태조감자국](https://map.naver.com/p/search/%ED%83%9C%EC%A1%B0%EA%B0%90%EC%9E%90%EA%B5%AD%20%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80) | 동선동(성신여대) | 감자탕·뼈찜 | 전통 감자탕 좋~다 25,000원 · 최고다 30,000원 · 무진장 35,000원 | 매일 10:10~23:00(브레이크 15:00~16:30) | 없음 |
-| [동우설렁탕](https://map.naver.com/p/search/%EB%8F%99%EC%9A%B0%EC%84%A4%EB%A0%81%ED%83%95%20%EC%95%88%EC%95%94) 본점 | 안암동 | 설렁탕·수육 | 설렁탕 12,000원 · 접시수육 16,000원 | 10:00~21:00(일 휴무) | 매장 앞 가능 |
-| [성북동누룽지백숙](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EB%88%84%EB%A3%BD%EC%A7%80%EB%B0%B1%EC%88%99) | 성북동 | 닭백숙·누룽지죽 | 누룽지백숙 59,000원 · 들깨메밀수제비 13,000원 | 화~일 11:30~21:00(월 휴무) | 전용 주차장 |
-| [성북동면옥집](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%EB%A9%B4%EC%98%A5%EC%A7%91) | 성북동 | 왕갈비탕·만둣국 | 왕갈비탕 18,000원 · 사골만둣국 13,000원 | 매일 11:00~22:00 | 발렛 3,000원 |
-| [갈비명가이상](https://map.naver.com/p/search/%EA%B0%88%EB%B9%84%EB%AA%85%EA%B0%80%EC%9D%B4%EC%83%81%20%EA%B8%B8%EC%9D%8C%EC%8B%A0%EA%B4%80) 길음신관 | 하월곡동(길음역) | 갈비탕·양곰탕 | 갈비탕 20,000원 · 양곰탕 16,000원 | 매일 11:00~22:00 | 무료 발렛 |
-| [청계산뚝배기수제비](https://map.naver.com/p/search/%EC%B2%AD%EA%B3%84%EC%82%B0%EB%9A%9D%EB%B0%B0%EA%B8%B0%EC%88%98%EC%A0%9C%EB%B9%84%20%ED%98%84%EB%8C%80%EB%AF%B8%EC%95%84%EC%A0%90) | 미아점(현대백화점 9층) | 손수제비 | 멸치 손수제비 11,000원 · 백합 손수제비 13,000원 | 10:30~21:00 | 백화점 주차 |
+| [태조감자국](https://map.naver.com/p/search/%ED%83%9C%EC%A1%B0%EA%B0%90%EC%9E%90%EA%B5%AD%20%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80) [📷 사진·메뉴](https://map.naver.com/p/search/%ED%83%9C%EC%A1%B0%EA%B0%90%EC%9E%90%EA%B5%AD%20%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80) | 동선동(성신여대) | 감자탕·뼈찜 | 전통 감자탕 좋~다 25,000원 · 최고다 30,000원 · 무진장 35,000원 | 매일 10:10~23:00(브레이크 15:00~16:30) | 없음 |
+| [동우설렁탕](https://map.naver.com/p/search/%EB%8F%99%EC%9A%B0%EC%84%A4%EB%A0%81%ED%83%95%20%EC%95%88%EC%95%94) [📷 사진·메뉴](https://map.naver.com/p/search/%EB%8F%99%EC%9A%B0%EC%84%A4%EB%A0%81%ED%83%95%20%EC%95%88%EC%95%94) 본점 | 안암동 | 설렁탕·수육 | 설렁탕 12,000원 · 접시수육 16,000원 | 10:00~21:00(일 휴무) | 매장 앞 가능 |
+| [성북동누룽지백숙](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EB%88%84%EB%A3%BD%EC%A7%80%EB%B0%B1%EC%88%99) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EB%88%84%EB%A3%BD%EC%A7%80%EB%B0%B1%EC%88%99) | 성북동 | 닭백숙·누룽지죽 | 누룽지백숙 59,000원 · 들깨메밀수제비 13,000원 | 화~일 11:30~21:00(월 휴무) | 전용 주차장 |
+| [성북동면옥집](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%EB%A9%B4%EC%98%A5%EC%A7%91) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%EB%A9%B4%EC%98%A5%EC%A7%91) | 성북동 | 왕갈비탕·만둣국 | 왕갈비탕 18,000원 · 사골만둣국 13,000원 | 매일 11:00~22:00 | 발렛 3,000원 |
+| [갈비명가이상](https://map.naver.com/p/search/%EA%B0%88%EB%B9%84%EB%AA%85%EA%B0%80%EC%9D%B4%EC%83%81%20%EA%B8%B8%EC%9D%8C%EC%8B%A0%EA%B4%80) [📷 사진·메뉴](https://map.naver.com/p/search/%EA%B0%88%EB%B9%84%EB%AA%85%EA%B0%80%EC%9D%B4%EC%83%81%20%EA%B8%B8%EC%9D%8C%EC%8B%A0%EA%B4%80) 길음신관 | 하월곡동(길음역) | 갈비탕·양곰탕 | 갈비탕 20,000원 · 양곰탕 16,000원 | 매일 11:00~22:00 | 무료 발렛 |
+| [청계산뚝배기수제비](https://map.naver.com/p/search/%EC%B2%AD%EA%B3%84%EC%82%B0%EB%9A%9D%EB%B0%B0%EA%B8%B0%EC%88%98%EC%A0%9C%EB%B9%84%20%ED%98%84%EB%8C%80%EB%AF%B8%EC%95%84%EC%A0%90) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%B2%AD%EA%B3%84%EC%82%B0%EB%9A%9D%EB%B0%B0%EA%B8%B0%EC%88%98%EC%A0%9C%EB%B9%84%20%ED%98%84%EB%8C%80%EB%AF%B8%EC%95%84%EC%A0%90) | 미아점(현대백화점 9층) | 손수제비 | 멸치 손수제비 11,000원 · 백합 손수제비 13,000원 | 10:30~21:00 | 백화점 주차 |
 
 ## 감자탕: 태조감자국
 
@@ -53,9 +53,9 @@ description: "영하권에 생각나는 성북구 국물·탕 맛집을 모았�
 
 ## 수제비·국수 곁들임
 
-- **[청계산뚝배기수제비](https://map.naver.com/p/search/%EC%B2%AD%EA%B3%84%EC%82%B0%EB%9A%9D%EB%B0%B0%EA%B8%B0%EC%88%98%EC%A0%9C%EB%B9%84%20%ED%98%84%EB%8C%80%EB%AF%B8%EC%95%84%EC%A0%90)** ([현대백화점 미아점](https://map.naver.com/p/search/%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) 9층): 48시간 저온 숙성 반죽을 쓰는 수제비집. 멸치 손수제비 11,000원, 백합 손수제비 13,000원, 토장 손수제비 11,000원, 경기도식 사골우거지국 12,000원
-- **[한솔냉면](https://map.naver.com/p/search/%ED%95%9C%EC%86%94%EB%83%89%EB%A9%B4%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90)&돌장각** (현대백화점 미아점 B1): 한우육수진갈비탕 15,500원, 한솔 물냉면 11,500원
-- **[무아국수집](https://map.naver.com/p/search/%EB%AC%B4%EC%95%84%EA%B5%AD%EC%88%98%EC%A7%91%20%EC%95%88%EC%95%94)** (안암동 개운사길 18): 멸치국수 6,000원, 소고기국밥 7,500원, 보쌈정식 9,000원. 10:00~23:00 영업
+- **[청계산뚝배기수제비](https://map.naver.com/p/search/%EC%B2%AD%EA%B3%84%EC%82%B0%EB%9A%9D%EB%B0%B0%EA%B8%B0%EC%88%98%EC%A0%9C%EB%B9%84%20%ED%98%84%EB%8C%80%EB%AF%B8%EC%95%84%EC%A0%90) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%B2%AD%EA%B3%84%EC%82%B0%EB%9A%9D%EB%B0%B0%EA%B8%B0%EC%88%98%EC%A0%9C%EB%B9%84%20%ED%98%84%EB%8C%80%EB%AF%B8%EC%95%84%EC%A0%90)** ([현대백화점 미아점](https://map.naver.com/p/search/%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) [📷 사진·메뉴](https://map.naver.com/p/search/%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) 9층): 48시간 저온 숙성 반죽을 쓰는 수제비집. 멸치 손수제비 11,000원, 백합 손수제비 13,000원, 토장 손수제비 11,000원, 경기도식 사골우거지국 12,000원
+- **[한솔냉면](https://map.naver.com/p/search/%ED%95%9C%EC%86%94%EB%83%89%EB%A9%B4%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90)&돌장각** (현대백화점 미아점 B1): 한우육수진갈비탕 15,500원, 한솔 물냉면 11,500원 [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/search/%ED%95%9C%EC%86%94%EB%83%89%EB%A9%B4%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90)
+- **[무아국수집](https://map.naver.com/p/search/%EB%AC%B4%EC%95%84%EA%B5%AD%EC%88%98%EC%A7%91%20%EC%95%88%EC%95%94)** (안암동 개운사길 18): 멸치국수 6,000원, 소고기국밥 7,500원, 보쌈정식 9,000원. 10:00~23:00 영업 [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/search/%EB%AC%B4%EC%95%84%EA%B5%AD%EC%88%98%EC%A7%91%20%EC%95%88%EC%95%94)
 
 ## 상황별 추천
 
@@ -65,14 +65,14 @@ description: "영하권에 생각나는 성북구 국물·탕 맛집을 모았�
 | 혼자 깔끔한 설렁탕 | 동우설렁탕 (밥·면 무료 리필) |
 | 부모님·가족 보양식 | 성북동누룽지백숙, 성북동면옥집 |
 | 주차 편하게 갈비탕 | 갈비명가이상 길음신관 (무료 발렛) |
-| 쇼핑 겸 수제비·갈비탕 | [현대백화점 미아점](https://map.naver.com/p/search/%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) 9층·B1 |
+| 쇼핑 겸 수제비·갈비탕 | [현대백화점 미아점](https://map.naver.com/p/search/%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) [📷 사진·메뉴](https://map.naver.com/p/search/%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) 9층·B1 |
 
 ## 겨울 국물 맛집 방문 전 체크리스트
 
-- ☐ 월·일 휴무 확인([성북동누룽지백숙](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EB%88%84%EB%A3%BD%EC%A7%80%EB%B0%B1%EC%88%99) 월 휴무, [동우설렁탕](https://map.naver.com/p/search/%EB%8F%99%EC%9A%B0%EC%84%A4%EB%A0%81%ED%83%95%20%EC%95%88%EC%95%94) 일 휴무)
-- ☐ 브레이크타임([태조감자국](https://map.naver.com/p/search/%ED%83%9C%EC%A1%B0%EA%B0%90%EC%9E%90%EA%B5%AD%20%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80) 15:00~16:30) 확인
+- ☐ 월·일 휴무 확인([성북동누룽지백숙](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EB%88%84%EB%A3%BD%EC%A7%80%EB%B0%B1%EC%88%99) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EB%88%84%EB%A3%BD%EC%A7%80%EB%B0%B1%EC%88%99) 월 휴무, [동우설렁탕](https://map.naver.com/p/search/%EB%8F%99%EC%9A%B0%EC%84%A4%EB%A0%81%ED%83%95%20%EC%95%88%EC%95%94) [📷 사진·메뉴](https://map.naver.com/p/search/%EB%8F%99%EC%9A%B0%EC%84%A4%EB%A0%81%ED%83%95%20%EC%95%88%EC%95%94) 일 휴무)
+- ☐ 브레이크타임([태조감자국](https://map.naver.com/p/search/%ED%83%9C%EC%A1%B0%EA%B0%90%EC%9E%90%EA%B5%AD%20%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80) 15:00~16:30) 확인 [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/search/%ED%83%9C%EC%A1%B0%EA%B0%90%EC%9E%90%EA%B5%AD%20%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80)
 - ☐ 인원에 맞는 감자탕 사이즈 선택(좋~다 1~2인 / 최고다 2~3인 / 무진장 3~4인)
-- ☐ 주차 가능 여부(동우설렁탕·누룽지백숙·면옥집·[갈비명가이상](https://map.naver.com/p/search/%EA%B0%88%EB%B9%84%EB%AA%85%EA%B0%80%EC%9D%B4%EC%83%81%20%EA%B8%B8%EC%9D%8C%EC%8B%A0%EA%B4%80) 가능)
+- ☐ 주차 가능 여부(동우설렁탕·누룽지백숙·면옥집·[갈비명가이상](https://map.naver.com/p/search/%EA%B0%88%EB%B9%84%EB%AA%85%EA%B0%80%EC%9D%B4%EC%83%81%20%EA%B8%B8%EC%9D%8C%EC%8B%A0%EA%B4%80) 가능) [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/search/%EA%B0%88%EB%B9%84%EB%AA%85%EA%B0%80%EC%9D%B4%EC%83%81%20%EA%B8%B8%EC%9D%8C%EC%8B%A0%EA%B4%80)
 - ☐ 눈·빙판길에는 성북동 오르막길 대신 대중교통 고려
 
 ## 자주 묻는 질문
@@ -81,7 +81,7 @@ description: "영하권에 생각나는 성북구 국물·탕 맛집을 모았�
 동우설렁탕(설렁탕 12,000원), 무아국수집(멸치국수 6,000원·소고기국밥 7,500원)이 1인 식사에 편합니다. 태조감자국은 1~2인 사이즈(좋~다)가 있습니다.
 
 **Q. 예약이 필요한가요?**
-[성북동면옥집](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%EB%A9%B4%EC%98%A5%EC%A7%91)(6인 이상), 갈비명가이상(룸)은 예약이 가능합니다. 태조감자국·동우설렁탕은 예약 없이 방문합니다.
+[성북동면옥집](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%EB%A9%B4%EC%98%A5%EC%A7%91)(6인 이상), 갈비명가이상(룸)은 예약이 가능합니다. 태조감자국·동우설렁탕은 예약 없이 방문합니다. [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%EB%A9%B4%EC%98%A5%EC%A7%91)
 
 **Q. 주차하기 가장 편한 곳은 어디인가요?**
 갈비명가이상 길음신관(무료 발렛), 성북동누룽지백숙(전용 주차장), 성북동면옥집(발렛 3,000원)이 편합니다. 태조감자국은 주차장이 없습니다.

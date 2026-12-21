@@ -5,7 +5,15 @@ layout: default
 {% assign car_posts = site.posts | where: "group", "car" | sort: "priority" %}
 {% assign kids_posts = site.posts | where: "group", "kids" | sort: "priority" %}
 {% assign food_posts = site.posts | where: "group", "food" | sort: "priority" %}
-<p class="hero-kicker" style="margin: 18px 0 10px;">소다파파가 공유하는 공식자료로 확인한 다양한 생활정보</p>
+<div class="home-hero-top">
+  <p class="hero-kicker home-kicker">소다파파가 공유하는 공식자료로 확인한 다양한 생활정보</p>
+  <div class="visit-widget" id="visit-widget" aria-label="방문·읽음 통계">
+    <div class="visit-item"><span class="visit-label">오늘 방문</span><strong id="wg-today">-</strong></div>
+    <div class="visit-item"><span class="visit-label">총 방문</span><strong id="wg-total">-</strong></div>
+    <div class="visit-item"><span class="visit-label">총 게시글 읽음</span><strong id="wg-reads">-</strong></div>
+  </div>
+</div>
+<script type="application/json" id="post-paths">{{ site.posts | map: "url" | jsonify }}</script>
 
 <section class="home-price-box" aria-label="최저가 통합 검색">
   <div class="home-price-head">
