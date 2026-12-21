@@ -1,0 +1,53 @@
+---
+layout: default
+---
+<section class="hero">
+  <p class="hero-kicker">공식 자료로 확인한 생활 정보</p>
+  <h1 class="hero-title">{{ site.title }}</h1>
+  <p class="hero-desc">지원금·환급금·캐시백·세금 절약 정보와 자동차 정비·관리 기준을 우선순위 순으로 정리했습니다.</p>
+</section>
+
+<section class="group-cards" aria-label="카테고리">
+  <a class="group-card group-card-savings" href="{{ '/savings/' | relative_url }}">
+    <span class="group-card-count">10편</span>
+    <h2>생활 절약·지원금</h2>
+    <p>숨은 환급금, 카드포인트, 지원금, 캐시백, 연말정산 절약</p>
+  </a>
+  <a class="group-card group-card-car" href="{{ '/car/' | relative_url }}">
+    <span class="group-card-count">10편</span>
+    <h2>차량관리</h2>
+    <p>소모품 교체주기, 오일·배터리·타이어·브레이크·월동준비</p>
+  </a>
+</section>
+
+<div class="filter-bar" role="group" aria-label="카테고리 필터">
+  <button type="button" class="filter-btn is-active" data-filter="all">전체 20편</button>
+  <button type="button" class="filter-btn" data-filter="savings">생활 절약·지원금 10편</button>
+  <button type="button" class="filter-btn" data-filter="car">차량관리 10편</button>
+</div>
+
+<section class="post-section" data-group="savings" id="savings">
+  <div class="section-header">
+    <h2>생활 절약·지원금</h2>
+    <a class="section-link" href="{{ '/savings/' | relative_url }}">전체 보기 →</a>
+  </div>
+  <div class="post-grid">
+    {% assign savings_posts = site.posts | where: "group", "savings" | sort: "priority" %}
+    {% for post in savings_posts %}
+      {% include post-card.html post=post %}
+    {% endfor %}
+  </div>
+</section>
+
+<section class="post-section" data-group="car" id="car">
+  <div class="section-header">
+    <h2>차량관리</h2>
+    <a class="section-link" href="{{ '/car/' | relative_url }}">전체 보기 →</a>
+  </div>
+  <div class="post-grid">
+    {% assign car_posts = site.posts | where: "group", "car" | sort: "priority" %}
+    {% for post in car_posts %}
+      {% include post-card.html post=post %}
+    {% endfor %}
+  </div>
+</section>

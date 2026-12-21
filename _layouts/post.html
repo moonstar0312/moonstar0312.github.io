@@ -1,0 +1,58 @@
+---
+layout: default
+---
+{% if page.group == "savings" %}
+  {% assign group_url = '/savings/' %}
+  {% assign group_label = '생활 절약·지원금' %}
+{% else %}
+  {% assign group_url = '/car/' %}
+  {% assign group_label = '차량관리' %}
+{% endif %}
+<article class="post">
+  <header class="post-header">
+    <nav class="breadcrumb" aria-label="위치">
+      <a href="{{ '/' | relative_url }}">홈</a>
+      <span aria-hidden="true">›</span>
+      <a href="{{ group_url | relative_url }}">{{ group_label }}</a>
+      <span aria-hidden="true">›</span>
+      <span aria-current="page">{{ page.title | truncate: 30 }}</span>
+    </nav>
+    <div class="badges">
+      <span class="badge badge-cat badge-{{ page.group }}">{{ page.category }}</span>
+      {% if page.priority %}<span class="badge badge-priority">우선순위 {{ page.priority }}</span>{% endif %}
+    </div>
+    <h1>{{ page.title }}</h1>
+    <p class="post-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y년 %m월 %d일" }}</time>
+      <span aria-hidden="true">·</span> 약 {{ page.content | strip_html | remove: " " | size | divided_by: 500 | plus: 1 }}분 읽기
+    </p>
+    {% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
+  </header>
+
+  <nav id="toc" class="toc" aria-label="목차" hidden>
+    <strong class="toc-title">목차</strong>
+    <ol id="toc-list"></ol>
+  </nav>
+
+  <div class="post-content" id="post-content">
+    {{ content }}
+  </div>
+
+  <aside class="post-note">
+    <p><strong>확인 기준</strong> · 이 글은 2026년 12월 22일 공개된 공식 안내를 바탕으로 정리한 일반 정보입니다. 제도·금액·일정은 바뀔 수 있으니 실제 신청·납부 전에 공식 누리집의 최신 공지를 꼭 확인하세요.</p>
+  </aside>
+
+  <nav class="siblings" aria-label="같은 그룹의 다른 글">
+    <h2 class="siblings-title">{{ group_label }} 다른 글</h2>
+    <ol class="siblings-list">
+      {% assign siblings = site.posts | where: "group", page.group | sort: "priority" %}
+      {% for p in siblings %}
+      <li{% if p.url == page.url %} class="is-current" aria-current="page"{% endif %}>
+        <span class="siblings-num">{{ p.priority }}</span>
+        <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
+      </li>
+      {% endfor %}
+    </ol>
+    <p class="siblings-back"><a href="{{ group_url | relative_url }}">{{ group_label }} 전체 목록 보기 →</a></p>
+  </nav>
+</article>
