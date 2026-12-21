@@ -12,6 +12,8 @@
   --car-soft: #e8eefc;
   --kids: #0284c7;
   --kids-soft: #e0f2fe;
+  --food: #c2410c;
+  --food-soft: #ffedd5;
   --prio-bg: #fff4e0;
   --prio-text: #9a5b00;
   --radius: 14px;
@@ -155,6 +157,21 @@ main { padding: 22px 18px 48px; }
 .filter-btn:hover { text-decoration: none; border-color: var(--brand); color: var(--brand-dark); }
 .filter-btn.is-active { background: var(--brand); border-color: var(--brand); color: #fff; }
 
+/* 맛집 3단계 지역 필터 (시·도 → 군·구) */
+.sub-filter-bar { display: flex; gap: 7px; flex-wrap: wrap; margin: -4px 0 12px; }
+.sub-filter-bar[hidden] { display: none; }
+.sub-filter-bar-nested { margin: -2px 0 16px 12px; padding-left: 12px; border-left: 3px solid #fed7aa; }
+.sub-filter-btn {
+  display: inline-block; border: 1px solid #fed7aa; background: #fff7ed;
+  color: #9a3412; font: inherit; font-size: .84rem; font-weight: 700;
+  padding: 6px 12px; border-radius: 999px; cursor: pointer;
+}
+.sub-filter-btn:hover { border-color: #f97316; color: #c2410c; }
+.sub-filter-btn.is-active { background: #f97316; border-color: #f97316; color: #fff; }
+.sub-filter-bar-nested .sub-filter-btn { background: #fff; border-color: #e2e8e6; color: var(--muted); }
+.sub-filter-bar-nested .sub-filter-btn:hover { border-color: var(--brand); color: var(--brand-dark); }
+.sub-filter-bar-nested .sub-filter-btn.is-active { background: var(--brand); border-color: var(--brand); color: #fff; }
+
 /* Sections and cards */
 .post-section { margin-bottom: 30px; }
 .post-section[hidden] { display: none; }
@@ -184,6 +201,8 @@ main { padding: 22px 18px 48px; }
 .post-card-icon-savings { background: #e6f4f1; }
 .post-card-icon-car { background: #e8f0fe; }
 .post-card-icon-kids { background: #e0f2fe; }
+.post-card-icon-food { background: #ffedd5; }
+.post-card[hidden] { display: none; }
 .post-card-body { flex: 1 1 auto; min-width: 0; }
 .post-card-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
 .post-card-title { margin: 0 0 5px; font-size: 1.03rem; line-height: 1.42; letter-spacing: -.02em; color: var(--text); font-weight: 700; }
@@ -198,6 +217,12 @@ main { padding: 22px 18px 48px; }
 .badge-savings { background: var(--brand-soft); color: var(--brand-dark); }
 .badge-car { background: var(--car-soft); color: var(--car); }
 .badge-kids { background: var(--kids-soft); color: #0369a1; }
+.badge-food { background: var(--food-soft); color: var(--food); }
+.post-region {
+  display: inline-block; font-size: .72rem; font-weight: 700; line-height: 1.5;
+  padding: 1px 7px; border-radius: 6px; background: #fff7ed; color: #9a3412;
+  border: 1px solid #fed7aa;
+}
 
 /* Group page, breadcrumb */
 .group-header, .page-header { padding: 10px 0 14px; }

@@ -15,7 +15,13 @@ layout: default
   <a class="filter-btn{% if page.group_key == 'savings' %} is-active{% endif %}" href="{{ '/savings/' | relative_url }}">생활 절약·지원금</a>
   <a class="filter-btn{% if page.group_key == 'car' %} is-active{% endif %}" href="{{ '/car/' | relative_url }}">차량관리</a>
   <a class="filter-btn{% if page.group_key == 'kids' %} is-active{% endif %}" href="{{ '/kids/' | relative_url }}">육아정보</a>
+  <a class="filter-btn{% if page.group_key == 'food' %} is-active{% endif %}" href="{{ '/food/' | relative_url }}">맛집</a>
 </div>
+
+{% if page.group_key == 'food' %}
+<div class="sub-filter-bar" id="food-sido-bar" aria-label="시·도 선택" hidden></div>
+<div class="sub-filter-bar sub-filter-bar-nested" id="food-sigungu-bar" aria-label="군·구 선택" hidden></div>
+{% endif %}
 
 {% assign group_posts = site.posts | where: "group", page.group_key | sort: "priority" %}
 <div class="post-grid post-grid-list">

@@ -17,6 +17,123 @@
     });
   }
 
+  // 맛집 3단계 지역 필터: 시·도 → 군·구 (index.html / food.md 공통, 데이터 기반 자동 생성)
+  var sidoBar = document.getElementById('food-sido-bar');
+  var sigunguBar = document.getElementById('food-sigungu-bar');
+  if (sidoBar && sigunguBar) {
+    var scope = sidoBar.closest('.post-section') || document;
+    var regionCards = Array.prototype.slice.call(scope.querySelectorAll('.post-card[data-sido]'));
+    var sidoCounts = {};
+    var sigunguMap = {};
+    regionCards.forEach(function (card) {
+      var sido = card.getAttribute('data-sido') || '';
+      var sigungu = card.getAttribute('data-sigungu') || '';
+      if (!sido) return;
+      sidoCounts[sido] = (sidoCounts[sido] || 0) + 1;
+      if (sigungu) {
+        if (!sigunguMap[sido]) sigunguMap[sido] = {};
+        sigunguMap[sido][sigungu] = (sigunguMap[sido][sigungu] || 0) + 1;
+      }
+    });
+    var sidoNames = Object.keys(sidoCounts);
+    var regionState = { sido: null, sigungu: null };
+
+    var makeBtn = function (label, active, onClick) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'sub-filter-btn' + (active ? ' is-active' : '');
+      b.textContent = label;
+      b.addEventListener('click', onClick);
+      return b;
+    };
+
+    var applyRegionFilter = function () {
+      regionCards.forEach(function (card) {
+        var sido = card.getAttribute('data-sido');
+        var sigungu = card.getAttribute('data-sigungu');
+        var show = (!regionState.sido || sido === regionState.sido) &&
+          (!regionState.sigungu || sigungu === regionState.sigungu);
+        card.hidden = !show;
+      });
+    };
+
+    var renderSigungu = function (forceHidden) {
+      sigunguBar.innerHTML = '';
+      if (forceHidden || !regionState.sido) {
+        sigunguBar.hidden = true;
+        return;
+      }
+      var list = sigunguMap[regionState.sido] || {};
+      var names = Object.keys(list);
+      var total = sidoCounts[regionState.sido];
+      sigunguBar.appendChild(makeBtn('전체 (' + total + ')', regionState.sigungu === null, function () {
+        regionState.sigungu = null;
+        applyRegionFilter();
+        renderSigungu();
+      }));
+      names.forEach(function (name) {
+        sigunguBar.appendChild(makeBtn(name + ' (' + list[name] + ')', regionState.sigungu === name, function () {
+          regionState.sigungu = name;
+          applyRegionFilter();
+          renderSigungu();
+        }));
+      });
+      sigunguBar.hidden = false;
+    };
+
+    var renderSido = function () {
+      sidoBar.innerHTML = '';
+      sidoBar.appendChild(makeBtn('전체 (' + regionCards.length + ')', regionState.sido === null, function () {
+        regionState.sido = null;
+        regionState.sigungu = null;
+        applyRegionFilter();
+        renderSido();
+        renderSigungu();
+      }));
+      sidoNames.forEach(function (name) {
+        sidoBar.appendChild(makeBtn(name + ' (' + sidoCounts[name] + ')', regionState.sido === name, function () {
+          regionState.sido = name;
+          regionState.sigungu = null;
+          applyRegionFilter();
+          renderSido();
+          renderSigungu();
+        }));
+      });
+    };
+
+    var resetRegion = function () {
+      regionState.sido = null;
+      regionState.sigungu = null;
+      applyRegionFilter();
+      renderSido();
+      renderSigungu(true);
+    };
+
+    renderSido();
+
+    if (filterButtons.length) {
+      // 홈: '맛집' 필터를 눌렀을 때만 시·도 → 군·구 줄이 나타남
+      sidoBar.hidden = true;
+      sigunguBar.hidden = true;
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          if (btn.getAttribute('data-filter') === 'food') {
+            sidoBar.hidden = false;
+            if (regionState.sido) renderSigungu();
+          } else {
+            resetRegion();
+            sidoBar.hidden = true;
+            sigunguBar.hidden = true;
+          }
+        });
+      });
+    } else {
+      // /food/ 페이지: 시·도 줄을 바로 보여주고, 시·도를 고르면 군·구 줄이 펼쳐짐
+      sidoBar.hidden = false;
+      sigunguBar.hidden = true;
+    }
+  }
+
   // Build table of contents for post pages
   var toc = document.getElementById('toc');
   var tocList = document.getElementById('toc-list');

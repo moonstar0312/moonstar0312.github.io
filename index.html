@@ -4,6 +4,7 @@ layout: default
 {% assign savings_posts = site.posts | where: "group", "savings" | sort: "priority" %}
 {% assign car_posts = site.posts | where: "group", "car" | sort: "priority" %}
 {% assign kids_posts = site.posts | where: "group", "kids" | sort: "priority" %}
+{% assign food_posts = site.posts | where: "group", "food" | sort: "priority" %}
 <p class="hero-kicker" style="margin: 18px 0 10px;">소다파파가 공유하는 공식자료로 확인한 다양한 생활정보</p>
 
 <section class="home-price-box" aria-label="최저가 통합 검색">
@@ -29,6 +30,7 @@ layout: default
   <button type="button" class="filter-btn" data-filter="savings">생활 절약·지원금 ({{ savings_posts.size }})</button>
   <button type="button" class="filter-btn" data-filter="car">차량관리 ({{ car_posts.size }})</button>
   <button type="button" class="filter-btn" data-filter="kids">육아정보 ({{ kids_posts.size }})</button>
+  <button type="button" class="filter-btn" data-filter="food">맛집 ({{ food_posts.size }})</button>
 </div>
 
 <section class="post-section" data-group="savings" id="savings">
@@ -65,6 +67,21 @@ layout: default
   <div class="post-grid">
     {% assign kids_posts = site.posts | where: "group", "kids" | sort: "priority" %}
     {% for post in kids_posts %}
+      {% include post-card.html post=post %}
+    {% endfor %}
+  </div>
+</section>
+
+<section class="post-section" data-group="food" id="food">
+  <div class="section-header">
+    <h2>맛집</h2>
+    <a class="section-link" href="{{ '/food/' | relative_url }}">전체 보기 →</a>
+  </div>
+  <div class="sub-filter-bar" id="food-sido-bar" aria-label="시·도 선택" hidden></div>
+  <div class="sub-filter-bar sub-filter-bar-nested" id="food-sigungu-bar" aria-label="군·구 선택" hidden></div>
+  <div class="post-grid">
+    {% assign food_posts = site.posts | where: "group", "food" | sort: "priority" %}
+    {% for post in food_posts %}
       {% include post-card.html post=post %}
     {% endfor %}
   </div>
