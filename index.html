@@ -3,12 +3,6 @@ layout: default
 ---
 {% assign savings_posts = site.posts | where: "group", "savings" | sort: "priority" %}
 {% assign car_posts = site.posts | where: "group", "car" | sort: "priority" %}
-<section class="hero">
-  <p class="hero-kicker">공식 자료로 확인한 생활 정보</p>
-  <h1 class="hero-title">{{ site.title }}</h1>
-  <p class="hero-desc">지원금·환급금·캐시백·세금 절약 정보와 자동차 정비·관리 기준을 한곳에 정리했습니다.</p>
-</section>
-
 <section class="group-cards" aria-label="카테고리">
   <a class="group-card group-card-savings" href="{{ '/savings/' | relative_url }}">
     <span class="group-card-count">({{ savings_posts.size }})</span>
