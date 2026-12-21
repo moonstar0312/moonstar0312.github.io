@@ -14,6 +14,7 @@ layout: default
 <div class="filter-bar" role="group" aria-label="그룹 이동">
   <a class="filter-btn{% if page.group_key == 'savings' %} is-active{% endif %}" href="{{ '/savings/' | relative_url }}">생활 절약·지원금</a>
   <a class="filter-btn{% if page.group_key == 'car' %} is-active{% endif %}" href="{{ '/car/' | relative_url }}">차량관리</a>
+  <a class="filter-btn{% if page.group_key == 'kids' %} is-active{% endif %}" href="{{ '/kids/' | relative_url }}">육아정보</a>
 </div>
 
 {% assign group_posts = site.posts | where: "group", page.group_key | sort: "priority" %}

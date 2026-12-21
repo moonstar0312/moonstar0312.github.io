@@ -3,25 +3,32 @@ layout: default
 ---
 {% assign savings_posts = site.posts | where: "group", "savings" | sort: "priority" %}
 {% assign car_posts = site.posts | where: "group", "car" | sort: "priority" %}
+{% assign kids_posts = site.posts | where: "group", "kids" | sort: "priority" %}
 <p class="hero-kicker" style="margin: 18px 0 10px;">소다파파가 공유하는 공식자료로 확인한 다양한 생활정보</p>
 
-<section class="group-cards" aria-label="카테고리">
-  <a class="group-card group-card-savings" href="{{ '/savings/' | relative_url }}">
-    <span class="group-card-count">({{ savings_posts.size }})</span>
-    <h2>생활 절약·지원금</h2>
-    <p>숨은 환급금, 카드포인트, 지원금, 캐시백, 연말정산 절약</p>
-  </a>
-  <a class="group-card group-card-car" href="{{ '/car/' | relative_url }}">
-    <span class="group-card-count">({{ car_posts.size }})</span>
-    <h2>차량관리</h2>
-    <p>소모품 교체주기, 오일·배터리·타이어·브레이크·월동준비</p>
-  </a>
+<section class="home-price-box" aria-label="최저가 통합 검색">
+  <div class="home-price-head">
+    <h2 class="home-price-title">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="10.8" cy="10.8" r="6.4" stroke="#0f766e" stroke-width="2.2"/>
+        <path d="M15.6 15.6l4.3 4.3" stroke="#0f766e" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      최저가 통합 검색
+    </h2>
+    <p class="home-price-sub">상품명·모델명·상품코드를 입력하면 쇼핑몰별 최저가 비교와 체감가 계산기로 바로 이동합니다.</p>
+  </div>
+  <form class="home-price-form" action="{{ '/price/' | relative_url }}" method="get">
+    <label class="sr-only" for="home-price-q">상품명, 모델명, 상품코드 입력</label>
+    <input type="search" id="home-price-q" name="q" class="price-input" placeholder="상품명, 모델명 또는 상품코드 입력 (예: 에어팟 프로 2, NT950XGK)" required>
+    <button type="submit" class="price-submit">검색</button>
+  </form>
 </section>
 
 <div class="filter-bar" role="group" aria-label="카테고리 필터">
   <button type="button" class="filter-btn is-active" data-filter="all">전체 ({{ site.posts.size }})</button>
   <button type="button" class="filter-btn" data-filter="savings">생활 절약·지원금 ({{ savings_posts.size }})</button>
   <button type="button" class="filter-btn" data-filter="car">차량관리 ({{ car_posts.size }})</button>
+  <button type="button" class="filter-btn" data-filter="kids">육아정보 ({{ kids_posts.size }})</button>
 </div>
 
 <section class="post-section" data-group="savings" id="savings">
@@ -45,6 +52,19 @@ layout: default
   <div class="post-grid">
     {% assign car_posts = site.posts | where: "group", "car" | sort: "priority" %}
     {% for post in car_posts %}
+      {% include post-card.html post=post %}
+    {% endfor %}
+  </div>
+</section>
+
+<section class="post-section" data-group="kids" id="kids">
+  <div class="section-header">
+    <h2>육아정보</h2>
+    <a class="section-link" href="{{ '/kids/' | relative_url }}">전체 보기 →</a>
+  </div>
+  <div class="post-grid">
+    {% assign kids_posts = site.posts | where: "group", "kids" | sort: "priority" %}
+    {% for post in kids_posts %}
       {% include post-card.html post=post %}
     {% endfor %}
   </div>

@@ -10,6 +10,8 @@
   --brand-soft: #e6f4f1;
   --car: #1d4ed8;
   --car-soft: #e8eefc;
+  --kids: #0284c7;
+  --kids-soft: #e0f2fe;
   --prio-bg: #fff4e0;
   --prio-text: #9a5b00;
   --radius: 14px;
@@ -91,7 +93,8 @@ main { padding: 22px 18px 48px; }
 .hero-desc { margin: 0; color: var(--muted); font-size: .98rem; max-width: 640px; }
 
 .group-cards { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 20px 0 22px; }
-@media (min-width: 620px) { .group-cards { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 620px) { .group-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 900px) { .group-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .group-card {
   position: relative; display: block; padding: 18px 18px 16px;
   border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line);
@@ -109,6 +112,38 @@ main { padding: 22px 18px 48px; }
 .group-card-savings .group-card-count { background: var(--brand-soft); color: var(--brand-dark); }
 .group-card-car { border-top: 4px solid var(--car); }
 .group-card-car .group-card-count { background: var(--car-soft); color: var(--car); }
+.group-card-kids { border-top: 4px solid var(--kids); }
+.group-card-kids .group-card-count { background: var(--kids-soft); color: #0369a1; }
+
+/* Home price search box */
+.home-price-box {
+  margin: 4px 0 18px;
+  padding: 16px 16px 17px;
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, #ffffff 0%, #ecf8f5 100%);
+  border: 1px solid #cfe8e2;
+  box-shadow: var(--shadow);
+}
+.home-price-head { display: flex; flex-direction: column; gap: 4px; margin-bottom: 12px; }
+.home-price-title {
+  display: flex; align-items: center; gap: 7px;
+  margin: 0; font-size: 1.08rem; line-height: 1.3; letter-spacing: -.02em;
+}
+.home-price-title svg { flex: 0 0 auto; }
+.home-price-sub { margin: 0; color: var(--muted); font-size: .86rem; line-height: 1.5; }
+.home-price-form { display: flex; gap: 8px; flex-wrap: wrap; align-items: stretch; }
+.home-price-form .price-input {
+  flex: 1 1 150px; min-width: 0; min-height: 50px; padding: 13px 15px;
+  border: 1.5px solid #b9dcd4; border-radius: 12px;
+  font: inherit; font-size: 1rem; background: #fff; color: var(--text);
+}
+.home-price-form .price-input:focus { outline: none; border-color: var(--brand); box-shadow: 0 0 0 3px var(--brand-soft); }
+.home-price-form .price-submit {
+  flex: 0 0 auto; min-height: 50px; padding: 0 24px;
+  border: 0; border-radius: 12px; background: var(--brand); color: #fff;
+  font: inherit; font-weight: 700; font-size: .98rem; cursor: pointer;
+}
+.home-price-form .price-submit:hover { background: var(--brand-dark); }
 
 /* Filter bar */
 .filter-bar { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 18px; }
@@ -148,6 +183,7 @@ main { padding: 22px 18px 48px; }
 .post-card-icon svg { width: 28px; height: 28px; display: block; }
 .post-card-icon-savings { background: #e6f4f1; }
 .post-card-icon-car { background: #e8f0fe; }
+.post-card-icon-kids { background: #e0f2fe; }
 .post-card-body { flex: 1 1 auto; min-width: 0; }
 .post-card-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
 .post-card-title { margin: 0 0 5px; font-size: 1.03rem; line-height: 1.42; letter-spacing: -.02em; color: var(--text); font-weight: 700; }
@@ -161,6 +197,7 @@ main { padding: 22px 18px 48px; }
 .badge-priority { background: var(--prio-bg); color: var(--prio-text); }
 .badge-savings { background: var(--brand-soft); color: var(--brand-dark); }
 .badge-car { background: var(--car-soft); color: var(--car); }
+.badge-kids { background: var(--kids-soft); color: #0369a1; }
 
 /* Group page, breadcrumb */
 .group-header, .page-header { padding: 10px 0 14px; }
@@ -375,6 +412,13 @@ main { padding: 22px 18px 48px; }
   .group-card h2 { font-size: 1.32rem; margin-bottom: 8px; }
   .group-card p { font-size: .96rem; }
   .group-card-count { right: 22px; top: 22px; font-size: .84rem; padding: 4px 12px; }
+
+  .home-price-box { margin: 6px 0 22px; padding: 22px 26px 24px; border-radius: 18px; }
+  .home-price-head { margin-bottom: 14px; }
+  .home-price-title { font-size: 1.22rem; }
+  .home-price-sub { font-size: .95rem; }
+  .home-price-form .price-input { min-height: 54px; padding: 14px 18px; font-size: 1.04rem; }
+  .home-price-form .price-submit { min-height: 54px; padding: 0 32px; font-size: 1rem; }
 
   .filter-bar { margin-bottom: 26px; gap: 10px; }
   .filter-btn { padding: 10px 18px; font-size: .94rem; }

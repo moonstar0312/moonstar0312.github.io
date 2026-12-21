@@ -217,6 +217,13 @@ permalink: /price/
     });
     results.hidden = false;
     saveRecent(q);
+    try {
+      var pageUrl = new URL(window.location.href);
+      if (pageUrl.searchParams.get('q') !== q) {
+        pageUrl.searchParams.set('q', q);
+        window.history.replaceState(null, '', pageUrl.toString());
+      }
+    } catch (err) {}
   }
 
   form.addEventListener('submit', function (e) {
@@ -238,6 +245,16 @@ permalink: /price/
   });
 
   renderRecent();
+
+  // Opened with ?q=... (for example from the home search box): fill and search immediately
+  var initialQuery = '';
+  try {
+    initialQuery = (new URLSearchParams(window.location.search).get('q') || '').trim();
+  } catch (err) { initialQuery = ''; }
+  if (initialQuery) {
+    input.value = initialQuery;
+    runSearch(initialQuery);
+  }
 
   // Real effective price calculator
   var ids = ['calc-price', 'calc-ship', 'calc-coupon', 'calc-card-pct', 'calc-card-cap', 'calc-point'];
