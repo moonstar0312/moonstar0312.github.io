@@ -141,13 +141,13 @@ main { padding: 22px 18px 48px; }
 }
 .post-card-link:hover { text-decoration: none; }
 .post-card-icon {
-  flex: 0 0 54px; width: 54px; height: 54px; border-radius: 14px;
+  flex: 0 0 46px; width: 46px; height: 46px; border-radius: 12px;
   display: inline-flex; align-items: center; justify-content: center;
-  background: var(--brand-soft); color: var(--brand-dark);
+  background: var(--brand-soft);
 }
-.post-card-icon svg { width: 26px; height: 26px; }
-.post-card-icon-savings { background: var(--brand-soft); color: var(--brand-dark); }
-.post-card-icon-car { background: var(--car-soft); color: var(--car); }
+.post-card-icon svg { width: 28px; height: 28px; display: block; }
+.post-card-icon-savings { background: #e6f4f1; }
+.post-card-icon-car { background: #e8f0fe; }
 .post-card-body { flex: 1 1 auto; min-width: 0; }
 .post-card-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
 .post-card-title { margin: 0 0 5px; font-size: 1.03rem; line-height: 1.42; letter-spacing: -.02em; color: var(--text); font-weight: 700; }
@@ -303,12 +303,12 @@ main { padding: 22px 18px 48px; }
   .post-section { margin-bottom: 44px; }
   .section-header { margin-bottom: 16px; }
   .section-header h2 { font-size: 1.45rem; }
-  .post-grid { grid-template-columns: 1fr; gap: 14px; }
-  .post-card-link { padding: 20px 24px; gap: 22px; }
-  .post-card-icon { flex: 0 0 64px; width: 64px; height: 64px; border-radius: 16px; }
+  .post-grid { grid-template-columns: 1fr; gap: 12px; }
+  .post-card-link { padding: 16px 22px; gap: 18px; }
+  .post-card-icon { flex: 0 0 50px; width: 50px; height: 50px; border-radius: 14px; }
   .post-card-icon svg { width: 30px; height: 30px; }
-  .post-card-title { font-size: 1.12rem; }
-  .post-card-desc { font-size: .92rem; -webkit-line-clamp: 2; }
+  .post-card-title { font-size: 1.08rem; }
+  .post-card-desc { font-size: .9rem; -webkit-line-clamp: 1; }
 
   /* Reading width comfort for articles & info pages */
   .post, .page { max-width: 820px; margin: 0 auto; }
