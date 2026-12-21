@@ -2,7 +2,6 @@
 <article class="post-card">
   <a class="post-card-link" href="{{ p.url | relative_url }}">
     <div class="post-card-top">
-      {% if p.priority %}<span class="badge badge-priority">우선순위 {{ p.priority }}</span>{% endif %}
       <span class="badge badge-cat badge-{{ p.group }}">{{ p.category }}</span>
     </div>
     <h3 class="post-card-title">{{ p.title }}</h3>
