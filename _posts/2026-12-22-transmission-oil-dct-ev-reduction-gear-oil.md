@@ -64,4 +64,4 @@ description: "현대·기아·제네시스 자동변속기 오일은 통상 조�
 
 ### 공식 확인처
 
-[현대자동차](https://www.hyundai.com) · [기아](https://www.kia.com)
+[현대자동차 정비 예약(블루핸즈·하이테크센터)](https://www.hyundai.com/kr/ko/service-membership/service-network/service-reservation-search.html) · [기아 Auto Q 검색·예약](https://members.kia.com/kr/view/qnet/asn_prct/qnet_asn_prct_index.do)

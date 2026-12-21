@@ -30,7 +30,7 @@ description: "2026년 에너지바우처 신청은 12월 31일 마감입니다. 
 
 ## 신청 방법
 
-- 주민등록상 거주지 **읍·면·동 행정복지센터**를 방문하거나 **복지로([bokjiro.go.kr](https://www.bokjiro.go.kr))** 온라인으로 신청합니다.
+- 주민등록상 거주지 **읍·면·동 행정복지센터**를 방문하거나 **복지로([2026년 에너지바우처 신청 안내](https://www.bokjiro.go.kr/ssis-tbu/cms/pc/customer/notice/1309896_1141.html))** 온라인으로 신청합니다.
 - 신규 신청기간은 2026년 6월 15일~12월 31일입니다. 2025년 수급자 중 자격 변동이 없는 세대는 자동 등록되므로, 변동 여부를 행정복지센터나 에너지바우처 통합상담센터(1600-3190)에서 확인하세요.
 
 ## 사용기간과 방법
@@ -71,4 +71,4 @@ description: "2026년 에너지바우처 신청은 12월 31일 마감입니다. 
 
 ### 공식 확인처
 
-[에너지바우처](https://www.energyv.or.kr) · [복지로](https://www.bokjiro.go.kr)
+[에너지바우처 신청안내](https://www.energyv.or.kr/info/apl_info.do) · [복지로 2026년 에너지바우처 신청 안내](https://www.bokjiro.go.kr/ssis-tbu/cms/pc/customer/notice/1309896_1141.html)

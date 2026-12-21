@@ -10,16 +10,17 @@ description: "길음역·미아사거리에서 가족 외식하기 좋은 식당
 ---
 길음역과 미아사거리 사이에는 부모님 모시고 가기 좋은 갈비집과 백화점 식당가가 함께 있습니다. 가족 모임에서 가장 신경 쓰이는 건 **룸(개별석), 주차, 아이 의자** 세 가지인데, 이 글에서는 그 조건을 기준으로 길음역·미아사거리 일대 식당을 골랐습니다.
 
-## 길음역·미아사거리 가족 외식 한눈에 보기
+## 길음역·미아사거리 가족 외식 한눈에 보기 <span class="table-hint">(가게 이름 클릭하면 소개글로 내려갑니다)</span>
 
 | 장소 | 위치 | 성격 | 대표 메뉴(가격) | 룸·주차·아이 |
 | --- | --- | --- | --- | --- |
-| [갈비명가이상](https://map.naver.com/p/search/%EA%B0%88%EB%B9%84%EB%AA%85%EA%B0%80%EC%9D%B4%EC%83%81%20%EA%B8%B8%EC%9D%8C%EC%8B%A0%EA%B4%80) [📷 사진·메뉴](https://map.naver.com/p/search/%EA%B0%88%EB%B9%84%EB%AA%85%EA%B0%80%EC%9D%B4%EC%83%81%20%EA%B8%B8%EC%9D%8C%EC%8B%A0%EA%B4%80) 길음신관 | 정릉로 395 (길음역 10번 출구 60m) | 소갈비·갈비탕 | 갈비탕 20,000원 · 눈꽃양념갈비 2대 52,000원 · 한우뚝배기불고기 17,000원 | 개별 룸(4~20인)·무료 발렛·유아의자 |
-| [현대백화점 미아점](https://map.naver.com/p/search/%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) [📷 사진·메뉴](https://map.naver.com/p/search/%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) 9층 식당가 | 동소문로 315 (미아사거리역 4번 출구 490m) | 한식·중식·일식·양식 | 전주비빔밥 14,000원 · [사보텐](https://map.naver.com/p/search/%EC%82%AC%EB%B3%B4%ED%85%90%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%82%AC%EB%B3%B4%ED%85%90%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) 정식 19,000원 · [매드포갈릭](https://map.naver.com/p/search/%EB%A7%A4%EB%93%9C%ED%8F%AC%EA%B0%88%EB%A6%AD%20%ED%98%84%EB%8C%80%EB%AF%B8%EC%95%84%EC%A0%90) [📷 사진·메뉴](https://map.naver.com/p/search/%EB%A7%A4%EB%93%9C%ED%8F%AC%EA%B0%88%EB%A6%AD%20%ED%98%84%EB%8C%80%EB%AF%B8%EC%95%84%EC%A0%90) 파스타 26,800원~ | 백화점 주차(최초 30분 무료)·유아의자 |
-| 현대백화점 미아점 8층 | 〃 | 스테이크·샐러드바 | [빕스](https://map.naver.com/p/search/%EB%B9%95%EC%8A%A4%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) [📷 사진·메뉴](https://map.naver.com/p/search/%EB%B9%95%EC%8A%A4%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) 성인 런치 샐러드바 39,700원 · 주말·디너 49,700원 | 백화점 주차 |
-| 현대백화점 미아점 B1 푸드코트 | 〃 | 캐주얼 한식·중식·분식 | 한솔 물냉면 11,500원 · 갈비탕 15,500원 · [담솥](https://map.naver.com/p/search/%EB%8B%B4%EC%86%A5%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) [📷 사진·메뉴](https://map.naver.com/p/search/%EB%8B%B4%EC%86%A5%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) 전복 솥밥 16,000원 | 아이와 빠르게 식사하기 좋음 |
+| [갈비명가이상 길음신관](#store-1) | 정릉로 395 (길음역 10번 출구 60m) | 소갈비·갈비탕 | 갈비탕 20,000원 · 눈꽃양념갈비 2대 52,000원 · 한우뚝배기불고기 17,000원 | 개별 룸(4~20인)·무료 발렛·유아의자 |
+| [현대백화점 미아점 9층 식당가](#store-2) | 동소문로 315 (미아사거리역 4번 출구 490m) | 한식·중식·일식·양식 | 전주비빔밥 14,000원 · [사보텐](https://map.naver.com/p/search/%EC%82%AC%EB%B3%B4%ED%85%90%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) 정식 19,000원 · [매드포갈릭](https://map.naver.com/p/search/%EB%A7%A4%EB%93%9C%ED%8F%AC%EA%B0%88%EB%A6%AD%20%ED%98%84%EB%8C%80%EB%AF%B8%EC%95%84%EC%A0%90) 파스타 26,800원~ | 백화점 주차(최초 30분 무료)·유아의자 |
+| 현대백화점 미아점 8층 | 〃 | 스테이크·샐러드바 | [빕스](https://map.naver.com/p/search/%EB%B9%95%EC%8A%A4%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) 성인 런치 샐러드바 39,700원 · 주말·디너 49,700원 | 백화점 주차 |
+| 현대백화점 미아점 B1 푸드코트 | 〃 | 캐주얼 한식·중식·분식 | 한솔 물냉면 11,500원 · 갈비탕 15,500원 · [담솥](https://map.naver.com/p/search/%EB%8B%B4%EC%86%A5%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) 전복 솥밥 16,000원 | 아이와 빠르게 식사하기 좋음 |
 
 ## 갈비명가이상 길음신관 — 룸·주차·갈비 한 번에
+{: #store-1}
 
 **주소**: 서울 성북구 정릉로 395 (하월곡동) / **문의**: 0507-1410-8004
 
@@ -32,6 +33,7 @@ description: "길음역·미아사거리에서 가족 외식하기 좋은 식당
 - **예약**: 네이버 예약 가능. 주말·저녁은 손님이 많아 미리 예약하는 것이 좋습니다
 
 ## 현대백화점 미아점 — 9층 식당가
+{: #store-2}
 
 **주소**: 서울 성북구 동소문로 315 (길음역 10번 출구 530m / 미아사거리역 4번 출구 490m)
 
@@ -39,14 +41,14 @@ description: "길음역·미아사거리에서 가족 외식하기 좋은 식당
 
 | 식당 | 업종 | 대표 메뉴(가격) |
 | --- | --- | --- |
-| [고향전주비빔밥](https://map.naver.com/p/search/%EA%B3%A0%ED%96%A5%EC%A0%84%EC%A3%BC%EB%B9%84%EB%B9%94%EB%B0%A5%20%ED%98%84%EB%8C%80%EB%AF%B8%EC%95%84%EC%A0%90) [📷 사진·메뉴](https://map.naver.com/p/search/%EA%B3%A0%ED%96%A5%EC%A0%84%EC%A3%BC%EB%B9%84%EB%B9%94%EB%B0%A5%20%ED%98%84%EB%8C%80%EB%AF%B8%EC%95%84%EC%A0%90) | 한식 | 전주비빔밥 14,000원 · 육회돌솥비빔밥 17,000원 |
-| [솔솥](https://map.naver.com/p/search/%EC%86%94%EC%86%A5%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%86%94%EC%86%A5%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) | 솥밥 | 전복 솥밥 17,000원 · 장어 솥밥 25,000원 |
-| [청계산뚝배기수제비](https://map.naver.com/p/search/%EC%B2%AD%EA%B3%84%EC%82%B0%EB%9A%9D%EB%B0%B0%EA%B8%B0%EC%88%98%EC%A0%9C%EB%B9%84%20%ED%98%84%EB%8C%80%EB%AF%B8%EC%95%84%EC%A0%90) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%B2%AD%EA%B3%84%EC%82%B0%EB%9A%9D%EB%B0%B0%EA%B8%B0%EC%88%98%EC%A0%9C%EB%B9%84%20%ED%98%84%EB%8C%80%EB%AF%B8%EC%95%84%EC%A0%90) | 수제비 | 멸치 손수제비 11,000원 · 백합 손수제비 13,000원 |
-| [해빔](https://map.naver.com/p/search/%ED%95%B4%EB%B9%94%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) [📷 사진·메뉴](https://map.naver.com/p/search/%ED%95%B4%EB%B9%94%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) | 해초 비빔밥 | 장어해초비빔밥 18,000원 · 멍게해초비빔밥 13,000원 |
-| [딤타오](https://map.naver.com/p/search/%EB%94%A4%ED%83%80%EC%98%A4%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) [📷 사진·메뉴](https://map.naver.com/p/search/%EB%94%A4%ED%83%80%EC%98%A4%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) | 딤섬 | 하가우 9,500원 · 소룡포 7,200원 |
-| [차이797](https://map.naver.com/p/search/%EC%B0%A8%EC%9D%B4797%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%B0%A8%EC%9D%B4797%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) | 중식 | 고기짬뽕 12,500원 · 삼선유니짜장 15,900원 |
+| [고향전주비빔밥](https://map.naver.com/p/search/%EA%B3%A0%ED%96%A5%EC%A0%84%EC%A3%BC%EB%B9%84%EB%B9%94%EB%B0%A5%20%ED%98%84%EB%8C%80%EB%AF%B8%EC%95%84%EC%A0%90) | 한식 | 전주비빔밥 14,000원 · 육회돌솥비빔밥 17,000원 |
+| [솔솥](https://map.naver.com/p/search/%EC%86%94%EC%86%A5%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) | 솥밥 | 전복 솥밥 17,000원 · 장어 솥밥 25,000원 |
+| [청계산뚝배기수제비](https://map.naver.com/p/search/%EC%B2%AD%EA%B3%84%EC%82%B0%EB%9A%9D%EB%B0%B0%EA%B8%B0%EC%88%98%EC%A0%9C%EB%B9%84%20%ED%98%84%EB%8C%80%EB%AF%B8%EC%95%84%EC%A0%90) | 수제비 | 멸치 손수제비 11,000원 · 백합 손수제비 13,000원 |
+| [해빔](https://map.naver.com/p/search/%ED%95%B4%EB%B9%94%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) | 해초 비빔밥 | 장어해초비빔밥 18,000원 · 멍게해초비빔밥 13,000원 |
+| [딤타오](https://map.naver.com/p/search/%EB%94%A4%ED%83%80%EC%98%A4%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) | 딤섬 | 하가우 9,500원 · 소룡포 7,200원 |
+| [차이797](https://map.naver.com/p/search/%EC%B0%A8%EC%9D%B4797%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) | 중식 | 고기짬뽕 12,500원 · 삼선유니짜장 15,900원 |
 | 사보텐 | 돈카츠 | 사보텐 정식 19,000원 · 카츠나베 14,500원 |
-| [스시로](https://map.naver.com/p/search/%EC%8A%A4%EC%8B%9C%EB%A1%9C%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%8A%A4%EC%8B%9C%EB%A1%9C%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) | 회전초밥 | 접시당 2,200원부터 |
+| [스시로](https://map.naver.com/p/search/%EC%8A%A4%EC%8B%9C%EB%A1%9C%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) | 회전초밥 | 접시당 2,200원부터 |
 | 매드포갈릭 | 이탈리안 | 갈릭 립아이 스테이크 62,000원 · 갈릭페뇨 파스타 26,800원 |
 
 - **8층 [빕스](https://map.naver.com/p/search/%EB%B9%95%EC%8A%A4%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90)**: 10:30~22:00(라스트오더 20:30), 성인 런치 샐러드바 39,700원, 주말·디너 샐러드바 49,700원, 미취학 9,100원·취학 17,700원 [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/search/%EB%B9%95%EC%8A%A4%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90)

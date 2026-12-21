@@ -77,4 +77,4 @@ description: "2026~2027 겨울 서울·경기 눈썰매장 개장일과 요금, 
 
 ### 공식 확인처
 
-[서울특별시](https://www.seoul.go.kr) · [경기도](https://www.gg.go.kr) · [기상청](https://www.kma.go.kr)
+[서울시 미래한강본부 한강공원 눈썰매장](https://hangang.seoul.go.kr/www/contents/757.do?mid=506) · [서울시 신나는 서울의 겨울](https://www.seoul.go.kr/story/skate/pc.html) · [경기도 2026 겨울축제 모음집](https://www.gg.go.kr/bbs/boardView.do?bIdx=280421724&bsIdx=838&menuId=1534) · [기상청 날씨누리](https://www.weather.go.kr/w/index.do)

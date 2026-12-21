@@ -65,4 +65,4 @@ description: "본격 한파 전에 챙길 월동 준비를 국토교통부·행�
 
 ### 공식 확인처
 
-[자동차365](https://www.car365.go.kr) · [한국교통안전공단](https://www.kotsa.or.kr) · [자동차관리정보포털](https://www.car.go.kr)
+[자동차365 정비 주기·부품정보](https://www.car365.go.kr/ccpt/carlife/operate/carImprmnView.do) · [자동차365 통합이력조회](https://www.car365.go.kr/ccpt/schdcar/unityhstry/utztnView.do) · [한국교통안전공단 자동차검사 예약(사이버검사소)](https://www.cyberts.kr/main.do) · [자동차리콜센터 리콜대상확인](https://car.go.kr/ri/recall/list.do)

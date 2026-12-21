@@ -73,4 +73,4 @@ description: "잠실 롯데월드 안에서 겨울 실내 나들이로 인기 �
 
 ### 공식 확인처
 
-[키자니아 서울](https://www.kidzania.co.kr) · [롯데월드](https://www.lotteworld.com)
+[키자니아 서울 입장요금·예매안내](https://www.kidzania.co.kr/experience_guide/charge_guide.do) · [키자니아 서울 방문 가이드](https://www.kidzania.co.kr/company/visit_guide.do) · [롯데월드 어드벤처](https://adventure.lotteworld.com/)

@@ -74,4 +74,4 @@ description: "국토교통부 자동차365 일반 기준과 제조사 설명서�
 
 ### 공식 확인처
 
-[현대자동차](https://www.hyundai.com) · [기아](https://www.kia.com)
+[현대자동차 정비 예약(블루핸즈·하이테크센터)](https://www.hyundai.com/kr/ko/service-membership/service-network/service-reservation-search.html) · [기아 Auto Q 검색·예약](https://members.kia.com/kr/view/qnet/asn_prct/qnet_asn_prct_index.do) · [자동차365 정비 주기·부품정보](https://www.car365.go.kr/ccpt/carlife/operate/carImprmnView.do) · [자동차365 통합이력조회](https://www.car365.go.kr/ccpt/schdcar/unityhstry/utztnView.do)

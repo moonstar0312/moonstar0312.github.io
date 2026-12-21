@@ -87,4 +87,4 @@ description: "날씨와 상관없이 겨울 내내 탈 수 있는 서울·경기
 
 ### 공식 확인처
 
-[서울특별시](https://www.seoul.go.kr) · [롯데월드](https://www.lotteworld.com)
+[서울시 신나는 서울의 겨울(서울광장 스케이트장)](https://www.seoul.go.kr/story/skate/pc.html) · [롯데월드 아이스링크 이용안내](https://adventure.lotteworld.com/icerink) · [태릉국제스케이트장 이용안내](https://icerink.sports.or.kr/user/userGuide/guide/guide01/list.do) · [목동아이스링크](https://www.mdicerink.com/mdicerink/index.html) · [고양 얼음마루 이용안내](https://spart.gys.or.kr/group02/page01_01.php)

@@ -70,4 +70,4 @@ description: "휠 얼라인먼트는 2만 km 또는 연 1회 점검을 권장하
 
 ### 공식 확인처
 
-[자동차365](https://www.car365.go.kr) · [한국교통안전공단](https://www.kotsa.or.kr)
+[자동차365 정비 주기·부품정보](https://www.car365.go.kr/ccpt/carlife/operate/carImprmnView.do) · [한국교통안전공단 자동차검사 예약(사이버검사소)](https://www.cyberts.kr/main.do)

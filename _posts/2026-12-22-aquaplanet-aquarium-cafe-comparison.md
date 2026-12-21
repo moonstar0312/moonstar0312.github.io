@@ -74,4 +74,4 @@ description: "겨울 실내 나들이로 인기 있는 수도권 대형 수족�
 
 ### 공식 확인처
 
-[아쿠아플라넷](https://www.aquaplanet.co.kr) · [롯데월드](https://www.lotteworld.com)
+[아쿠아플라넷 일산](https://www.aquaplanet.co.kr/ilsan/index.do) · [아쿠아플라넷 광교](https://www.aquaplanet.co.kr/gwanggyo/index.do) · [아쿠아플라넷 광교 이용요금](https://www.aquaplanet.co.kr/gwanggyo/information/use_price.do) · [롯데월드 아쿠아리움](https://aquarium.lotteworld.com/)

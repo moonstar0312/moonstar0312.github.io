@@ -10,7 +10,7 @@ description: "cardpoint.or.kr에서 카드포인트를 1포인트=1원으로 현
 
 ## 1. 카드포인트 통합조회·현금화
 
-여신금융협회 **카드포인트 통합조회([cardpoint.or.kr](https://www.cardpoint.or.kr))** 또는 어카운트인포 앱에서 카드사별 잔여 포인트와 소멸 예정 포인트를 한 번에 봅니다.
+여신금융협회 **카드포인트 통합조회([cardpoint.or.kr 통합조회·계좌입금](https://www.cardpoint.or.kr/page/point/ci))** 또는 어카운트인포 앱에서 카드사별 잔여 포인트와 소멸 예정 포인트를 한 번에 봅니다.
 
 | 구분 | 내용 |
 | --- | --- |
@@ -27,13 +27,13 @@ description: "cardpoint.or.kr에서 카드포인트를 1포인트=1원으로 현
 
 ## 2. 잠자는 계좌·휴면예금
 
-- **어카운트인포([payinfo.or.kr](https://www.payinfo.or.kr)·앱)**: 1년 이상 거래가 없고 잔고가 100만원 이하인 계좌를 조회해 바로 해지·잔액 이전할 수 있습니다(해지·이체는 영업일 09:00~22:00, 증권계좌 09:00~16:00). 해지는 즉시 처리되고 되돌리기 어려우니 자동이체가 걸린 계좌인지 먼저 확인하세요.
-- **휴면예금 찾아줌([kinfa.or.kr](https://www.kinfa.or.kr)·서민금융 잇다 앱)**: 금융회사가 서민금융진흥원에 출연한 휴면예금·휴면보험금 등을 조회하고 지급 신청합니다. 건별 2,000만원 이하이면 본인이 온라인으로 신청할 수 있고, 정상 접수되면 당일 입금됩니다. 2,000만원을 넘거나 상속인·대리인 신청은 금융회사 영업점이나 서민금융통합지원센터(1397)에 문의하세요.
+- **어카운트인포([payinfo.or.kr 계좌통합관리 안내](https://www.payinfo.or.kr/guide/introAcntcb.do?t=140140)·앱)**: 1년 이상 거래가 없고 잔고가 100만원 이하인 계좌를 조회해 바로 해지·잔액 이전할 수 있습니다(해지·이체는 영업일 09:00~22:00, 증권계좌 09:00~16:00). 해지는 즉시 처리되고 되돌리기 어려우니 자동이체가 걸린 계좌인지 먼저 확인하세요.
+- **휴면예금 찾아줌([sleepmoney.kinfa.or.kr](https://sleepmoney.kinfa.or.kr/)·서민금융 잇다 앱)**: 금융회사가 서민금융진흥원에 출연한 휴면예금·휴면보험금 등을 조회하고 지급 신청합니다. 건별 2,000만원 이하이면 본인이 온라인으로 신청할 수 있고, 정상 접수되면 당일 입금됩니다. 2,000만원을 넘거나 상속인·대리인 신청은 금융회사 영업점이나 서민금융통합지원센터(1397)에 문의하세요.
 - 소멸시효가 지나 출연된 돈도 원권리자가 청구하면 돌려받을 수 있습니다. 다만 휴면예금(최종 거래일부터 5년), 휴면보험금(청구 시기부터 3년) 등 종류별 시효가 다릅니다.
 
 ## 3. 숨은 보험금 — 내보험찾아줌
 
-생명보험협회·손해보험협회가 운영하는 **내보험찾아줌([cont.insure.or.kr](https://cont.insure.or.kr), cont.knia.or.kr)**에서 24시간 조회하고 생존자 본인은 간편청구까지 할 수 있습니다.
+생명보험협회·손해보험협회가 운영하는 **내보험찾아줌([cont.insure.or.kr 조회 안내](https://cont.insure.or.kr/cont_web/information/information.do), cont.knia.or.kr)**에서 24시간 조회하고 생존자 본인은 간편청구까지 할 수 있습니다.
 
 | 보험금 종류 | 특징 | 챙길 점 |
 | --- | --- | --- |
@@ -46,7 +46,7 @@ description: "cardpoint.or.kr에서 카드포인트를 1포인트=1원으로 현
 
 ## 체크리스트
 
-- ☐ [cardpoint.or.kr](https://www.cardpoint.or.kr)에서 카드사별 잔여·소멸 예정 포인트 확인
+- ☐ [cardpoint.or.kr 통합조회·계좌입금](https://www.cardpoint.or.kr/page/point/ci)에서 카드사별 잔여·소멸 예정 포인트 확인
 - ☐ 1포인트=1원으로 본인 계좌에 현금화(입금될 때까지 확인)
 - ☐ 어카운트인포에서 잠자는 계좌·카드포인트 확인
 - ☐ 휴면예금 찾아줌에서 출연 휴면예금 조회
@@ -70,4 +70,4 @@ description: "cardpoint.or.kr에서 카드포인트를 1포인트=1원으로 현
 
 ### 공식 확인처
 
-[카드포인트 통합조회](https://www.cardpoint.or.kr) · [내보험찾아줌](https://cont.insure.or.kr) · [휴면예금 찾아줌](https://www.kinfa.or.kr) · [금융소비자 정보포털 파인](https://fine.fss.or.kr)
+[카드포인트 통합조회·계좌입금](https://www.cardpoint.or.kr/page/point/ci) · [내보험찾아줌 조회 안내](https://cont.insure.or.kr/cont_web/information/information.do) · [휴면예금 찾아줌](https://sleepmoney.kinfa.or.kr/) · [금융소비자 정보포털 파인 업권별 계좌 조회](https://fine.fss.or.kr/fine/main/contents.do?menuNo=900032)

@@ -22,14 +22,14 @@ description: "정부24에서 국세·지방세·건강보험·국민연금·통�
 
 ## 조회·신청 순서
 
-1. 정부24 누리집([gov.kr](https://www.gov.kr))이나 앱에서 **'미환급금'**을 검색해 미환급금 조회 서비스로 들어갑니다.
+1. 정부24 누리집([미환급금 조회](https://www.gov.kr/portal/service/serviceInfo/174100000054))이나 앱에서 **'미환급금'**을 검색해 미환급금 조회 서비스로 들어갑니다.
 2. '신청하기'를 누르고 간편인증·공동(금융)인증서·모바일 신분증 중 하나로 본인확인을 합니다.
 3. 7개 항목을 모두 선택해 조회하고, 금액이 나온 항목의 상세 내역을 확인합니다.
 4. 국세·건강보험·국민연금은 본인 명의 계좌를 입력해 바로 신청하고, 나머지는 안내된 기관에서 신청합니다.
 
 **조회만 되는 4종의 신청 경로**
-- **지방세**: 위택스([wetax.go.kr](https://www.wetax.go.kr)) 로그인 → 환급금 조회·계좌 등록. 서울시 세금은 서울 이택스나 STAX 앱에서도 확인합니다.
-- **통신·유료방송**: 스마트초이스([smartchoice.or.kr](https://www.smartchoice.or.kr))의 '통신 미환급액 조회'·'유료방송 미환급액 조회'. 통신 환급 신청은 회원가입 후 본인 계좌로 하며, 조회는 평일·토요일 09:00~20:00(일요일·공휴일 휴무)입니다.
+- **지방세**: 위택스([환급금 빠른조회](https://www.wetax.go.kr/etq/ett/rfi/f0203/F020301M01.do)) 로그인 → 환급금 조회·계좌 등록. 서울시 세금은 서울 이택스나 STAX 앱에서도 확인합니다.
+- **통신·유료방송**: 스마트초이스([통신 미환급액 조회](https://smartchoice.or.kr/smc/service/refund.do))의 '통신 미환급액 조회'·'유료방송 미환급액 조회'. 통신 환급 신청은 회원가입 후 본인 계좌로 하며, 조회는 평일·토요일 09:00~20:00(일요일·공휴일 휴무)입니다.
 - **보관금·송달료**: 해당 법원 또는 납부은행에 문의합니다.
 
 ## 놓치기 쉬운 소멸시효
@@ -75,4 +75,4 @@ description: "정부24에서 국세·지방세·건강보험·국민연금·통�
 
 ### 공식 확인처
 
-[정부24](https://www.gov.kr) · [위택스](https://www.wetax.go.kr) · [스마트초이스](https://www.smartchoice.or.kr) · [대법원](https://www.scourt.go.kr)
+[정부24 미환급금 조회](https://www.gov.kr/portal/service/serviceInfo/174100000054) · [위택스 환급금 빠른조회](https://www.wetax.go.kr/etq/ett/rfi/f0203/F020301M01.do) · [스마트초이스 통신 미환급액 조회](https://smartchoice.or.kr/smc/service/refund.do) · [대법원 법원보관금조회 안내](https://scourt.go.kr/portal/notice/BiddingGuide.work)

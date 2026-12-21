@@ -64,4 +64,4 @@ description: "12월 31일 전에 끝내야 하는 2026년 귀속 연말정산 �
 
 ### 공식 확인처
 
-[국세청 홈택스](https://www.hometax.go.kr) · [국민건강보험](https://www.nhis.or.kr) · [국민연금](https://www.nps.or.kr)
+[국세청 홈택스 연말정산 간소화](https://hometax.go.kr/websquare/websquare.html?w2xPath=/ui/pp/index_pp.xml&menuCd=index4) · [국민건강보험 건강검진 대상 조회](https://www.nhis.or.kr/nhis/healthin/retrieveHealthinCheckUpTargetPerson.do) · [국민연금 전자민원(개인민원)](https://nps.or.kr/gate.do)

@@ -20,7 +20,7 @@ description: "최근 3개월 사용량으로 요금제를 점검하고, 선택�
 | 50~80GB | 하루 2시간가량 영상 시청 |
 | 90GB 이상 | 무제한 요금제 검토 |
 
-스마트초이스([smartchoice.or.kr](https://www.smartchoice.or.kr))에서 이통 3사와 알뜰폰 요금제를 같은 조건으로 비교할 수 있습니다.
+스마트초이스([이동전화 요금제 비교](https://www.smartchoice.or.kr/smc/plan/catalogNew.do?type=m))에서 이통 3사와 알뜰폰 요금제를 같은 조건으로 비교할 수 있습니다.
 
 ## 2단계. 할인·약정부터 확인
 
@@ -48,7 +48,7 @@ description: "최근 3개월 사용량으로 요금제를 점검하고, 선택�
 
 ## 5단계. 숨은 통신 미환급금 확인
 
-휴대폰·인터넷·집전화를 해지하거나 번호이동하면서 남은 과오납 요금은 **스마트초이스 '통신 미환급액 조회'**에서 확인합니다. 회원가입 없이 조회되며, 환급 신청은 회원가입 후 본인 명의 계좌로 합니다. 조회 가능 시간은 09:00~20:00(일요일·공휴일 휴무)입니다.
+휴대폰·인터넷·집전화를 해지하거나 번호이동하면서 남은 과오납 요금은 **스마트초이스 [통신 미환급액 조회](https://smartchoice.or.kr/smc/service/refund.do)**에서 확인합니다. 회원가입 없이 조회되며, 환급 신청은 회원가입 후 본인 명의 계좌로 합니다. 조회 가능 시간은 09:00~20:00(일요일·공휴일 휴무)입니다.
 
 ## 체크리스트
 
@@ -74,4 +74,4 @@ description: "최근 3개월 사용량으로 요금제를 점검하고, 선택�
 
 ### 공식 확인처
 
-[스마트초이스](https://www.smartchoice.or.kr) · [통신요금 정보포털](https://www.payinfo.or.kr) · [한국소비자원](https://www.kca.go.kr)
+[스마트초이스 요금제 비교](https://www.smartchoice.or.kr/smc/plan/catalogNew.do?type=m) · [스마트초이스 통신 미환급액 조회](https://smartchoice.or.kr/smc/service/refund.do) · [한국소비자원 소비자상담 절차 안내](https://www.kca.go.kr/odr/pg/ma/cnsutInfo.do)

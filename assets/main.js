@@ -147,7 +147,9 @@
         li.className = heading.tagName === 'H3' ? 'toc-h3' : 'toc-h2';
         var a = document.createElement('a');
         a.href = '#' + heading.id;
-        a.textContent = heading.textContent;
+        var labelSource = heading.cloneNode(true);
+        labelSource.querySelectorAll('.table-hint').forEach(function (el) { el.remove(); });
+        a.textContent = labelSource.textContent.trim();
         li.appendChild(a);
         tocList.appendChild(li);
       });

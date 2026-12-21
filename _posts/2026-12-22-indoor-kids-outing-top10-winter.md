@@ -86,4 +86,4 @@ description: "영하권 추위와 미세먼지 걱정 없이 아이와 갈 수 �
 
 ### 공식 확인처
 
-[서울특별시](https://www.seoul.go.kr) · [대한민국 구석구석](https://www.visitkorea.or.kr)
+[국립중앙박물관 어린이박물관 예약](https://mvcm.museum.go.kr/MUSEUM/contents/M0104010000.do?act=intro&schM=child) · [국립어린이과학관](https://www.sciencecenter.go.kr/csc/intro/faq) · [국립과천과학관 개인관람 예약](https://www.sciencecenter.go.kr/gnsm/reservation/personal-services) · [국립항공박물관](https://www.aviation.or.kr/) · [경기도어린이박물관 관람예매](https://gcm.ggcf.kr/pages/ticketing) · [서울상상나라 입장안내](https://seoulchildrensmuseum.org/reservation/viewAdmission.do) · [국립민속박물관 어린이박물관 예약](https://www.nfm.go.kr/kids/nfmkid/exhibition/selectReserveView.do) · [고양어린이박물관 예매안내](https://goyangcm.or.kr/product/ticketguide) · [아쿠아플라넷 일산](https://www.aquaplanet.co.kr/ilsan/index.do) · [롯데월드 아쿠아리움](https://aquarium.lotteworld.com/) · [키자니아 서울 입장요금](https://www.kidzania.co.kr/experience_guide/charge_guide.do) · [태릉국제스케이트장 이용안내](https://icerink.sports.or.kr/user/userGuide/guide/guide01/list.do)

@@ -40,8 +40,8 @@ description: "2027년 1월 자동차세 연납 기간(1월 16일~2월 1일), 공
 
 ## 신청·납부 방법
 
-- **서울 외 전국 등록 차량**: 위택스([wetax.go.kr](https://www.wetax.go.kr)) 또는 스마트위택스 앱 → 로그인 → 신청 → 연세액 납부 → 자동차세 → 연세액납부 신청.
-- **서울 등록 차량**: 서울시 이택스([etax.seoul.go.kr](https://etax.seoul.go.kr)) 또는 STAX 앱, 관할 구청. 1월 연납 기간에는 위택스에서 서울시 차량 신청이 제한된다는 안내가 있으니 이택스·STAX를 이용하세요.
+- **서울 외 전국 등록 차량**: 위택스([wetax.go.kr](https://www.wetax.go.kr/main.do) → 로그인 후 신청 → 연세액 납부 → 자동차세 → 연세액납부 신청) 또는 스마트위택스 앱 → 로그인 → 신청 → 연세액 납부 → 자동차세 → 연세액납부 신청.
+- **서울 등록 차량**: 서울시 이택스([etax.seoul.go.kr](https://etax.seoul.go.kr/) → 신고납부 → 자동차세연납) 또는 STAX 앱, 관할 구청. 1월 연납 기간에는 위택스에서 서울시 차량 신청이 제한된다는 안내가 있으니 이택스·STAX를 이용하세요.
 - 신청 화면에서 내 명의 차량을 고르면 산출세액·공제세액·납부세액이 나옵니다. 신청 후 **그 자리에서 직접 납부**까지 마쳐야 연납이 완료됩니다.
 - 납부 수단은 계좌이체, 신용카드, 간편결제(카카오페이·네이버페이·페이코·삼성페이 등), 은행 ATM 등입니다.
 
@@ -77,4 +77,4 @@ description: "2027년 1월 자동차세 연납 기간(1월 16일~2월 1일), 공
 
 ### 공식 확인처
 
-[위택스(지방세 납부)](https://www.wetax.go.kr) · [서울 이택스](https://etax.seoul.go.kr) · [국세청 홈택스](https://www.hometax.go.kr)
+[위택스(지방세 납부)](https://www.wetax.go.kr/main.do) · [위택스 자동차세 연세액납부 매뉴얼](https://cdn.wetax.go.kr/static/guide/03%20%EC%8B%A0%EC%B2%AD/02_%EC%82%AC%EC%9A%A9%EC%9E%90%EB%A7%A4%EB%89%B4%EC%96%BC_%EC%8B%A0%EC%B2%AD_%EC%9E%90%EB%8F%99%EC%B0%A8%EC%84%B8%20%EC%97%B0%EC%84%B8%EC%95%A1%EB%82%A9%EB%B6%80%20%EC%8B%A0%EC%B2%AD.pdf) · [서울 이택스(자동차세 연납)](https://etax.seoul.go.kr/) · [국세청 홈택스 연말정산 간소화](https://hometax.go.kr/websquare/websquare.html?w2xPath=/ui/pp/index_pp.xml&menuCd=index4)

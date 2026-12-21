@@ -13,7 +13,7 @@
   <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
   {% feed_meta %}
 </head>
-<body>
+<body class="{% if page.layout == 'post' %}is-post{% elsif page.layout == 'page' %}is-page{% endif %}">
   <a class="skip-link" href="#main">본문 바로가기</a>
   <header class="site-header">
     <div class="wrap header-inner">

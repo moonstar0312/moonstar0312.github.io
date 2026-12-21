@@ -81,4 +81,4 @@ description: "아이와 눈썰매장·스케이트장에 갈 때 꼭 챙겨야 �
 
 ### 공식 확인처
 
-[기상청](https://www.kma.go.kr) · [서울특별시](https://www.seoul.go.kr)
+[기상청 날씨누리](https://www.weather.go.kr/w/index.do) · [서울시 신나는 서울의 겨울](https://www.seoul.go.kr/story/skate/pc.html) · [한강공원 눈썰매장 안내](https://hangang.seoul.go.kr/www/contents/757.do?mid=506) · [원마운트 스노우파크](https://onemount.co.kr/ko/page/theme/snow/) · [한국소비자원 소비자안전주의보(핫팩)](https://www.kca.go.kr/home/sub.do?menukey=4006)

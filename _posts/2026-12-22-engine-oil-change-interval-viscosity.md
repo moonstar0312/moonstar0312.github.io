@@ -55,4 +55,4 @@ description: "제조사 설명서 기준 엔진오일 교체주기를 가솔린�
 
 ### 공식 확인처
 
-[현대자동차](https://www.hyundai.com) · [기아](https://www.kia.com)
+[현대자동차 정비 예약(블루핸즈·하이테크센터)](https://www.hyundai.com/kr/ko/service-membership/service-network/service-reservation-search.html) · [기아 Auto Q 검색·예약](https://members.kia.com/kr/view/qnet/asn_prct/qnet_asn_prct_index.do)

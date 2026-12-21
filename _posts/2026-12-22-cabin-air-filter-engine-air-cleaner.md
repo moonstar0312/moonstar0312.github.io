@@ -65,4 +65,4 @@ description: "에어컨 필터(공조필터)는 12개월 또는 15,000km, 엔진
 
 ### 공식 확인처
 
-[현대자동차](https://www.hyundai.com) · [기아](https://www.kia.com)
+[현대자동차 정비 예약(블루핸즈·하이테크센터)](https://www.hyundai.com/kr/ko/service-membership/service-network/service-reservation-search.html) · [기아 Auto Q 검색·예약](https://members.kia.com/kr/view/qnet/asn_prct/qnet_asn_prct_index.do)

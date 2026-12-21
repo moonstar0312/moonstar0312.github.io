@@ -30,7 +30,7 @@ description: "2026년 기부분부터 10만 원 초과~20만 원 이하 구간 �
 
 ## 신청 방법과 마감
 
-1. **고향사랑e음([ilovegohyang.go.kr](https://www.ilovegohyang.go.kr))**에 로그인하거나 은행 앱 등 민간 기부 플랫폼, 전국 농협은행 창구를 이용합니다.
+1. **고향사랑e음([ilovegohyang.go.kr 기부하기](https://ilovegohyang.go.kr/donation/donation-main.html?locgovCode=30000))**에 로그인하거나 은행 앱 등 민간 기부 플랫폼, 전국 농협은행 창구를 이용합니다.
 2. 주민등록상 주소지의 광역·기초 지자체는 고를 수 없고, 그 밖의 전국 모든 지자체에 기부할 수 있습니다. 법인은 기부할 수 없습니다.
 3. 12월 31일 자정 전 결제가 완료돼야 2026년 기부분으로 인정됩니다. 연말에는 접속이 몰릴 수 있으니 미리 결제하세요.
 4. 기부 내역은 국세청 연말정산 간소화 서비스에 반영됩니다. 기부 포인트(답례품 선택용) 유효기간은 5년입니다.
@@ -68,4 +68,4 @@ description: "2026년 기부분부터 10만 원 초과~20만 원 이하 구간 �
 
 ### 공식 확인처
 
-[고향사랑기부제](https://www.ilovegohyang.go.kr) · [국세청 홈택스](https://www.hometax.go.kr)
+[고향사랑e음 기부하기](https://ilovegohyang.go.kr/donation/donation-main.html?locgovCode=30000) · [국세청 홈택스 연말정산 간소화](https://hometax.go.kr/websquare/websquare.html?w2xPath=/ui/pp/index_pp.xml&menuCd=index4)
