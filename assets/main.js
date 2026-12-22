@@ -229,7 +229,13 @@
     }
   }
 
-  // 본문 외부 링크(공식 사이트·지도 검색 등)는 새 창에서 열기 + 지도 버튼 스타일
+  // 본문 외부 링크(공식 사이트·지도 검색 등)는 새 창에서 열기 + 지도·로드뷰·메뉴 버튼 아이콘 통일
+  var MAP_ICONS = {
+    map: '<svg class="map-btn-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>',
+    road: '<svg class="map-btn-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18"/><path d="M3 12h18"/><path d="M12 7l2.5 5-2.5 5-2.5-5Z" fill="currentColor" stroke="none"/></svg>',
+    menu: '<svg class="map-btn-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h10"/></svg>',
+    ext: '<svg class="map-btn-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M9 7h8v8"/></svg>'
+  };
   var contentLinks = document.querySelectorAll('.post-content a[href^="http"]');
   contentLinks.forEach(function (a) {
     try {
@@ -239,7 +245,19 @@
         a.rel = 'noopener';
       }
     } catch (e) {}
-    if (a.textContent && a.textContent.indexOf('📷') !== -1) a.classList.add('map-btn');
+    var rawText = (a.textContent || '').trim();
+    if (rawText.indexOf('📷') !== -1) a.classList.add('map-btn');
+    if (a.classList.contains('map-btn')) {
+      var cleanLabel = rawText.replace(/[📍🚶🍽📷]\ufe0f?/g, '').trim();
+      var kind = '';
+      if (cleanLabel === '지도') kind = 'map';
+      else if (cleanLabel === '로드뷰') kind = 'road';
+      else if (cleanLabel === '메뉴') kind = 'menu';
+      if (kind) {
+        a.classList.add('is-' + kind);
+        a.innerHTML = MAP_ICONS[kind] + '<span>' + cleanLabel + '</span>' + MAP_ICONS.ext;
+      }
+    }
   });
 
   // 본문·목차 같은 페이지 내 앵커(#store-N, #section-N 등) 이동은 브라우저 히스토리에 쌓지 않음
