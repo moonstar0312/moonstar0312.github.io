@@ -27,47 +27,47 @@ description: "수유 손칼국수부터 우이동 오리백숙, 미아사거리 
 
 ## 수유동: 손칼국수·규카츠·감자탕
 
-<p id="store-1" class="place-head">① <strong>수유손칼국수</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20수유손칼국수">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-1" class="place-head">① <strong>수유손칼국수</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/17949541">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/17949541?p=gG9MoF6oic07KqBHxWHh4Q,-122.23,10.00,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/17949541/menu/list">🍽 메뉴</a></p>
 
 1985년 문을 연 손칼국수집(도봉로101길 45)입니다. 메뉴는 바지락칼국수 9,000원(곱 10,000원), 소고기칼국수(곱) 12,000원이 전부이고, 멸치육수에 바지락을 넣어 맑고 깊은 국물이 특징입니다. 수요일 휴무이며 월·화·목~일 10:30~16:00 전후로 운영합니다(일부 요일 저녁 영업). 주차는 불가합니다.
 
-<p id="store-3" class="place-head">③ <strong>상미규카츠 수유본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20상미규카츠">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-3" class="place-head">③ <strong>상미규카츠 수유본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1185003986">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1185003986?p=NGTq8HIbaQUoxhCbYGc_7A,36.15,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1185003986/menu/list">🍽 메뉴</a></p>
 
 수유역 도보 3분 거리(도봉로87길 32)의 규카츠집입니다. 규카츠 화로구이 정식 16,500원, 상미 연어장 정식 14,500원, 규카츠 김치나베 정식 15,000원이 대표이고 매일 11:30~22:00까지 엽니다.
 
-<p id="store-5" class="place-head">⑤ <strong>속초할머니감자탕 본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20속초할머니감자탕">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-5" class="place-head">⑤ <strong>속초할머니감자탕 본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/752656000">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/752656000?p=RxTmVDyTx2aYVzeocVr9aQ,9.62,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/752656000/menu/list">🍽 메뉴</a></p>
 
 수유동(인수봉로58길 4-11)의 감자탕집입니다. 감자탕 소 20,000원·중 25,000원·대 30,000원이고 17:00~23:00까지 엽니다.
 
 ## 우이동·북한산: 백숙·두부·생선구이
 
-<p id="store-2" class="place-head">② <strong>미림산장</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20미림산장">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-2" class="place-head">② <strong>미림산장</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/10984131">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/10984131?p=N7QzZpzhYXxKR5iFU2K5LA,72.92,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/10984131/menu/list">🍽 메뉴</a></p>
 
 1975년 인허가 기준 50년 넘게 이어진 우이동의 산장 식당(삼양로181길 253)입니다. 능이오리백숙 90,000원, 능이토종닭백숙 85,000원, 오리백숙 80,000원, 오리로스 80,000원이 대표이고 흑염소탕 16,000원, 더덕무침 35,000원, 골뱅이무침 30,000원이 있습니다. 오전 10시~오후 9시까지 열고 수요일은 휴무이며 주차가 가능합니다.
 
-<p id="store-4" class="place-head">④ <strong>북한산인수재</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20북한산인수재">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-4" class="place-head">④ <strong>북한산인수재</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1703423883">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1703423883?p=mCvUnfEoErHjt2JOHPHfKg,87.86,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1703423883/menu/list">🍽 메뉴</a></p>
 
 4.19로21길 4의 갈매기살집입니다. 양념갈매기살·통갈매기살 1인분 15,000원이 대표이고 토요일에는 내장탕 9,000원이 나옵니다. 11:00~20:00 전후로 운영하며 주차가 가능합니다.
 
-<p id="store-8" class="place-head">⑧ <strong>산두부집</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20산두부집">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-8" class="place-head">⑧ <strong>산두부집</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1474660116">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1474660116?p=DLH2gs-BsX7crbCM40lf7g,144.60,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1474660116/menu/list">🍽 메뉴</a></p>
 
 북한산우이역 인근(삼양로173길 61)에서 직접 만든 두부요리를 내는 집입니다. 두부해물전골 소 25,000원·중 38,000원·대 45,000원, 순두부 10,000원, 청국장 10,000원, 냉콩국수 10,000원이 있습니다. 09:30부터 영업합니다.
 
-<p id="store-9" class="place-head">⑨ <strong>화생정</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20화생정">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-9" class="place-head">⑨ <strong>화생정</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/2033743561">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/2033743561?p=mN3B6LNiRM-shyfjk2PE5w,65.54,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/2033743561/menu/list">🍽 메뉴</a></p>
 
 500도 직화 화덕으로 생선을 굽는 우이동 생선구이집(삼양로173길 71)입니다. 고등어구이 13,000원, 조기구이 12,000원, 삼치·임연수 13,000원, 장문 뽈락 구이 14,000원, 돼지 불백 11,000~12,000원, 해물파전 18,000원이 있습니다. 매일 10:30~21:00(라스트오더 20:30)이고 전용 주차장은 없습니다.
 
 ## 미아·수유: 곱창과 칼국수
 
-<p id="store-6" class="place-head">⑥ <strong>수유곱창 황주집</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20황주집">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-6" class="place-head">⑥ <strong>수유곱창 황주집</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/11708442">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/11708442?p=8LOqQ_QJ4UjS-E1uh-YKow,124.35,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/11708442/menu/list">🍽 메뉴</a></p>
 
 3대째 이어온 곱창집(도봉로 372)입니다. 순곱창 42,000원이 대표이고 마무리 볶음밥이 필수로 꼽힙니다. 12:00~23:40까지 열고 둘째·넷째 일요일 휴무입니다.
 
-<p id="store-7" class="place-head">⑦ <strong>수유갈비산성골</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20산성골">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-7" class="place-head">⑦ <strong>수유갈비산성골</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/31558585">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/31558585?p=DUZk1vzRRgIpCiPTrPd1ug,-145.30,14.75,75,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/31558585/menu/list">🍽 메뉴</a></p>
 
 수유역 도보권(덕릉로 126)의 생돼지갈비집입니다. 참숯 화로에서 80% 초벌해 나오고 평일 점심에는 345특선 갈비정식 19,000원이 있습니다. 11:15~22:00(브레이크 15:00~16:30), 월요일 휴무이며 지하·지상 주차장과 룸(10~40명), 단체석(130명)이 있습니다.
 
-<p id="store-10" class="place-head">⑩ <strong>엘림들깨수제비칼국수</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20엘림들깨수제비칼국수">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-10" class="place-head">⑩ <strong>엘림들깨수제비칼국수</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/13027042">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/13027042?p=GnZ7hJmMHqzvjG-dythj_g,-67.85,3.88,80,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/13027042/menu/list">🍽 메뉴</a></p>
 
 가오리역 도보권(삼각산로 67)의 들깨칼국수집입니다. 칼국수 10,000원, 수육 14,000원, 만두 6,000원이 전부이고 11:20~20:30(브레이크 15:00~17:00), 일요일 휴무입니다. 맛보기 수육과 보리밥이 서비스로 나옵니다.
 

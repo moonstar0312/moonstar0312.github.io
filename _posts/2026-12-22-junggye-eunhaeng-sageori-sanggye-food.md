@@ -24,35 +24,35 @@ description: "중계동 은행사거리와 상계역 주변의 혼밥·가족 �
 
 ## 혼밥·학원가 한 끼: 칼국수·돈까스
 
-<p id="store-1" class="place-head"><strong>밀숲칼국수 중계점</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20밀숲칼국수%20중계점">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-1" class="place-head"><strong>밀숲칼국수 중계점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/37201334">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/37201334?p=RlyO0SMF8_8sxA-TgTyVog,-87.12,12.44,80,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/37201334/menu/list">🍽 메뉴</a></p>
 
 은행사거리 학원가 한 블록 위(한글비석로 233)의 사골칼국수집입니다. 사골칼국수 6,000원, 육개장칼국수 8,000원, 들깨칼국수 8,000원, 떡만두국 6,000원, 닭반마리칼국수 9,000원, 찐만두 4,000원이 있습니다. 키오스크 주문이고 셀프바가 있으며 매일 11:00~21:00까지 엽니다.
 
-<p id="store-2" class="place-head"><strong>돈까스먹는용만이</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20돈까스먹는용만이">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-2" class="place-head"><strong>돈까스먹는용만이</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/21025254">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/21025254?p=qxisdkmMmVWcWLdwcpZLiA,60.66,12.25,90,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/21025254/menu/list">🍽 메뉴</a></p>
 
 상계역 130m 거리(한글비석로20길 52)로 방송에도 여러 번 소개된 돈까스집입니다. 돈까스 11,000원, 듀얼돈까스 11,500원, 핫돈까스 12,000원, 칠리마늘돈까스 13,000원, 까르보돈까스 13,000원, 쵸코롤까스 14,000원 등 종류가매우 많습니다. 주문 시 페트병 콜라가 제공되고 유아의자가 있습니다. 월·화요일 휴무입니다.
 
-<p id="store-3" class="place-head"><strong>온달왕돈까스 상계점</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20온달왕돈까스">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-3" class="place-head"><strong>온달왕돈까스 상계점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/20826597">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/20826597?p=mijHehADoVufchcXhLrusg,135.62,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/20826597/menu/list">🍽 메뉴</a></p>
 
 한글비석로20길 10의 경양식 돈까스·치킨집입니다. 왕돈까스 8,500원, 치킨까스·치즈돈까스·카레돈까스·생선까스 각 9,500원, 온달정식·모듬정식 10,500원입니다. 식사 메뉴 주문 시 500원을 더하면 순두부찌개가 나오고 음료 무제한 리필과 예약이 가능합니다.
 
 ## 해장·국물: 알탕과 국물닭갈비
 
-<p id="store-4" class="place-head"><strong>미림불낙</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20미림불낙">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-4" class="place-head"><strong>미림불낙</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/19419029">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/19419029?p=GBwuBI5rEP_iNmW9_Knr_g,62.06,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/19419029/menu/list">🍽 메뉴</a></p>
 
 중계동(중계로14길 48)에서 얼큰한 생선찌개로 알려진 집입니다. 알탕, 동태탕, 불고기와 낙지를 함께 즐기는 불낙, 삼치·고등어구이가 대표입니다. 영업시간은 방문 전 지도 앱에서 확인하세요.
 
-<p id="store-7" class="place-head"><strong>상계동원조닭갈비 동순집</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20동순집">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-7" class="place-head"><strong>상계동원조닭갈비 동순집</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1218804796">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1218804796?p=TirlLO2NLYAkHq4RqCKMGQ,-54.77,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1218804796/menu/list">🍽 메뉴</a></p>
 
 상계역 5번 출구 도보 7분(한글비석로36길 65)의 국물닭갈비집입니다. 국물닭갈비 1인분 10,000원(육계·노계 선택), 도토리전 8,000원, 들기름막국수 8,000원, 소허파볶음 11,000원, 2인세트 31,000원이 있습니다. 화~일 11:00~22:00(주문 마감 21:00)이며 매주 월요일 휴무입니다. 착한가격업소로 지정되어 있습니다.
 
 ## 중식·양꼬치: 저녁 모임
 
-<p id="store-5" class="place-head"><strong>송화강식당</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20송화강식당">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-5" class="place-head"><strong>송화강식당</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/21640293">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/21640293?p=FUOnNPDNQq9pidtaguI0jQ,130.31,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/21640293/menu/list">🍽 메뉴</a></p>
 
 상계역 먹자골목(한글비석로20길 14)의 양꼬치·중식당입니다. 양꼬치 15,000원, 고급양갈비 28,000원, 경장육슬 18,000원, 향라육슬 17,000원, 어향가지 15,000원, 모듬꼬치 40,000원, 양고기샤브샤브 45,000원이 있습니다. 12:00~22:40까지 열고 청도맥주·중국주류가 있습니다.
 
-<p id="store-6" class="place-head"><strong>칠성해물통짬뽕</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20칠성해물통짬뽕">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-6" class="place-head"><strong>칠성해물통짬뽕</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/36640004">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/36640004?p=f8f52qcylRMx47fYY6mcrA,172.89,19.28,92,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/36640004/menu/list">🍽 메뉴</a></p>
 
 상계역 1번 출구 도보권(덕릉로83길 5, 401동 2층 206호)의 중식집입니다. 통째로 올린 오징어·낙지·문어가 들어간 통오징어짬뽕 14,000원, 통낙지짬뽕 13,500원, 문어짬뽕 14,000원, 전복짬뽕 15,500원이 대표이고 찹쌀탕수육 소는 16,000원입니다. 삼선짬뽕 12,000원, 홍합짬뽕 8,000원, 짜장면 6,000원도 있습니다. 수~월 11:00~20:45(라스트오더 20:00)이며 화요일 휴무입니다.
 

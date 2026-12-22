@@ -26,7 +26,7 @@ description: "성북동 빵공장, 나폴레옹과자점, 한옥 찻집 수연�
 
 **주소**: 서울 성북구 대사관로 40 B동 (성북동) / **문의**: 02-762-3450
 
-[성북동면옥집](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%EB%A9%B4%EC%98%A5%EC%A7%91) 바로 옆에 있는 베이커리 카페입니다. 천연발효 효모종으로 반죽한 빵을 굽고, 넓은 좌석과 숲 뷰 테라스가 있습니다. [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%EB%A9%B4%EC%98%A5%EC%A7%91)
+[성북동면옥집](https://map.naver.com/p/entry/place/37101627) 바로 옆에 있는 베이커리 카페입니다. 천연발효 효모종으로 반죽한 빵을 굽고, 넓은 좌석과 숲 뷰 테라스가 있습니다. [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/entry/place/37101627)
 
 - **대표 메뉴**: 성북동식빵 6,300원, 생크림팡도르 6,500~7,800원(평일·주말 한정 수량), 우유크림 카스테라 소금빵 5,800원, 소금버터빵 3,800원, 성북동 연탄빵 8,000원, 통밤 식빵 8,000원, 단팥빵 3,500원, 성북동맘모스빵 9,000원
 - **음료**: 아메리카노 5,500원(아이스 +500원), 카페라떼 5,800원, 성북동크림라떼 7,500원, 아인슈페너 6,500원
@@ -70,20 +70,20 @@ description: "성북동 빵공장, 나폴레옹과자점, 한옥 찻집 수연�
 
 ## 5. 성북천 앞 디저트 카페: 아일(isle)·성북천카페
 
-<p id="store-5" class="place-head"><strong>아일(isle)</strong> <a class="map-btn" href="https://map.naver.com/p/search/%EC%95%84%EC%9D%BC%20isle%20%EC%84%B1%EB%B6%81%20%EB%B2%A0%EC%9D%B4%EC%BB%A4%EB%A6%AC">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-5" class="place-head"><strong>아일(isle)</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1212622367">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1212622367?p=9uCGsRRv2ROZcT9d1Z8ZJw,125.05,10.00,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1212622367/menu/list">🍽 메뉴</a></p>
 
 삼선교로11길 34. 계절마다 바뀌는 컵케이크 7,000원, 파운드케이크 6,000원, 아메리카노 5,000원·라떼 5,500원·크림 얼그레이 6,000원. 포장 시 음료 1,000원 할인, 주차 공간 없음. 09:00~21:00
 
-<p id="store-6" class="place-head"><strong>성북천카페</strong> <a class="map-btn" href="https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EC%B2%9C%EC%B9%B4%ED%8E%98">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-6" class="place-head"><strong>성북천카페</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1206606784">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1206606784?p=d_d7a5TcUc_hCI7vHk7V_Q,-57.59,14.33,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1206606784/menu/list">🍽 메뉴</a></p>
 
 삼선교로 10 1층. 플레인 크로플 3,000원, 토핑 크로플 3,500원, 크로플 세트(기본 1개+토핑 3개) 12,000원, 아메리카노 3,000원. 08:30~21:30(라스트오더 20:30)
 
 ## 빵지순례 코스 추천
 
-1. **09:00** [나폴레옹과자점](https://map.naver.com/p/search/%EB%82%98%ED%8F%B4%EB%A0%88%EC%98%B9%EA%B3%BC%EC%9E%90%EC%A0%90%20%EC%84%B1%EB%B6%81%EB%B3%B8%EC%A0%90)에서 아침 빵과 커피, 사라다빵 포장 [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/search/%EB%82%98%ED%8F%B4%EB%A0%88%EC%98%B9%EA%B3%BC%EC%9E%90%EC%A0%90%20%EC%84%B1%EB%B6%81%EB%B3%B8%EC%A0%90)
-2. **10:30** 1112번 버스로 성북동 이동 → [성북동 빵공장](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EB%B9%B5%EA%B3%B5%EC%9E%A5)에서 식빵·소금빵 구경 [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EB%B9%B5%EA%B3%B5%EC%9E%A5)
-3. **12:00** 성북동면옥집에서 점심 또는 [성북동누룽지백숙](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EB%88%84%EB%A3%BD%EC%A7%80%EB%B0%B1%EC%88%99) [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EB%88%84%EB%A3%BD%EC%A7%80%EB%B0%B1%EC%88%99)
-4. **14:00** [수연산방](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EC%88%98%EC%97%B0%EC%82%B0%EB%B0%A9)에서 쌍화차와 단팥죽으로 디저트 [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EC%88%98%EC%97%B0%EC%82%B0%EB%B0%A9)
+1. **09:00** [나폴레옹과자점](https://map.naver.com/p/entry/place/11627707)에서 아침 빵과 커피, 사라다빵 포장 [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/entry/place/11627707)
+2. **10:30** 1112번 버스로 성북동 이동 → [성북동 빵공장](https://map.naver.com/p/entry/place/63234658)에서 식빵·소금빵 구경 [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/entry/place/63234658)
+3. **12:00** 성북동면옥집에서 점심 또는 [성북동누룽지백숙](https://map.naver.com/p/entry/place/11727585) [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/entry/place/11727585)
+4. **14:00** [수연산방](https://map.naver.com/p/entry/place/11569524)에서 쌍화차와 단팥죽으로 디저트 [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/entry/place/11569524)
 5. **16:00** 성북천으로 내려와 아일(isle) 컵케이크·성북천카페 크로플
 6. **18:00** [밀월](https://map.naver.com/p/search/%ED%95%9C%EC%84%B1%EB%8C%80%20%EB%B0%80%EC%9B%94%20%EC%B9%B4%ED%8E%98)에서 말차 한 잔(영업시간 확인) 또는 성북천 산책 [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/search/%ED%95%9C%EC%84%B1%EB%8C%80%20%EB%B0%80%EC%9B%94%20%EC%B9%B4%ED%8E%98)
 

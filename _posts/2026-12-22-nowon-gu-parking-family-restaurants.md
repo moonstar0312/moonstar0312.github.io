@@ -24,35 +24,35 @@ description: "노원구에서 부모님·아이와 함께 차로 가기 좋은 �
 
 ## 부모님 모시기 좋은 곳: 마들원·풍미연·전민규
 
-<p id="store-1" class="place-head"><strong>마들원</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20마들원">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-1" class="place-head"><strong>마들원</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1353963866">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1353963866?p=AIX4ezg_dUbivWD3g_npnA,2.56,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1353963866/menu/list">🍽 메뉴</a></p>
 
 하계역 인근(공릉로62길 27-11)의 오리요리 전문 한식당입니다. 오리진흙구이(또는 백숙) 한상차림 1은 110,000원, 2는 140,000원, 3은 170,000원이고 갈비찜·육회·새우장·낙지볶음·새우튀김이 함께 나옵니다. 식사 후 샤브샤브·칼국수·매실차까지 이어집니다. 모든 좌석이 프라이빗 룸(4인~20인 이상)이고 엘리베이터, 유아의자, 건물 지하주차장과 무료 발렛이 있습니다.
 
-<p id="store-2" class="place-head"><strong>풍미연</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20풍미연">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-2" class="place-head"><strong>풍미연</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/32442409">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/32442409?p=Tg71b3Dwcbs7w6XvrJNq1Q,-16.38,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/32442409/menu/list">🍽 메뉴</a></p>
 
 노원역 도보 3분 거리(노해로85길 7)의 24시간 설렁탕집입니다. 진한설렁탕 12,000원, 갈비탕 17,000원, 갈비찜(중) 48,000원이 있고 주차가 가능합니다.
 
-<p id="store-4" class="place-head"><strong>전민규의황제누룽지탕</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20전민규의황제누룽지탕">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-4" class="place-head"><strong>전민규의황제누룽지탕</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/38008163">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/38008163?p=giAbkeu3-wxalDmiX_17sQ,-39.75,18.97,80,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/38008163/menu/list">🍽 메뉴</a></p>
 
 노원역 8번 출구 도보권(노해로77길 14-8)의 누룽지탕집입니다. 해물누룽지탕 18,000원, 전복누룽지탕 28,000원, 찹쌀탕수육 小 23,000원이 있고 순한 맛이라 어르신이 드시기 좋습니다. 주차 1시간 무료, 만차 시 교보빌딩 주차장을 이용합니다.
 
 ## 아이 동반·모임: 예향정·태능감자탕·스시통
 
-<p id="store-3" class="place-head"><strong>예향정 노원점</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20예향정%20노원점">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-3" class="place-head"><strong>예향정 노원점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/38549392">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/38549392?p=ZDULi9PYAutfNoQCzBjoMg,-77.77,30.00,90,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/38549392/menu/list">🍽 메뉴</a></p>
 
 쌈채소 10종 무한리필과 직화두루치기·직화소불고기 세트가 강점인 한식집(동일로217가길 31, 2층)입니다. 유아의자와 어린이용 참치마요주먹밥(5,000원)이 있고 단체석이 최소 5명~최대 90명까지 가능합니다. 건물 앞 주차장은 협소해 만차 시 공영주차장·노원구청 주차장을 이용하면 30분 주차권을 지원합니다.
 
-<p id="store-5" class="place-head"><strong>태능감자탕 노원본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20태능감자탕">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-5" class="place-head"><strong>태능감자탕 노원본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1479088801">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1479088801?p=IFk4nzxXQxZawJERorBEbA,83.68,3.56,62,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1479088801/menu/list">🍽 메뉴</a></p>
 
 24시간 영업하며 룸(10명 이하)과 단체석(100명 이하), 유아의자, 예약이 가능합니다. 뼈해장국 11,000원, 태능식감자탕(소 32,000원~), 왕돈까스 14,000원이 있습니다.
 
-<p id="store-6" class="place-head"><strong>스시통 노원본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20스시통">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-6" class="place-head"><strong>스시통 노원본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1501415350">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1501415350?p=wAIvqvMYIACZzWUCfTArwg,-26.54,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1501415350/menu/list">🍽 메뉴</a></p>
 
 노원역 도보 3분 거리(노해로 517-3)의 초밥집입니다. 런치세트 13,000~19,000원대, VIP초밥세트 32,000원이 있고 단체석·아기의자가 있으며 건물 뒤에 주차장이 있습니다.
 
 ## 쇼핑 겸 가족 외식: 아웃백 노원점
 
-<p id="store-7" class="place-head"><strong>아웃백 스테이크하우스 노원점</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20아웃백%20노원점">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-7" class="place-head"><strong>아웃백 스테이크하우스 노원점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/2011584422">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/2011584422?p=8PCzwu0pGGCRQrSov3DJwg,-21.73,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/2011584422/menu/list">🍽 메뉴</a></p>
 
 롯데백화점 노원점 9층(동일로 1414)에 있습니다. 스테이크·립·파스타와 샐러드바를 가족끼리 먹기 좋고, 백화점 주차장과 유아의자를 이용할 수 있습니다. 월~목 11:00~22:30, 금~토 11:00~23:00, 일요일 11:00~22:30 전후로 운영합니다.
 

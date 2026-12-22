@@ -25,37 +25,37 @@ description: "송도 센트럴파크와 트리플스트리트·오네스타몰 �
 
 ## 몰 안에서 먹기: 오네스타몰·트리플스트리트
 
-<p id="store-3" class="place-head"><strong>스시도쿠 더송도</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20스시도쿠">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-3" class="place-head"><strong>스시도쿠 더송도</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1000410917">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1000410917?p=ngCanvG14pCuwmUA1d_3lg,125.20,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1000410917/menu/list">🍽 메뉴</a></p>
 
 오네스타몰 2층(송도국제대로 157)의 초밥 정식집입니다. 본품 스시정식(10피스) 19,900원, 명품 25,900원, 특품(13피스) 35,900원, 어린이 정식 9,900원이 있고 2시간 무료 주차가 됩니다. 11:00~21:00(휴게 14:30~17:00) 운영합니다.
 
-<p id="store-4" class="place-head"><strong>을왕리 꾸덕집 송도직영점</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20을왕리%20꾸덕집">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-4" class="place-head"><strong>을왕리 꾸덕집 송도직영점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1639203671">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1639203671?p=ngCanvG14pCuwmUA1d_3lg,125.22,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1639203671/menu/list">🍽 메뉴</a></p>
 
 오네스타몰 3층의 숯불 생선구이집입니다. 숯불 모듬생선구이 18,000원, 고등어·임연수구이 15,000원, 한우청국장 정식 15,000원이 있고 13찬·미역국·쌀밥·누룽지가 함께 나옵니다. 무료 주차·아기의자가 있으며 11:00~21:00(브레이크 15:30~17:00, 라스트오더 20:00)입니다.
 
-<p id="store-2" class="place-head"><strong>죠죠 트리플스트리트점</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20죠죠">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-2" class="place-head"><strong>죠죠 트리플스트리트점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1345889238">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1345889238?p=t03jupV1utUDXPxKiieWsw,46.24,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1345889238/menu/list">🍽 메뉴</a></p>
 
 트리플스트리트 C동 1층(송도과학로16번길 33-3)의 오코노미야끼·야끼소바집입니다. 죠죠 시그니처 2인 39,000원, 몬자야끼 2인 39,500원, 죠죠 오코노미야끼 17,000원, 야끼소바 10,000~14,000원이 있습니다. 매일 11:30~23:00(브레이크 15:00~17:00)이며 유아의자·주차가 있습니다.
 
 ## 센트럴파크·테크노파크 주변: 모임·데이트
 
-<p id="store-1" class="place-head"><strong>스시사쿠 송도</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20스시사쿠">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-1" class="place-head"><strong>스시사쿠 송도</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1845188752">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1845188752?p=mRkUXoW2HDMLVViS2xb0Dw,127.05,1.66,80,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1845188752/menu/list">🍽 메뉴</a></p>
 
 테크노파크역 420m 거리(송도과학로16번길 13-18)의 초밥집입니다. 런치A 18,000원, 스시A 22,000원, 스시B 30,000원, 사시미&스시 A 45,000원이 있고 매일 11:30~21:30(브레이크 15:00~17:30) 운영합니다. 조용한 분위기로 데이트 장소로 많이 찾습니다.
 
-<p id="store-5" class="place-head"><strong>들밥차반 송도점</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20들밥차반">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-5" class="place-head"><strong>들밥차반 송도점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1101320473">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1101320473?p=viG1KiQIg36wUjGDJ2Xg0w,69.38,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1101320473/menu/list">🍽 메뉴</a></p>
 
 인천대입구역 5번 출구 도보 4분(하모니로 158, A동 지하 1층)의 한정식집입니다. 평일 점심특선 들밥정식 14,900원, 생선구이정식 한상차반 19,900원, 한돈보쌈 한상 23,000원, 황금어장 모듬구이 27,000원이 있습니다. 룸(5~12명)과 단체석(최대 300명), 유아의자, 주차가 있습니다.
 
-<p id="store-6" class="place-head"><strong>우이며녹 백합칼국수</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20우이며녹">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-6" class="place-head"><strong>우이며녹 백합칼국수</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1935595331">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1935595331?p=5VOW8WsIj9WLhT33oXJNjA,46.49,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1935595331/menu/list">🍽 메뉴</a></p>
 
 센트럴로 263(ibs타워 1층)의 백합칼국수집입니다. 백합칼국수 13,000원, 한우 차돌칼국수 17,000원, 얼큰해물칼국수 14,000원, 들기름 막국수 10,000원이 있고 무료 주차·아기의자가 있습니다.
 
 ## 송도 권 한식·고기
 
-<p id="store-7" class="place-head"><strong>본대가</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20본대가">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-7" class="place-head"><strong>본대가</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/38487709">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/38487709?p=39B6qBhUKVO4zrn7JEwXNg,-76.66,10.00,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/38487709/menu/list">🍽 메뉴</a></p>
 
-<p id="store-8" class="place-head"><strong>잇소</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20잇소">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-8" class="place-head"><strong>잇소</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1282893800">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1282893800?p=D6ZDVXDylc5cICVufit0Ow,-110.30,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1282893800/menu/list">🍽 메뉴</a></p>
 
 송도 권에서 한식·고기 메뉴로 알려진 식당입니다. 상세 메뉴·가격·영업시간·주차 여부는 방문 전 지도 앱에서 확인하세요.
 

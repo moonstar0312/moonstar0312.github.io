@@ -24,17 +24,17 @@ description: "수유역 주변에서 혼자서도 편하게 먹을 수 있는 �
 
 ## 규카츠·돈카츠
 
-<p id="store-1" class="place-head"><strong>상미규카츠 수유본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20상미규카츠">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-1" class="place-head"><strong>상미규카츠 수유본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1185003986">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1185003986?p=NGTq8HIbaQUoxhCbYGc_7A,36.15,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1185003986/menu/list">🍽 메뉴</a></p>
 
 수유역 도보 3분 거리(도봉로87길 32)의 규카츠집입니다. 겉만 튀겨 나온 규카츠를 화로에 직접 구워 먹는 화로구이 정식 16,500원, 상미 연어장 정식 14,500원, 규카츠 김치나베 정식 15,000원이 대표입니다. 매일 11:30~22:00 영업하고 웨이팅이 있을 수 있습니다.
 
-<p id="store-2" class="place-head"><strong>카츠아키 수유본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20카츠아키">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-2" class="place-head"><strong>카츠아키 수유본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1010435240">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1010435240?p=Ig_fx_to0Z09_rtCUTErfA,32.06,7.75,72,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1010435240/menu/list">🍽 메뉴</a></p>
 
 수유역 290m 거리(한천로139가길 26)의 돈카츠·마제소바집입니다. 48시간 숙성 등심으로 만든 로스카츠 8,900~10,500원, 치즈카츠·에비카츠 모둠 12,900원, 스페셜 모둠 카츠 16,500원, 마제소바 9,500원, 마제소바 돈카츠 14,500원이 있습니다. 11:00~21:30(브레이크 15:00~17:00, 라스트오더 20:15)이며 아기의자가 있습니다.
 
 ## 라멘·우동
 
-<p id="store-3" class="place-head"><strong>고도라멘 수유본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20고도라멘">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-3" class="place-head"><strong>고도라멘 수유본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1129329537">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1129329537?p=WgXrEu5TUOJyoK7bWcR_sQ,-36.67,10.06,90,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1129329537/menu/list">🍽 메뉴</a></p>
 
 1992년 인허가 기준 30년 넘은 번동(오패산로77길 4)의 라멘집입니다. 돈코츠라멘 9,500원, 미소라멘·쇼유라멘 10,000원, 고도정식 13,500원, 냉소바 11,000원이 있고 반찬 5종과 공기밥(작은 공기·큰 공기)이 무료입니다. 11:00~21:00(브레이크 15:00~16:30), 수요일 휴무입니다.
 
@@ -44,15 +44,15 @@ description: "수유역 주변에서 혼자서도 편하게 먹을 수 있는 �
 
 ## 냉면·국수
 
-<p id="store-4" class="place-head"><strong>수유골목냉면 본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20수유골목냉면">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-4" class="place-head"><strong>수유골목냉면 본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/20794916">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/20794916?p=rqXqRVik93sywwmXU1bFBQ,63.02,10.00,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/20794916/menu/list">🍽 메뉴</a></p>
 
 미아역 도보 7분 거리(솔매로45길 92)의 냉면집입니다. 물냉면 9,000원, 속초 명태회냉면 11,000원, 겨울 한정 한우장국밥 10,000원, 제철나물 돌솥비빔밥 10,000원이 있습니다. 매일 11:00~21:00 영업합니다.
 
-<p id="store-6" class="place-head"><strong>수유손칼국수</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20수유손칼국수">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-6" class="place-head"><strong>수유손칼국수</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/17949541">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/17949541?p=gG9MoF6oic07KqBHxWHh4Q,-122.23,10.00,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/17949541/menu/list">🍽 메뉴</a></p>
 
 1985년 문을 연 손칼국수집(도봉로101길 45)입니다. 바지락칼국수 9,000원, 칼국수 곱 10,000원, 소고기칼국수(곱) 12,000원이 있고 수요일 휴무입니다. 점심 시간에는 웨이팅이 생길 수 있습니다.
 
-<p id="store-7" class="place-head"><strong>예와손만두</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20예와손만두">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-7" class="place-head"><strong>예와손만두</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/11729100">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/11729100?p=joIo_7hgUcKC5N22d5KU8g,51.27,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/11729100/menu/list">🍽 메뉴</a></p>
 
 1986년 문을 연 4.19로 40-8의 손만두집입니다. 사골손칼국수 9,000원, 손만두(4개) 5,500원, 만두전골(소) 24,000원이 있습니다. 11:00~19:30까지 영업합니다.
 

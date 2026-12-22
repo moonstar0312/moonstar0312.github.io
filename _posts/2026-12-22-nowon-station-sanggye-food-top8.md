@@ -25,39 +25,39 @@ description: "노원역·상계동 일대에서 회식·모임·가족 외식으
 
 ## 회식·모임에 좋은 3곳
 
-<p id="store-1" class="place-head">① <strong>예향정 노원점</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20예향정%20노원점">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-1" class="place-head">① <strong>예향정 노원점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/38549392">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/38549392?p=ZDULi9PYAutfNoQCzBjoMg,-77.77,30.00,90,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/38549392/menu/list">🍽 메뉴</a></p>
 
 단체석이 최소 5명에서 최대 90명까지 있어 회식·가족 모임에 적합합니다. 직화두루치기·직화소불고기·김치찌개·된장찌개를 갓 지은 밥과 함께 세트로 먹고 쌈채소 10종은 셀프바에서 무한리필입니다. 1인세트는 17,000원, 2인세트 Ⅰ은 30,000원부터입니다. 월~금 오후 3시 30분~5시는 브레이크타임이며 정기 휴무는 없습니다(명절·여름휴가 제외). 건물 앞 주차장은 협소하고 만차 시 공영주차장·노원구청 주차장을 이용하면 30분 주차권을 지원합니다.
 
-<p id="store-2" class="place-head">② <strong>전민규의황제누룽지탕</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20전민규의황제누룽지탕">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-2" class="place-head">② <strong>전민규의황제누룽지탕</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/38008163">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/38008163?p=giAbkeu3-wxalDmiX_17sQ,-39.75,18.97,80,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/38008163/menu/list">🍽 메뉴</a></p>
 
 해물누룽지탕 18,000원, 전복누룽지탕 28,000원, 찹쌀탕수육 小 23,000원의 단출한 메뉴로 회전이 빠릅니다. 2층 건물이고 포장·예약이 되며 주차는 1시간 무료입니다. 부모님 모시고 가기 좋은 순한 맛입니다.
 
-<p id="store-7" class="place-head">③ <strong>태능감자탕 노원본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20태능감자탕">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-7" class="place-head">③ <strong>태능감자탕 노원본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1479088801">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1479088801?p=IFk4nzxXQxZawJERorBEbA,83.68,3.56,62,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1479088801/menu/list">🍽 메뉴</a></p>
 
 노원역 1번 출구 도보 1분 거리로 24시간 영업합니다. 태능식감자탕(소 32,000원·중 38,000원·대 45,000원), 매콤무쇠뼈구이, 뼈해장국 11,000원, 왕돈까스 14,000원이 있습니다. 룸(10명 이하)과 단체석(100명 이하), 유아의자, 예약이 가능합니다.
 
 ## 가족·부모님과 가기 좋은 2곳
 
-<p id="store-3" class="place-head">④ <strong>풍미연</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20풍미연">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-3" class="place-head">④ <strong>풍미연</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/32442409">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/32442409?p=Tg71b3Dwcbs7w6XvrJNq1Q,-16.38,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/32442409/menu/list">🍽 메뉴</a></p>
 
 24시간 설렁탕집으로 진한설렁탕 12,000원, 갈비탕 17,000원, 갈비찜(중) 48,000원입니다. 주차가 가능하고 노원역에서 도보 3분 거리입니다.
 
-<p id="store-8" class="place-head">⑤ <strong>풍성진감자탕 본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20풍성진감자탕">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-8" class="place-head">⑤ <strong>풍성진감자탕 본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/604374064">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/604374064?p=e0kIAb6DrmiiLTN7eoYMOw,74.61,13.00,80,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/604374064/menu/list">🍽 메뉴</a></p>
 
 뼈해장국 10,000원, 뼈다귀전골(소) 31,000원·중 36,000원·대 42,000원, 묵은지전골(소) 34,000원입니다. 24시간 영업하고 주차가 가능합니다.
 
 ## 한 그릇·저녁 술자리 3곳
 
-<p id="store-4" class="place-head">⑥ <strong>스시통 노원본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20스시통">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-4" class="place-head">⑥ <strong>스시통 노원본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1501415350">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1501415350?p=wAIvqvMYIACZzWUCfTArwg,-26.54,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1501415350/menu/list">🍽 메뉴</a></p>
 
 노원역 도보 3분 거리(노해로 517-3)의 초밥집입니다. 런치세트 13,000~19,000원대, 디너A세트 16,000원, 디너B세트 19,000원, VIP초밥세트 32,000원이 있고 런치A 13,000원도 인기입니다. 매일 10:00~22:00(라스트오더 21:30)이고 단체석과 아기의자가 있습니다.
 
-<p id="store-5" class="place-head">⑦ <strong>박대박부대찌개 노원본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20박대박부대찌개">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-5" class="place-head">⑦ <strong>박대박부대찌개 노원본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/37374042">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/37374042?p=Pgochcmosy9xdrdbWyLhWA,-15.93,9.58,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/37374042/menu/list">🍽 메뉴</a></p>
 
 노원구청 뒤편(노해로75길 14-12)의 24시간 부대찌개집입니다. 의정부부대찌개 10,000원, 박대박부대찌개 12,000원, 해물짬뽕부대찌개 12,000원, 의정부부대정식 13,000원이 있습니다. 혼밥 손님이 많습니다.
 
-<p id="store-6" class="place-head">⑧ <strong>노원목고기집</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20노원목고기집">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-6" class="place-head">⑧ <strong>노원목고기집</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/20610300">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/20610300?p=N3M4ieTHtfNWFRsk_35uZg,172.84,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/20610300/menu/list">🍽 메뉴</a></p>
 
 노원역 1번 출구 124m 거리(상계로 96)의 숯불 목살집입니다. 메뉴는 목고기 200g 13,000원과 공기밥뿐이며 16:00~23:00 영업, 첫째·셋째 일요일 휴무입니다. 저녁 시간에는 웨이팅이 생기니 일찍 가거나 전화로 확인하세요.
 

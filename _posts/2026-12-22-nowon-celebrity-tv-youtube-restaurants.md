@@ -25,29 +25,29 @@ description: "또간집·백종원의 3대천왕·생활의 달인·최화정 �
 
 ## 또간집·유튜브: 짬뽕과 쭈꾸미
 
-<p id="store-1" class="place-head"><strong>칠성해물통짬뽕</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20칠성해물통짬뽕">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-1" class="place-head"><strong>칠성해물통짬뽕</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/36640004">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/36640004?p=f8f52qcylRMx47fYY6mcrA,172.89,19.28,92,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/36640004/menu/list">🍽 메뉴</a></p>
 
 상계역 1번 출구 도보권(덕릉로83길 5, 401동 2층 206호)의 중식집으로, 또간집 노원 편에 소개된 뒤 식사 시간 밖에도 손님이 이어집니다. 오징어 한 마리를 통째로 올린 통오징어짬뽕 14,000원과 찹쌀탕수육 소 16,000원 조합이 가장 많이 언급됩니다. 통낙지짬뽕 13,500원, 문어짬뽕 14,000원, 전복짬뽕 15,500원, 삼선짬뽕 12,000원, 짜장면 6,000원이 있습니다. 수~월 11:00~20:45(라스트오더 20:00)이며 화요일 휴무입니다.
 
-<p id="store-3" class="place-head"><strong>쭈꾸미달인</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20쭈꾸미달인">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-3" class="place-head"><strong>쭈꾸미달인</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/20601566">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/20601566?p=JApN2PdWng-xTxFzi39-GA,104.56,30.00,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/20601566/menu/list">🍽 메뉴</a></p>
 
 상계동의 쭈꾸미 전문점으로 또간집에 소개됐습니다. 쭈꾸미삼겹살 2인분 34,000원, 날치알볶음밥 4,000원, 매운쭈꾸미 12,000원, 모듬쭈꾸미 12,000원대가 대표이고 매일 12:00~22:00 전후로 영업합니다. 지도 앱에 지점이 둘 이상 검색되니 방문 전 주소를 확인하세요.
 
-<p id="store-8" class="place-head"><strong>소문난멸치국수</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20소문난멸치국수">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-8" class="place-head"><strong>소문난멸치국수</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/19867575">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/19867575?p=KnlUN-DJ4PdrP_rIpOIXLA,84.33,19.61,100,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/19867575/menu/list">🍽 메뉴</a></p>
 
 공릉동 국수 거리의 원조 격(동일로173가길 81)으로 최화정 유튜브에도 소개됐습니다. 멸치국수 6,000원, 비빔국수 7,000원, 김밥 3,500원이 대표입니다. 방송 이후에도 가격 부담이 적고 08:30~22:00까지 엽니다.
 
 ## TV 방송: 돈까스·감자탕·냉면·닭갈비
 
-<p id="store-2" class="place-head"><strong>돈까스먹는용만이</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20돈까스먹는용만이">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-2" class="place-head"><strong>돈까스먹는용만이</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/21025254">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/21025254?p=qxisdkmMmVWcWLdwcpZLiA,60.66,12.25,90,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/21025254/menu/list">🍽 메뉴</a></p>
 
 백종원의 3대천왕과 생방송 투데이에 소개된 중계동(한글비석로20길 52)의 돈까스집입니다. 돈까스 11,000원, 듀얼돈까스 11,500원, 까르보돈까스 13,000원, 칠리마늘돈까스 13,000원이 인기입니다. 월·화요일 휴무이고 수~금 11:00~19:30, 토·일 11:00~20:30 영업합니다.
 
-<p id="store-4" class="place-head"><strong>상계동원조닭갈비 동순집</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20동순집">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-4" class="place-head"><strong>상계동원조닭갈비 동순집</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1218804796">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1218804796?p=TirlLO2NLYAkHq4RqCKMGQ,-54.77,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1218804796/menu/list">🍽 메뉴</a></p>
 
 50년 전통으로 알려진 국물닭갈비집(한글비석로36길 65)입니다. 국물닭갈비 1인분 10,000원, 2인세트 31,000원, 도토리전 8,000원, 들기름막국수 8,000원이 있습니다. 화~일 11:00~22:00, 월 휴무입니다.
 
-<p id="store-5" class="place-head"><strong>태능감자탕 노원본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20태능감자탕">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-5" class="place-head"><strong>태능감자탕 노원본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1479088801">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1479088801?p=IFk4nzxXQxZawJERorBEbA,83.68,3.56,62,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1479088801/menu/list">🍽 메뉴</a></p>
 
 노원역 1번 출구 도보 1분(노해로83길 10-1)의 24시간 감자탕집입니다. 뼈해장국 11,000원, 태능식감자탕(소 32,000원~), 강레오 셰프와 협업한 매콤해물폭탄뼈찜(중 45,000원)·매콤킹새우뼈구이(중 45,000원)가 있습니다.
 
@@ -55,7 +55,7 @@ description: "또간집·백종원의 3대천왕·생활의 달인·최화정 �
 
 생방송 오늘저녁·생생정보에 소개된 석계역 2번 출구 코앞(화랑로 349)의 국물닭갈비집입니다. 국물닭갈비 22,000원~, 한방닭한마리 25,000원, 들깨메밀칼국수 7,000원이 있습니다. 매일 11:00~22:00 영업합니다.
 
-<p id="store-7" class="place-head"><strong>수락이오냉면</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20수락이오냉면">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-7" class="place-head"><strong>수락이오냉면</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/13164672">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/13164672?p=V8n3-DcJImchAkuBd4EKXw,-94.87,11.06,90,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/13164672/menu/list">🍽 메뉴</a></p>
 
 생활의 달인·생방송 투데이에 나온 수락산역 인근(동일로237다길 7)의 냉면집입니다. 물냉면·비빔냉면 9,000원, 육회냉면 18,000원(하루 6개 한정), 명태회냉면 13,000원, 통등심돈까스 9,000원이 있습니다.
 

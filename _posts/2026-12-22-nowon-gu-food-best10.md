@@ -27,39 +27,39 @@ description: "노원역 설렁탕부터 수락산역 냉면, 공릉 멸치국수
 
 ## 1~3. 노원역·상계동: 설렁탕·한식·냉면
 
-<p id="store-1" class="place-head">① <strong>풍미연</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20풍미연">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-1" class="place-head">① <strong>풍미연</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/32442409">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/32442409?p=Tg71b3Dwcbs7w6XvrJNq1Q,-16.38,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/32442409/menu/list">🍽 메뉴</a></p>
 
 1993년 인허가 기준 30년 넘게 이어진 설렁탕집(노해로85길 7)입니다. 진한설렁탕 12,000원, 갈비탕 17,000원, 풍미연갈비찜(중) 48,000원이 대표이고 노원역에서 도보 3분 거리입니다. 24시간 영업하며 주차가 가능해 늦은 시간이나 아침 식사에도 좋습니다.
 
-<p id="store-2" class="place-head">② <strong>예향정 노원점</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20예향정%20노원점">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-2" class="place-head">② <strong>예향정 노원점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/38549392">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/38549392?p=ZDULi9PYAutfNoQCzBjoMg,-77.77,30.00,90,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/38549392/menu/list">🍽 메뉴</a></p>
 
 노원역 6번 출구 도보 4분(동일로217가길 31, 2층)의 쌈밥·직화두루치기 한식집입니다. 직화두루치기(소) 20,000원, 직화소불고기(소) 28,000~30,000원, 1인세트 17,000원, 김치찌개·된장찌개 11,000원이 있습니다. 직화요리와 찌개, 갓 지은 밥을 세트로 먹고 쌈채소 10종은 셀프바에서 무한리필입니다. 단체석은 최소 5명~최대 90명까지 가능하며 예약·포장·배달이 됩니다. 건물 앞 주차장이 협소해 만차 시 공영주차장·노원구청 주차장을 이용하면 30분 주차권을 지원합니다.
 
-<p id="store-3" class="place-head">③ <strong>수락이오냉면</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20수락이오냉면">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-3" class="place-head">③ <strong>수락이오냉면</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/13164672">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/13164672?p=V8n3-DcJImchAkuBd4EKXw,-94.87,11.06,90,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/13164672/menu/list">🍽 메뉴</a></p>
 
 수락산역 4번 출구 도보권(동일로237다길 7)의 냉면집입니다. 8시간 숙성 제주무 채수 베이스 물냉면 9,000원, 720시간 숙성 먹골배 비빔냉면 9,000원, 지평 들기름냉면 13,000원, 아야진 명태회냉면 13,000원, 한우 육회냉면 18,000원(하루 6개 한정)이 있습니다. 30mm 한돈 통등심돈까스와 튀김왕만두도 9,000원입니다. 매일 11:00~21:00이며 평일에는 오후 3시~5시 브레이크타임이 있습니다.
 
 ## 4~5. 공릉·월계: 가성비 국수
 
-<p id="store-4" class="place-head">④ <strong>무명칼국수</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20무명칼국수">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-4" class="place-head">④ <strong>무명칼국수</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/13095857">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/13095857?p=Tq_ATF3Xa1NZBr1h5mLnww,-59.46,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/13095857/menu/list">🍽 메뉴</a></p>
 
 석계역 인근 월계동(석계로7길 4)의 칼국수집입니다. 닭칼국수 9,000원, 해물칼국수 9,000원, 왕만두 9,000원이 전부입니다. 수타면과 시원한 국물, 바지락이 넉넉하게 들어가는 것으로 알려져 있으며 11:00~20:30까지 엽니다. 전용 주차장은 없습니다.
 
-<p id="store-5" class="place-head">⑤ <strong>소문난멸치국수</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20소문난멸치국수">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-5" class="place-head">⑤ <strong>소문난멸치국수</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/19867575">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/19867575?p=KnlUN-DJ4PdrP_rIpOIXLA,84.33,19.61,100,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/19867575/menu/list">🍽 메뉴</a></p>
 
 공릉동 국수 거리의 원조 격인 집(동일로173가길 81)입니다. 멸치국수 6,000원, 비빔국수 7,000원, 고추장칼국수 7,000원, 수제비 8,000원, 김밥 3,500원이 있습니다. 평일 08:30~22:00, 주말은 11:00부터이며 오후 4시~5시는 브레이크타임입니다. 점심에는 줄이 생길 수 있고 주차는 불가합니다.
 
 ## 6~8. 중계·상계·공릉: 돈까스·칼국수·베이커리
 
-<p id="store-6" class="place-head">⑥ <strong>돈까스먹는용만이</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20돈까스먹는용만이">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-6" class="place-head">⑥ <strong>돈까스먹는용만이</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/21025254">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/21025254?p=qxisdkmMmVWcWLdwcpZLiA,60.66,12.25,90,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/21025254/menu/list">🍽 메뉴</a></p>
 
 상계역에서 130m 거리(한글비석로20길 52)의 돈까스 연구소 같은 집입니다. 돈까스 11,000원, 듀얼돈까스 11,500원, 핫돈까스 12,000원, 칠리마늘돈까스 13,000원, 까르보돈까스 13,000원, 쵸코롤까스 14,000원 등 소스 종류가 30가지가 넘습니다. 월·화요일 휴무이고 수~금 11:00~19:30, 토·일 11:00~20:30까지 엽니다.
 
-<p id="store-7" class="place-head">⑦ <strong>밀숲칼국수 중계점</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20밀숲칼국수%20중계점">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-7" class="place-head">⑦ <strong>밀숲칼국수 중계점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/37201334">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/37201334?p=RlyO0SMF8_8sxA-TgTyVog,-87.12,12.44,80,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/37201334/menu/list">🍽 메뉴</a></p>
 
 은행사거리 학원가 한 블록 위(한글비석로 233)의 사골칼국수집입니다. 사골칼국수 6,000원, 육개장칼국수 8,000원, 들깨칼국수 8,000원, 떡만두국 6,000원, 찐만두 4,000원, 닭반마리칼국수 9,000원이 있습니다. 키오스크 주문이며 매일 11:00~21:00까지 엽니다.
 
-<p id="store-8" class="place-head">⑧ <strong>코타브레드</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20코타브레드">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-8" class="place-head">⑧ <strong>코타브레드</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1917010147">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1917010147?p=Je7w774zoVbZ_VsLGAxpcg,-82.58,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1917010147/menu/list">🍽 메뉴</a></p>
 
 공릉역 2번 출구·경춘선숲길 인근(공릉로 165)의 대형 베이커리 카페입니다. 천연발효종과 프랑스산 밀가루·버터를 써서 소금빵, 크로와상, 식사빵, 브런치를 냅니다. 매장 앞 40~50대 주차와 발렛이 무료입니다.
 
@@ -69,7 +69,7 @@ description: "노원역 설렁탕부터 수락산역 냉면, 공릉 멸치국수
 
 석계역 2번 출구 코앞(화랑로 349)의 국물닭갈비집입니다. 강원도 태백식 물닭갈비인 국물닭갈비는 22,000~42,000원, 한방닭한마리 25,000원, 들깨메밀칼국수·들깨감자옹심이 7,000원이 있습니다. 매일 11:00~22:00까지 엽니다.
 
-<p id="store-10" class="place-head">⑩ <strong>전민규의황제누룽지탕 노원직영점</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20전민규의황제누룽지탕">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-10" class="place-head">⑩ <strong>전민규의황제누룽지탕 노원직영점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/38008163">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/38008163?p=giAbkeu3-wxalDmiX_17sQ,-39.75,18.97,80,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/38008163/menu/list">🍽 메뉴</a></p>
 
 1992년 인허가 기준 30년 넘게 이어진 누룽지탕집(노해로77길 14-8)입니다. 해물누룽지탕 18,000원, 전복누룽지탕 28,000원, 찹쌀탕수육 小 23,000원·中 30,000원·大 40,000원이 전부입니다. 노원역 8번 출구에서 가깝고 매일 10:00~21:00(라스트오더 20:30) 영업합니다. 주차는 1시간 무료이며 만차 시 교보빌딩 주차장을 이용합니다.
 

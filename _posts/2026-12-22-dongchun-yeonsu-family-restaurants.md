@@ -23,35 +23,35 @@ description: "동춘동·연수동에서 가족 외식과 모임에 좋은 모�
 
 ## 백년가게·모범음식점
 
-<p id="store-1" class="place-head"><strong>전동집</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20전동집">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-1" class="place-head"><strong>전동집</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/255224907">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/255224907?p=zIIVm3cTuXh4uVD5tnR6cQ,67.97,0.70,90,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/255224907/menu/list">🍽 메뉴</a></p>
 
 앵고개로103번길 25, 2층의 한식집으로 소상공인시장진흥공단 **백년가게**로 지정된 곳입니다. 백년가게는 30년 이상 된 노포 중 정부가 인증한 가게입니다. 상세 메뉴와 영업시간은 방문 전 지도 앱에서 확인하세요.
 
-<p id="store-2" class="place-head"><strong>백령옥</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20백령옥">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-2" class="place-head"><strong>백령옥</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/36630854">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/36630854?p=cOlOwEX9PXFaWARAEQJ8RQ,-88.34,11.38,45,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/36630854/menu/list">🍽 메뉴</a></p>
 
 솔밭로 15, 지상 1층의 한식집으로 행정안전부 **모범음식점**으로 지정된 곳입니다. 메밀칼국수와 메밀수육이 대표 메뉴로 소개되어 있습니다. 영업시간·주차는 방문 전 확인하세요.
 
 ## 30년 노포·한식: 대동강
 
-<p id="store-3" class="place-head"><strong>대동강</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20대동강">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-3" class="place-head"><strong>대동강</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/16516686">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/16516686?p=fA3hqI7JBxqmZHPulr5uhQ,-144.19,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/16516686/menu/list">🍽 메뉴</a></p>
 
 1995년 개업한 동춘동(청량로86번길 14-6)의 한식집입니다. 한우떡갈비정식(2인 이상) 33,000원, 미나리곰탕 15,000원, 보리굴비정식(2인 이상) 30,000원, 박대정식(2인 이상) 15,000원, 상합칼국수 13,000원, 냉면 12,000원, 상합탕 30,000원이 있습니다. 월~금 11:40~21:30, 토 11:30~21:30(브레이크 15:00~17:00), 일요일 휴무입니다. 한우 안창살·토시살(120g) 65,000원도 있습니다.
 
 ## 연수역 모임·회식: 해목정
 
-<p id="store-4" class="place-head"><strong>해목정 연수본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20해목정">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-4" class="place-head"><strong>해목정 연수본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1990508473">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1990508473?p=QwQdEmtpjKpfTe4NBysuTA,-127.92,5.11,90,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1990508473/menu/list">🍽 메뉴</a></p>
 
 연수역 1번 출구 122m 거리(벚꽃로 120, 2층)의 해물·갈비찜집입니다. 매콤돼지갈비찜 37,000원, 순살아귀찜 37,000원, 해물돼지갈비찜 50,000원, 해물소갈비찜 65,000원이 대표이고 해물갈비찜 A세트 60,000원, 보양 알곤이칼국수 13,000원, 쭈꾸미볶음 14,000원, 수제 왕돈까스 13,000원이 있습니다. 매일 11:00~21:50(브레이크 15:00~16:00, 라스트오더 21:00), 1층 주차·유아의자·예약이 가능합니다.
 
 ## 산채보리밥·쭈꾸미: 오대산
 
-<p id="store-5" class="place-head"><strong>오대산원조쭈꾸미볶음 연수직영점</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20오대산%20쭈꾸미">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-5" class="place-head"><strong>오대산원조쭈꾸미볶음 연수직영점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/20476776">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/20476776?p=J0IcIdd6EIa8yR13X3tvTg,111.61,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/20476776/menu/list">🍽 메뉴</a></p>
 
 동곡재로 25, 1층의 쭈꾸미집입니다. 쭈꾸미정식 19,000원, 낙지정식 19,000원, 쭈꾸미볶음·낙지볶음 17,000원, 쭈낙찜 58,000원, 쭈꾸미파전 18,000원, 돈가스 12,000원, 청국장 12,000원이 있습니다. 정식에는 나물 5가지가 푸짐하게 나옵니다. 11:00~20:20(브레이크 14:20~15:30, 라스트오더 19:30), 월요일 휴무이며 주차가 가능합니다.
 
 ## 순대국·가성비 한 끼
 
-<p id="store-6" class="place-head"><strong>동춘사골순대국</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20동춘사골순대국">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-6" class="place-head"><strong>동춘사골순대국</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/16632401">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/16632401?p=-QYZYgRfygOJgtQDtF1AwA,123.35,4.25,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/16632401/menu/list">🍽 메뉴</a></p>
 
 동춘동 1117-4의 순대국·수육집입니다. 순대·수육과 곱창 볶음·전골을 내고 주차가 가능합니다. 상세 메뉴와 영업시간은 지도 앱에서 확인하세요.
 

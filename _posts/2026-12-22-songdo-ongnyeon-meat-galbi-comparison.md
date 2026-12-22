@@ -24,31 +24,31 @@ description: "송도·옥련동 일대 고기·갈비·갈매기살 맛집을 �
 
 ## 갈매기살·갈비: 송도갈매기·송도갈비
 
-<p id="store-1" class="place-head"><strong>송도갈매기 본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20송도갈매기">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-1" class="place-head"><strong>송도갈매기 본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/19873094">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/19873094?p=O10AVqeo2OWW4yIvnzwlVQ,-114.17,6.88,78,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/19873094/menu/list">🍽 메뉴</a></p>
 
 1988년 인허가 기준 30년 넘은 갈매기살 전문점(능허대로151번길 25)입니다. 전통 갈매기살 20,000원, 통생갈매기살·마늘갈매기살 22,000원, 소 생갈빗살 26,000원, 한우 육회 35,000원이 있고 점심특선 돼지불고기 15,000원, 봉평 메밀 막국수 11,000원, 우리콩 청국장 12,000원이 있습니다. 매일 11:30~22:00이며 주차·예약·단체·포장이 가능합니다.
 
-<p id="store-2" class="place-head"><strong>송도갈비</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20송도갈비">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-2" class="place-head"><strong>송도갈비</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1793709502">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1793709502?p=ARLkOo3gAQ5ipNJCswtsqQ,-150.39,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1793709502/menu/list">🍽 메뉴</a></p>
 
 옥련동 558-7의 갈비집으로 매일 11:30~21:30 영업합니다. 상세 메뉴·가격·주차는 방문 전 지도 앱에서 확인하세요.
 
 ## 숙성 돼지고기·화로구이: 고집132·마포화로집
 
-<p id="store-3" class="place-head"><strong>고집132</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20고집132">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-3" class="place-head"><strong>고집132</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1361748135">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1361748135?p=C8TJJrsHk8cu1X7Mg61XYg,118.67,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1361748135/menu/list">🍽 메뉴</a></p>
 
 컨베시아대로 50의 제주 숙성 돼지고기 전문점입니다. 도끼갈비, 망치갈비가 유명하고 제주숙성 도끼갈비(2인) 34,000원이 대표입니다. 영업시간·주차는 방문 전 지도 앱에서 확인하세요.
 
-<p id="store-4" class="place-head"><strong>마포화로집</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20마포화로집">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-4" class="place-head"><strong>마포화로집</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1279875380">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1279875380?p=438OS_Bn4eAizz4QnCG9MA,76.85,13.90,80,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1279875380/menu/list">🍽 메뉴</a></p>
 
 송도 권의 화로구이집입니다. 상세 메뉴·영업시간은 방문 전 지도 앱에서 확인하세요.
 
 ## 고기와 함께 먹는 냉면·쭈꾸미
 
-<p id="store-5" class="place-head"><strong>선학동 함흥냉면</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20선학동%20함흥냉면">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-5" class="place-head"><strong>선학동 함흥냉면</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/16503215">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/16503215?p=enBDFvSq3NVPF9QV46bToQ,-93.05,10.00,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/16503215/menu/list">🍽 메뉴</a></p>
 
 선학역 도보 1분 거리(학나래로118번길 33)의 냉면·갈비집입니다. 돼지왕갈비 24,000원, 소양념왕갈비 54,000원, 소양념본갈비 43,000원, 한돈생삼겹살 22,000원, 돼지양념구이 23,000원이 있고 물냉면·비빔냉면 13,000원, 회냉면 14,000원, 영양갈비탕 18,000원, 바지락칼국수 12,000원이 있습니다. 매일 11:00~22:00, 무료 주차(협소)·예약 가능합니다.
 
-<p id="store-6" class="place-head"><strong>오대산원조쭈꾸미볶음 연수직영점</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20오대산%20쭈꾸미">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-6" class="place-head"><strong>오대산원조쭈꾸미볶음 연수직영점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/20476776">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/20476776?p=J0IcIdd6EIa8yR13X3tvTg,111.61,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/20476776/menu/list">🍽 메뉴</a></p>
 
 동춘동(동곡재로 25, 1층)의 쭈꾸미·낙지집입니다. 쭈꾸미정식 19,000원, 낙지정식 19,000원, 쭈꾸미볶음 17,000원, 쭈낙찜(쭈꾸미+낙지) 58,000원, 쭈꾸미파전 18,000원, 돈가스 12,000원이 있습니다. 11:00~20:20(브레이크 14:20~15:30), 월요일 휴무, 주차 가능합니다.
 

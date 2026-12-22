@@ -24,35 +24,35 @@ description: "인천 연수구의 백합·바지락 칼국수, 메밀 막국수,
 
 ## 백합·바지락 칼국수
 
-<p id="store-1" class="place-head"><strong>우이며녹 백합칼국수 송도본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20우이며녹">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-1" class="place-head"><strong>우이며녹 백합칼국수 송도본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1935595331">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1935595331?p=5VOW8WsIj9WLhT33oXJNjA,46.49,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1935595331/menu/list">🍽 메뉴</a></p>
 
 1997년부터 2대째 이어온 백합칼국수집(센트럴로 263, ibs타워 1층)입니다. 백합칼국수 13,000원, 한우 차돌칼국수(얼큰·담백) 17,000원, 얼큰해물칼국수 14,000원, 들기름 막국수 10,000원, 만두튀김 8,000원이 있습니다. 무료 주차·아기의자가 있고 매일 11:00~22:00(라스트오더 21:00)입니다.
 
-<p id="store-2" class="place-head"><strong>윤가네 바지락칼국수</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20윤가네%20칼국수">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-2" class="place-head"><strong>윤가네 바지락칼국수</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/11817337">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/11817337?p=vfflV_cgr_KEI0ncMpwZ2g,-98.86,16.12,80,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/11817337/menu/list">🍽 메뉴</a></p>
 
 1995년 개업한 청량산 자락(청룡로30번길 2)의 칼국수집입니다. 바지락칼국수 11,000원, 들깨수제비 12,000원, 해물파전 16,000원, 만두 7,000원이 있고 보리밥이 먼저 나옵니다. 화~일 11:00~16:00(라스트오더 15:00), 월요일 휴무, 주차 가능합니다.
 
-<p id="store-3" class="place-head"><strong>바지락왕창칼국수 연수본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20바지락왕창칼국수">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-3" class="place-head"><strong>바지락왕창칼국수 연수본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1158853593">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1158853593?p=IXxCVekTDyf-503msmj7Mw,-150.44,10.00,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1158853593/menu/list">🍽 메뉴</a></p>
 
 연수동(용담로85번길 32, 1층 104호)의 가성비 칼국수집입니다. 바지락왕창칼국수 8,000원, 통다리닭칼국수 9,000원, 바지락탕 15,000원, 바지락왕창 순두부찌개 10,000원, 철판쭈꾸미(2인) 30,000원, 쭈꾸미덮밥 12,000원이 있습니다. 매일 11:00~21:30(라스트오더 20:50)이며 연중무휴입니다.
 
 ## 메밀 막국수·옹심이
 
-<p id="store-4" class="place-head"><strong>강릉해변메밀막국수 송도점</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20강릉해변%20메밀막국수">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-4" class="place-head"><strong>강릉해변메밀막국수 송도점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1271925448">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1271925448?p=MA6ixv3nen4u9Q48BKjeow,71.35,15.01,90,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1271925448/menu/list">🍽 메뉴</a></p>
 
 1996년 개업한 동춘동(능허대로267번길 12)의 막국수집입니다. 주문과 동시에 뽑는 생메밀로 메밀물막국수 10,000원, 메밀비빔막국수 11,000원, 메밀회막국수 13,000원, 메밀옹심이칼국수 11,000원, 메밀장칼국수 10,000원, 감자옹심이 13,000원, 메밀전 12,000원이 있습니다. 화~일 10:00~20:30(라스트오더 20:00), 월요일 휴무, 무료 주차·예약 가능합니다.
 
-<p id="store-7" class="place-head"><strong>백령옥</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20백령옥">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-7" class="place-head"><strong>백령옥</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/36630854">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/36630854?p=cOlOwEX9PXFaWARAEQJ8RQ,-88.34,11.38,45,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/36630854/menu/list">🍽 메뉴</a></p>
 
 솔밭로 15의 모범음식점으로 메밀칼국수와 메밀수육이 대표입니다. 영업시간은 방문 전 지도 앱에서 확인하세요.
 
 ## 샤브칼국수·보양 칼국수
 
-<p id="store-5" class="place-head"><strong>가회동샤브칼국수 송도컨벤시아점</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20가회동%20샤브칼국수">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-5" class="place-head"><strong>가회동샤브칼국수 송도컨벤시아점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1266597254">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1266597254?p=AknNXKWak8s_o6dc0fzJ6A,-58.22,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1266597254/menu/list">🍽 메뉴</a></p>
 
 송도 컨벤시아 권의 샤브칼국수집으로 소고기 미나리샤브가 대표 메뉴입니다. 영업시간·주차는 방문 전 지도 앱에서 확인하세요.
 
-<p id="store-6" class="place-head"><strong>해목정 연수본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20해목정">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-6" class="place-head"><strong>해목정 연수본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1990508473">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1990508473?p=QwQdEmtpjKpfTe4NBysuTA,-127.92,5.11,90,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1990508473/menu/list">🍽 메뉴</a></p>
 
 연수역 1번 출구 122m(벚꽃로 120, 2층)의 식사 메뉴로 보양 알곤이칼국수 13,000원, 보양 버섯칼국수 9,000원, 푸짐한 동죽칼국수 8,800원(평일 점심 할인), 살얼음 냉칼국수 9,000원이 있습니다. 매일 11:00~21:50(브레이크 15:00~16:00, 라스트오더 21:00), 1층 주차가 가능합니다.
 

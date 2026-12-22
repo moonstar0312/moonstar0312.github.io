@@ -24,35 +24,35 @@ description: "인천 연수구에서 아이·부모님과 차로 가기 좋은 �
 
 ## 아이 동반: 들밥차반·을왕리 꾸덕집
 
-<p id="store-1" class="place-head"><strong>들밥차반 송도점</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20들밥차반">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-1" class="place-head"><strong>들밥차반 송도점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1101320473">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1101320473?p=viG1KiQIg36wUjGDJ2Xg0w,69.38,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1101320473/menu/list">🍽 메뉴</a></p>
 
 인천대입구역 5번 출구 도보 4분(하모니로 158, A동 지하 1층)의 한정식집입니다. 평일 점심특선 들밥정식 14,900원, 생선구이정식 한상차반 19,900원, 한돈보쌈 한상 23,000원, 황금어장 모듬구이 27,000원이 있고 어린이 가자미·어린이 돈까스(각 11,000원) 메뉴가 있습니다. 룸(5~12명)·단체석(최대 300명)·유아의자·주차가 됩니다. 매일 11:00~21:00(브레이크 15:00~17:00).
 
-<p id="store-2" class="place-head"><strong>을왕리 꾸덕집 송도직영점</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20을왕리%20꾸덕집">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-2" class="place-head"><strong>을왕리 꾸덕집 송도직영점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1639203671">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1639203671?p=ngCanvG14pCuwmUA1d_3lg,125.22,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1639203671/menu/list">🍽 메뉴</a></p>
 
 오네스타몰 3층(송도국제대로 157)의 숯불 생선구이집입니다. 모듬생선구이 18,000원, 고등어·임연수구이 15,000원, 한우청국장 정식 15,000원이 있고 생선구이 정식은 2인 이상 주문입니다. 13찬·미역국·쌀밥·누룽지가 함께 나오고 무료 주차·아기의자가 있습니다.
 
 ## 부모님 모시기: 건강밥상 심마니·해목정
 
-<p id="store-3" class="place-head"><strong>건강밥상 심마니</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20건강밥상%20심마니">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-3" class="place-head"><strong>건강밥상 심마니</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/597406468">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/597406468?p=wFAbmngAeHpfDx7DV7UlKg,114.41,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/597406468/menu/list">🍽 메뉴</a></p>
 
 송도(하모니로138번길 11)의 한식·보양식집입니다. 건강밥상 한정식 21,900원, 영약삼계탕 19,000원, 일품 돼지갈비정식 23,900원(2인 이상), 명품 우대갈비찜 정식 36,900원(2인 이상), 십전대보백숙 79,000원, 한방녹두닭 13,000원, 곤드레돌솥밥 7,000원이 있습니다. 개별룸과 무료 주차(건물 지하주차장)가 있고 매일 11:00~22:00 운영합니다.
 
-<p id="store-4" class="place-head"><strong>해목정 연수본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20해목정">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-4" class="place-head"><strong>해목정 연수본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1990508473">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1990508473?p=QwQdEmtpjKpfTe4NBysuTA,-127.92,5.11,90,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1990508473/menu/list">🍽 메뉴</a></p>
 
 연수역 1번 출구 122m(벚꽃로 120, 2층)의 해물·갈비찜집입니다. 매콤돼지갈비찜 37,000원, 보양 알곤이칼국수 13,000원이 있고 해물갈비찜 A세트 60,000원이 있습니다. 1층 주차·유아의자·예약이 가능하며 11:00~21:50(브레이크 15:00~16:00) 운영합니다.
 
 ## 가성비 가족 식사: 우이며녹·선학동 함흥냉면·박만배아리랑보쌈
 
-<p id="store-5" class="place-head"><strong>우이며녹 백합칼국수</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20우이며녹">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-5" class="place-head"><strong>우이며녹 백합칼국수</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1935595331">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1935595331?p=5VOW8WsIj9WLhT33oXJNjA,46.49,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1935595331/menu/list">🍽 메뉴</a></p>
 
 센트럴로 263(ibs타워 1층)의 백합칼국수집입니다. 백합칼국수 13,000원, 한우 차돌칼국수 17,000원이 있고 무료 주차·아기의자가 있습니다.
 
-<p id="store-6" class="place-head"><strong>선학동 함흥냉면</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20선학동%20함흥냉면">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-6" class="place-head"><strong>선학동 함흥냉면</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/16503215">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/16503215?p=enBDFvSq3NVPF9QV46bToQ,-93.05,10.00,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/16503215/menu/list">🍽 메뉴</a></p>
 
 선학역 도보 1분 거리(학나래로118번길 33)의 냉면·갈비집입니다. 돼지왕갈비 24,000원, 물냉면 13,000원, 영양갈비탕 18,000원, 바지락칼국수 12,000원이 있습니다. 무료 주차는 협소하고 예약·단체가 가능합니다.
 
-<p id="store-7" class="place-head"><strong>박만배아리랑보쌈 선학점</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20박만배아리랑보쌈">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-7" class="place-head"><strong>박만배아리랑보쌈 선학점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/2096207921">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/2096207921?p=CatbLhUUXJMdyiy4hf8V9Q,99.58,5.00,62,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/2096207921/menu/list">🍽 메뉴</a></p>
 
 선학역 3번 출구 도보 3분(경원대로467번길 3)의 보쌈집입니다. 반반보쌈(소) 44,000원이 대표이고 보쌈을 주문하면 칼국수 또는 막국수를 서비스로 줍니다. 매장 앞 전용 주차 공간이 있고 매일 11:00~22:00 운영합니다.
 

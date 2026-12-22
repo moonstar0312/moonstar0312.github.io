@@ -23,7 +23,7 @@ description: "한성대입구역과 성북천 산책로 주변의 맛집·카페
 
 ## 저녁: 종로곱창
 
-<p id="store-1" class="place-head"><strong>종로곱창</strong> <a class="map-btn" href="https://map.naver.com/p/search/%EC%A2%85%EB%A1%9C%EA%B3%B1%EC%B0%BD%20%ED%95%9C%EC%84%B1%EB%8C%80%EC%9E%85%EA%B5%AC%EC%97%AD">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-1" class="place-head"><strong>종로곱창</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/33484487">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/33484487?p=js12K9wV4FIm1P_iTNeLTg,131.92,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/33484487/menu/list">🍽 메뉴</a></p>
 
 한성대입구역 1번 출구에서 도보 2분(동소문로6길 8) 거리입니다. 1985년 인허가 기준 40년 가까이 된 곱창집으로, 야채곱창 13,000원, 알창볶음 14,000원, 소금막창 15,000원, 양념막창 15,000원, 철판닭갈비 13,000원, 뼈없는닭발 13,000원이 있습니다. 초벌되어 나오는 막창을 불에 마저 구워 먹고, 마무리로 볶음밥 2,000원을 추가하는 조합이 인기입니다. 기본으로 나오는 미역냉국도 개운합니다.
 
@@ -33,19 +33,19 @@ description: "한성대입구역과 성북천 산책로 주변의 맛집·카페
 
 ## 낮: 빵지순례 베이커리
 
-<p id="store-2" class="place-head"><strong>나폴레옹과자점 성북본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/%EB%82%98%ED%8F%B4%EB%A0%88%EC%98%B9%EA%B3%BC%EC%9E%90%EC%A0%90%20%EC%84%B1%EB%B6%81%EB%B3%B8%EC%A0%90">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-2" class="place-head"><strong>나폴레옹과자점 성북본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/11627707">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/11627707?p=A8-cvU9wnKOO_zEIw_Zr6w,-106.05,32.31,80,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/11627707/menu/list">🍽 메뉴</a></p>
 
 1968년 문을 연 서울 3대 빵집 중 하나로, 한성대입구역 5번 출구에서 40m 거리(성북로 7)입니다. 1층은 제과점, 2층은 카페로 되어 있습니다. 고소한맛 사라다빵 6,000원, 크림빵·통팥빵 3,300원, 크로와상 4,500원, 뜯어먹는치즈빵 6,500원, 구로칸토 슈니탱 28,000원대가 대표입니다. 매일 09:00~20:30까지 열고 추석에는 휴무입니다. 기계식 타워 주차장과 발렛이 있으며 구매 금액에 따라 무료 주차 시간이 제공됩니다.
 
-<p id="store-3" class="place-head"><strong>성북천카페</strong> <a class="map-btn" href="https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EC%B2%9C%EC%B9%B4%ED%8E%98">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-3" class="place-head"><strong>성북천카페</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1206606784">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1206606784?p=d_d7a5TcUc_hCI7vHk7V_Q,-57.59,14.33,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1206606784/menu/list">🍽 메뉴</a></p>
 
 성북천 바로 옆(삼선교로 10 1층)에 있는 크로플 전문 카페입니다. 프랑스 직수입 생지로 구운 플레인 크로플 3,000원, 각종 토핑 크로플 3,500원, 크로플 세트(기본 1개+토핑 3개) 12,000원, 아메리카노 3,000원으로 가격이 착합니다. 08:30~21:30까지 열고 라스트오더는 20:30입니다.
 
-<p id="store-5" class="place-head"><strong>아일(isle)</strong> <a class="map-btn" href="https://map.naver.com/p/search/%EC%95%84%EC%9D%BC%20isle%20%EC%84%B1%EB%B6%81%20%EB%B2%A0%EC%9D%B4%EC%BB%A4%EB%A6%AC">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-5" class="place-head"><strong>아일(isle)</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1212622367">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1212622367?p=9uCGsRRv2ROZcT9d1Z8ZJw,125.05,10.00,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1212622367/menu/list">🍽 메뉴</a></p>
 
 성북천 앞 삼선교로11길 34의 베이커리 카페입니다. 계절마다 바뀌는 컵케이크(7,000원)와 파운드케이크(6,000원), 아메리카노 5,000원·라떼 5,500원·크림 얼그레이 6,000원이 있습니다. 포장하면 음료 1,000원 할인이 되고, 앞에 성북천이 있어 커피를 들고 산책하기 좋습니다. 주차 공간은 없습니다.
 
-<p id="store-6" class="place-head"><strong>킵업커피로스터스</strong> <a class="map-btn" href="https://map.naver.com/p/search/%ED%82%B5%EC%97%85%EC%BB%A4%ED%94%BC%EB%A1%9C%EC%8A%A4%ED%84%B0%EC%8A%A4">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-6" class="place-head"><strong>킵업커피로스터스</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1688995241">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1688995241?p=-JAI7lCw87XR7_fqTE61Ow,168.84,7.69,52,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1688995241/menu/list">🍽 메뉴</a></p>
 
 삼선교로 24의 작은 로스터리 카페입니다. 아메리카노 4,000원, 카페라떼 5,000원, 아인슈페너 5,500원이고 좌석이 적어 테이크아웃 손님이 많습니다. 09:00~18:00까지 엽니다.
 

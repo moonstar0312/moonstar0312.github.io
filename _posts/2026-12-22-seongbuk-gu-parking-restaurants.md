@@ -27,72 +27,72 @@ description: "성북구에서 차로 가기 편한 주차 가능 맛집을 모�
 
 ## 성북동 드라이브 코스: 북악스카이웨이 → 대사관로
 
-성북동은 북악스카이웨이 드라이브 코스와 이어집니다. 차로 갔다면 대사관로 일대([성북동면옥집](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%EB%A9%B4%EC%98%A5%EC%A7%91) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%EB%A9%B4%EC%98%A5%EC%A7%91)·[성북동 빵공장](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EB%B9%B5%EA%B3%B5%EC%9E%A5) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EB%B9%B5%EA%B3%B5%EC%9E%A5))에 주차를 하고, 발렛을 이용하거나 성북로 쪽 공영주차장([금왕돈까스](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EA%B8%88%EC%99%95%EB%8F%88%EA%B9%8C%EC%8A%A4) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EA%B8%88%EC%99%95%EB%8F%88%EA%B9%8C%EC%8A%A4))으로 이동하면 동선이 깔끔합니다.
+성북동은 북악스카이웨이 드라이브 코스와 이어집니다. 차로 갔다면 대사관로 일대([성북동면옥집](https://map.naver.com/p/entry/place/37101627) [📷 사진·메뉴](https://map.naver.com/p/entry/place/37101627)·[성북동 빵공장](https://map.naver.com/p/entry/place/63234658) [📷 사진·메뉴](https://map.naver.com/p/entry/place/63234658))에 주차를 하고, 발렛을 이용하거나 성북로 쪽 공영주차장([금왕돈까스](https://map.naver.com/p/entry/place/11591181) [📷 사진·메뉴](https://map.naver.com/p/entry/place/11591181))으로 이동하면 동선이 깔끔합니다.
 
 1. **북악스카이웨이·팔각정**에서 드라이브와 전망
-2. **성북동면옥집** 또는 **[성북동누룽지백숙](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EB%88%84%EB%A3%BD%EC%A7%80%EB%B0%B1%EC%88%99)**에서 점심 (발렛 3,000원 / 전용 주차장) [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EB%88%84%EB%A3%BD%EC%A7%80%EB%B0%B1%EC%88%99)
+2. **성북동면옥집** 또는 **[성북동누룽지백숙](https://map.naver.com/p/entry/place/11727585)**에서 점심 (발렛 3,000원 / 전용 주차장) [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/entry/place/11727585)
 3. **성북동 빵공장**에서 커피와 식빵 (발렛 4시간 3,000원)
-4. **[쌍다리돼지불백](https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%EC%8C%8D%EB%8B%A4%EB%A6%AC%EB%8F%BC%EC%A7%80%EB%B6%88%EB%B0%B1)**에서 이른 저녁 (자체 주차장·발렛) [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%EC%8C%8D%EB%8B%A4%EB%A6%AC%EB%8F%BC%EC%A7%80%EB%B6%88%EB%B0%B1)
+4. **[쌍다리돼지불백](https://map.naver.com/p/entry/place/11707538)**에서 이른 저녁 (자체 주차장·발렛) [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/entry/place/11707538)
 
 ## 성북동: 발렛·전용 주차장이 있는 곳
 
-<p id="store-1" class="place-head"><strong>쌍다리돼지불백 본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%EC%8C%8D%EB%8B%A4%EB%A6%AC%EB%8F%BC%EC%A7%80%EB%B6%88%EB%B0%B1">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-1" class="place-head"><strong>쌍다리돼지불백 본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/11707538">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/11707538?p=12p2zWNnNyWI7-rJr1VM9Q,-98.09,0.64,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/11707538/menu/list">🍽 메뉴</a></p>
 
 가게 앞과 뒤편에 자체 주차장이 있고 발렛도 가능합니다. 다만 식사가 끝난 뒤 계속 주차하면 30분당 요금이 붙는다는 안내가 있으니, 다른 가게를 함께 볼 때는 차를 빼는 것이 좋습니다
 
-<p id="store-3" class="place-head"><strong>성북동면옥집</strong> <a class="map-btn" href="https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%EB%A9%B4%EC%98%A5%EC%A7%91">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-3" class="place-head"><strong>성북동면옥집</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/37101627">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/37101627?p=2KG3bpvAXS4KSvAxRnJ6-w,152.33,10.78,100,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/37101627/menu/list">🍽 메뉴</a></p>
 
 어렵지 않게 발렛(3,000원)을 이용할 수 있습니다. 6인 이상은 네이버 예약을 받습니다
 
-<p id="store-4" class="place-head"><strong>성북동 빵공장</strong> <a class="map-btn" href="https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EB%B9%B5%EA%B3%B5%EC%9E%A5">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-4" class="place-head"><strong>성북동 빵공장</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/63234658">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/63234658?p=JDqVWX4pRAXvJjA8iAyPUw,178.38,10.00,100,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/63234658/menu/list">🍽 메뉴</a></p>
 
 면옥집과 같은 주차장을 씁니다. 발렛 4시간 3,000원
 
-<p id="store-2" class="place-head"><strong>성북동누룽지백숙</strong> <a class="map-btn" href="https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EB%88%84%EB%A3%BD%EC%A7%80%EB%B0%B1%EC%88%99">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-2" class="place-head"><strong>성북동누룽지백숙</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/11727585">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/11727585?p=CYrbx4HswrlrxnQo_OM6xQ,-175.23,10.00,100,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/11727585/menu/list">🍽 메뉴</a></p>
 
 음식점 주변 약 15대, 북쪽 우정의 공원 위쪽 별도 주차장 약 20대 규모입니다. 오르막이라 주차요원 안내를 따라야 합니다
 
-<p id="store-5" class="place-head"><strong>금왕돈까스 본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EA%B8%88%EC%99%95%EB%8F%88%EA%B9%8C%EC%8A%A4">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-5" class="place-head"><strong>금왕돈까스 본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/11591181">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/11591181?p=DT22qFwkU53D0pVtSgaVCg,-48.82,8.75,80,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/11591181/menu/list">🍽 메뉴</a></p>
 
 전용 주차장은 없지만 가게 앞·옆·길 건너 성북구 공영주차장(10분당 300원)이 있어 편합니다
 
 ## 길음·미아사거리: 발렛과 백화점 주차
 
-<p id="store-6" class="place-head"><strong>갈비명가이상 길음신관</strong> <a class="map-btn" href="https://map.naver.com/p/search/%EA%B0%88%EB%B9%84%EB%AA%85%EA%B0%80%EC%9D%B4%EC%83%81%20%EA%B8%B8%EC%9D%8C%EC%8B%A0%EA%B4%80">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-6" class="place-head"><strong>갈비명가이상 길음신관</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/11852057">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/11852057?p=TE9SWfuWCMn79PYpvvzrfg,86.00,9.38,90,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/11852057/menu/list">🍽 메뉴</a></p>
 
 건물 1층 전체가 주차장이고 무료 발렛을 해 줍니다. 길음역 10번 출구 도보 1분 거리라 대중교통도 편합니다. 룸(4~20인)과 유아의자가 있습니다
 
-<p id="store-7" class="place-head"><strong>현대백화점 미아점</strong> <a class="map-btn" href="https://map.naver.com/p/search/%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-7" class="place-head"><strong>현대백화점 미아점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/12133946">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/12133946?p=mQGbs2kTXNkH6IhxpBreRg,-101.52,4.34,120,Float">🚶 로드뷰</a></p>
 
-지하 2~5층 광폭 주차장. 최초 30분 무료, 이후 10분당 1,000원이고 1만 원 이상 1시간·3만 원 이상 2시간·5만 원 이상 3시간 무료입니다. 9층 식당가와 B1 푸드코트, 8층 [빕스](https://map.naver.com/p/search/%EB%B9%95%EC%8A%A4%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90) [📷 사진·메뉴](https://map.naver.com/p/search/%EB%B9%95%EC%8A%A4%20%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%AF%B8%EC%95%84%EC%A0%90)가 있어 가족 모임 장소로 무난합니다
+지하 2~5층 광폭 주차장. 최초 30분 무료, 이후 10분당 1,000원이고 1만 원 이상 1시간·3만 원 이상 2시간·5만 원 이상 3시간 무료입니다. 9층 식당가와 B1 푸드코트, 8층 [빕스](https://map.naver.com/p/entry/place/2097679810) [📷 사진·메뉴](https://map.naver.com/p/entry/place/2097679810)가 있어 가족 모임 장소로 무난합니다
 
-<p id="store-9" class="place-head"><strong>밀탄 성신여대 본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/%EB%B0%80%ED%83%84%20%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80%20%EB%B3%B8%EC%A0%90">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-9" class="place-head"><strong>밀탄 성신여대 본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1284516279">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1284516279?p=XP5id7NrEStMeeTBe5k_Iw,107.85,7.49,57,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1284516279/menu/list">🍽 메뉴</a></p>
 
 주차가 무료이고 콜키지도 무료입니다. 성신여대입구역 1번 출구 도보 5분
 
 ## 안암·성신여대: 주차 가능한 대안
 
-<p id="store-8" class="place-head"><strong>동우설렁탕 본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/%EB%8F%99%EC%9A%B0%EC%84%A4%EB%A0%81%ED%83%95%20%EC%95%88%EC%95%94">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-8" class="place-head"><strong>동우설렁탕 본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/19873792">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/19873792?p=fIg5ukTS52s7_wuAruFVFA,15.75,-7.30,100,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/19873792/menu/list">🍽 메뉴</a></p>
 
 매장 앞 주차가 가능합니다(설렁탕 12,000원, 일요일 휴무)
 
-<p id="store-10" class="place-head"><strong>포썸</strong> <a class="map-btn" href="https://map.naver.com/p/search/%ED%8F%AC%EC%8D%B8%20%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-10" class="place-head"><strong>포썸</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1083590283">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1083590283?p=NdpDa9CmhzGZ34T0wQ60BQ,-54.98,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1083590283/menu/list">🍽 메뉴</a></p>
 
 주차 가능으로 안내되어 있습니다(소고기 쌀국수 10,000원)
 
-- **[이공김밥](https://map.naver.com/p/search/%EC%9D%B4%EA%B3%B5%EA%B9%80%EB%B0%A5%20%EC%95%88%EC%95%94%EB%B3%B8%EC%A0%90) 안암본점**: 주차 가능 표시가 있습니다(이공김밥 3,500원) [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/search/%EC%9D%B4%EA%B3%B5%EA%B9%80%EB%B0%A5%20%EC%95%88%EC%95%94%EB%B3%B8%EC%A0%90)
-- **[이자카야우츠로](https://map.naver.com/p/search/%EC%9D%B4%EC%9E%90%EC%B9%B4%EC%95%BC%EC%9A%B0%EC%B8%A0%EB%A1%9C%20%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80%EC%A0%90) 성신여대점**: 주차·예약이 가능합니다 [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/search/%EC%9D%B4%EC%9E%90%EC%B9%B4%EC%95%BC%EC%9A%B0%EC%B8%A0%EB%A1%9C%20%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80%EC%A0%90)
-- **[수연산방](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EC%88%98%EC%97%B0%EC%82%B0%EB%B0%A9)**: 소형 주차가 가능하지만 공간이 좁아 성북동 공영주차장을 함께 고려하세요 [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EC%88%98%EC%97%B0%EC%82%B0%EB%B0%A9)
+- **[이공김밥](https://map.naver.com/p/entry/place/1662373934) 안암본점**: 주차 가능 표시가 있습니다(이공김밥 3,500원) [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/entry/place/1662373934)
+- **[이자카야우츠로](https://map.naver.com/p/entry/place/1446972126) 성신여대점**: 주차·예약이 가능합니다 [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/entry/place/1446972126)
+- **[수연산방](https://map.naver.com/p/entry/place/11569524)**: 소형 주차가 가능하지만 공간이 좁아 성북동 공영주차장을 함께 고려하세요 [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/entry/place/11569524)
 
 ## 주차가 어려운 곳(대중교통 추천)
 
 | 식당 | 이유 |
 | --- | --- |
-| [온달왕돈까스](https://map.naver.com/p/search/%EC%98%A8%EB%8B%AC%EC%99%95%EB%8F%88%EA%B9%8C%EC%8A%A4%EC%B9%98%ED%82%A8%ED%98%B8%ED%94%84) 치킨호프 | 전용 주차장 없음. 국민은행 주차장 500원 할인 |
-| [태조감자국](https://map.naver.com/p/search/%ED%83%9C%EC%A1%B0%EA%B0%90%EC%9E%90%EA%B5%AD%20%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80) | 주차장 없음. 성신여대입구역 2번 출구 도보 5분 |
-| [삼통치킨](https://map.naver.com/p/search/%EC%95%88%EC%95%94%20%EC%82%BC%ED%86%B5%EC%B9%98%ED%82%A8) | 주차 불가. 안암역 3번 출구 도보권 |
-| [안동반점](https://map.naver.com/p/search/%EB%B3%B4%EB%AC%B8%EB%8F%99%20%EC%95%88%EB%8F%99%EB%B0%98%EC%A0%90) | 주차 불가. 보문역 4번 출구 도보권 |
-| [종로곱창](https://map.naver.com/p/search/%EC%A2%85%EB%A1%9C%EA%B3%B1%EC%B0%BD%20%ED%95%9C%EC%84%B1%EB%8C%80%EC%9E%85%EA%B5%AC%EC%97%AD) | 전용 주차장 없음. 한성대입구역 1번 출구 도보 2분 |
+| [온달왕돈까스](https://map.naver.com/p/entry/place/1566182638) 치킨호프 | 전용 주차장 없음. 국민은행 주차장 500원 할인 |
+| [태조감자국](https://map.naver.com/p/entry/place/228291519) | 주차장 없음. 성신여대입구역 2번 출구 도보 5분 |
+| [삼통치킨](https://map.naver.com/p/entry/place/12852337) | 주차 불가. 안암역 3번 출구 도보권 |
+| [안동반점](https://map.naver.com/p/entry/place/1205234878) | 주차 불가. 보문역 4번 출구 도보권 |
+| [종로곱창](https://map.naver.com/p/entry/place/33484487) | 전용 주차장 없음. 한성대입구역 1번 출구 도보 2분 |
 
 ## 드라이브·가족 모임 체크리스트
 
@@ -112,6 +112,6 @@ description: "성북구에서 차로 가기 편한 주차 가능 맛집을 모�
 갈비명가이상 길음신관(개별 룸·무료 발렛)과 현대백화점 미아점 식당가(주차 편의·다양한 업종)가 적합합니다. 성북동면옥집도 6인 이상 예약이 가능합니다.
 
 **Q. 주차가 안 되는 곳은 어떻게 가나요?**
-[온달왕돈까스](https://map.naver.com/p/search/%EC%98%A8%EB%8B%AC%EC%99%95%EB%8F%88%EA%B9%8C%EC%8A%A4%EC%B9%98%ED%82%A8%ED%98%B8%ED%94%84) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%98%A8%EB%8B%AC%EC%99%95%EB%8F%88%EA%B9%8C%EC%8A%A4%EC%B9%98%ED%82%A8%ED%98%B8%ED%94%84)·[태조감자국](https://map.naver.com/p/search/%ED%83%9C%EC%A1%B0%EA%B0%90%EC%9E%90%EA%B5%AD%20%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80) [📷 사진·메뉴](https://map.naver.com/p/search/%ED%83%9C%EC%A1%B0%EA%B0%90%EC%9E%90%EA%B5%AD%20%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80)은 성신여대입구역, [삼통치킨](https://map.naver.com/p/search/%EC%95%88%EC%95%94%20%EC%82%BC%ED%86%B5%EC%B9%98%ED%82%A8) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%95%88%EC%95%94%20%EC%82%BC%ED%86%B5%EC%B9%98%ED%82%A8)·[안동반점](https://map.naver.com/p/search/%EB%B3%B4%EB%AC%B8%EB%8F%99%20%EC%95%88%EB%8F%99%EB%B0%98%EC%A0%90) [📷 사진·메뉴](https://map.naver.com/p/search/%EB%B3%B4%EB%AC%B8%EB%8F%99%20%EC%95%88%EB%8F%99%EB%B0%98%EC%A0%90)은 안암역·보문역, [종로곱창](https://map.naver.com/p/search/%EC%A2%85%EB%A1%9C%EA%B3%B1%EC%B0%BD%20%ED%95%9C%EC%84%B1%EB%8C%80%EC%9E%85%EA%B5%AC%EC%97%AD) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%A2%85%EB%A1%9C%EA%B3%B1%EC%B0%BD%20%ED%95%9C%EC%84%B1%EB%8C%80%EC%9E%85%EA%B5%AC%EC%97%AD)은 한성대입구역에서 도보로 가면 됩니다.
+[온달왕돈까스](https://map.naver.com/p/entry/place/1566182638) [📷 사진·메뉴](https://map.naver.com/p/entry/place/1566182638)·[태조감자국](https://map.naver.com/p/entry/place/228291519) [📷 사진·메뉴](https://map.naver.com/p/entry/place/228291519)은 성신여대입구역, [삼통치킨](https://map.naver.com/p/entry/place/12852337) [📷 사진·메뉴](https://map.naver.com/p/entry/place/12852337)·[안동반점](https://map.naver.com/p/entry/place/1205234878) [📷 사진·메뉴](https://map.naver.com/p/entry/place/1205234878)은 안암역·보문역, [종로곱창](https://map.naver.com/p/entry/place/33484487) [📷 사진·메뉴](https://map.naver.com/p/entry/place/33484487)은 한성대입구역에서 도보로 가면 됩니다.
 
 > 확인 기준: 각 매장과 백화점의 공개 안내를 2026년 12월 22일 기준으로 정리했습니다. 영업시간·가격·주차 요금은 매장 사정에 따라 바뀔 수 있으니 방문 전 네이버 지도·카카오맵에서 최신 정보를 꼭 확인하세요.

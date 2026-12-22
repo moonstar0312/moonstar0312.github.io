@@ -24,35 +24,35 @@ description: "송도국제도시에서 데이트·기념일 저녁으로 가기 
 
 ## 기념일 저녁: 툴롱·임파스토
 
-<p id="store-1" class="place-head"><strong>툴롱</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20툴롱">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-1" class="place-head"><strong>툴롱</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/37392057">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/37392057?p=6pIysM7UO9X7T39qfPWc9g,124.62,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/37392057/menu/list">🍽 메뉴</a></p>
 
 인천타워대로132번길 30(휴먼빌파크 208호)의 컨템포러리 다이닝입니다. 크러스트 감자스프 15,000원, 부드러운 문어요리 25,000원, 딱새우 비스크 파스타 29,000원, 토시살 스테이크 49,000원과 방어 세비체가 대표입니다. 11:30~21:50(브레이크 15:00~17:30, 점심 주문 마감 14:00·저녁 20:30)이며 예약은 전화(032-831-2003) 또는 캐치테이블로 합니다. 기념일·데이트 방문이 많아 미리 예약하는 것이 좋습니다.
 
-<p id="store-2" class="place-head"><strong>임파스토</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20임파스토">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-2" class="place-head"><strong>임파스토</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/37864786">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/37864786?p=uj0h-ZoXQ8ti0VSGR6JPHw,26.79,16.13,90,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/37864786/menu/list">🍽 메뉴</a></p>
 
 아트센터대로 203(아트포레 B동 1층 138호)의 수제 생면 파스타집입니다. 구운 뇨끼 22,000원, 알리오올리오 20,000원, 라자냐 25,000원이 대표입니다. 11:30~22:00(브레이크 15:30~17:30, 라스트오더 점심 14:30·저녁 20:30), 월요일 휴무이며 캐치테이블로 예약합니다. 매장이 크지 않아 저녁은 예약을 권장합니다.
 
 ## 일식·초밥: 스시사쿠·스시도쿠·죠죠·사토리
 
-<p id="store-3" class="place-head"><strong>스시사쿠 송도</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20스시사쿠">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-3" class="place-head"><strong>스시사쿠 송도</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1845188752">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1845188752?p=mRkUXoW2HDMLVViS2xb0Dw,127.05,1.66,80,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1845188752/menu/list">🍽 메뉴</a></p>
 
 테크노파크역 420m 거리(송도과학로16번길 13-18)의 초밥집입니다. 런치A 18,000원, 런치B 25,000원, 스시A 22,000원, 스시B 30,000원, 사시미&스시 A 45,000원이 있고 조용한 일본식 분위기입니다. 매일 11:30~21:30(브레이크 15:00~17:30), 주차 가능합니다.
 
-<p id="store-4" class="place-head"><strong>스시도쿠 더송도</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20스시도쿠">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-4" class="place-head"><strong>스시도쿠 더송도</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1000410917">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1000410917?p=ngCanvG14pCuwmUA1d_3lg,125.20,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1000410917/menu/list">🍽 메뉴</a></p>
 
 오네스타몰 2층(송도국제대로 157)의 초밥 정식집입니다. 본품 19,900원, 명품 25,900원, 특품 35,900원, 어린이 정식 9,900원이 있고 2시간 무료 주차가 됩니다. 11:00~21:00(휴게 14:30~17:00) 운영합니다.
 
-<p id="store-5" class="place-head"><strong>죠죠 트리플스트리트점</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20죠죠">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-5" class="place-head"><strong>죠죠 트리플스트리트점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1345889238">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1345889238?p=t03jupV1utUDXPxKiieWsw,46.24,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1345889238/menu/list">🍽 메뉴</a></p>
 
 트리플스트리트 C동 1층(송도과학로16번길 33-3)의 오코노미야끼·몬자야끼집입니다. 죠죠 시그니처 2인 39,000원, 몬자야끼 2인 39,500원, 오코노미야끼 17,000원, 야끼소바 10,000~14,000원이 있습니다. 매일 11:30~23:00(브레이크 15:00~17:00)이라 저녁 늦게까지 가능합니다.
 
-<p id="store-7" class="place-head"><strong>사토리</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20사토리">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-7" class="place-head"><strong>사토리</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1569966476">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1569966476?p=39B6qBhUKVO4zrn7JEwXNg,-59.26,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1569966476/menu/list">🍽 메뉴</a></p>
 
 하모니로 158의 일식집입니다. 상세 메뉴·영업시간·예약 여부는 방문 전 지도 앱에서 확인하세요.
 
 ## 모임·색다른 한 끼: 따룽훠궈
 
-<p id="store-6" class="place-head"><strong>따룽훠궈 송도점</strong> <a class="map-btn" href="https://map.naver.com/p/search/인천%20연수구%20따룽훠궈">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-6" class="place-head"><strong>따룽훠궈 송도점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1308699632">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1308699632?p=Nqr3UM8b3mOchcGjwimbew,-120.06,25.27,90,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1308699632/menu/list">🍽 메뉴</a></p>
 
 센트럴로 160의 사천식 훠궈집입니다. 2인 디너추천세트 66,000원이 대표이고 매장이 넓어 회식에도 적합합니다. 영업시간·예약은 방문 전 지도 앱에서 확인하세요.
 

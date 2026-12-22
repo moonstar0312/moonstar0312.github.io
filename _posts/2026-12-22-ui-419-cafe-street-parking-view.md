@@ -22,27 +22,27 @@ description: "우이동 4.19 카페거리와 북한산 자락의 뷰 카페·대
 
 ## 계곡·산 뷰: 카페 산아래·옥류헌 릴렉스
 
-<p id="store-1" class="place-head"><strong>카페 산아래</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20카페%20산아래">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-1" class="place-head"><strong>카페 산아래</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1499941915">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1499941915?p=A79zWfOatXP3fGSiKYOkyg,65.61,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1499941915/menu/list">🍽 메뉴</a></p>
 
 우이동 계곡 바로 옆(삼양로181길 56)에 있는 대형 카페입니다. 본관·별관·테라스가 있고 곳곳에 큰 창을 내 북한산 풍경이 보입니다. 아메리카노 5,500원, 카페라떼 6,000원, 카페모카 6,000원이 있습니다. 매일 11:00~20:00(라스트오더 19:30) 영업하고 주차장이 넓습니다.
 
-<p id="store-2" class="place-head"><strong>옥류헌 릴렉스</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20옥류헌%20릴렉스">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-2" class="place-head"><strong>옥류헌 릴렉스</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/33875857">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/33875857?p=nX8NjW5vLf8xZFu9zXcrRg,73.80,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/33875857/menu/list">🍽 메뉴</a></p>
 
 우이천·계곡을 바라보는 우이동의 대형 카페(삼양로181길 142)입니다. 단독주택을 개조한 6개 홀로 나뉘어 있고 조용한 노키즈존과 가족을 위한 패밀리존이 따로 있습니다. 직접 만든 음료와 베이커리·브런치를 내고 매일 11:00~22:00 전후로 운영합니다. 무료 대형 주차장과 발렛이 있으며 반려동물 동반은 불가합니다.
 
 ## 4.19로: 몽브루·미즐카페엠
 
-<p id="store-3" class="place-head"><strong>몽브루</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20몽브루">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-3" class="place-head"><strong>몽브루</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1068275528">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1068275528?p=t9sPj9WJm8cGH2NSXPcGGg,116.83,-0.56,42,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1068275528/menu/list">🍽 메뉴</a></p>
 
 4.19로 105의 카페로, 2~3층 통창과 테라스에서 북한산 초입의 은행나무 두 그루가 한눈에 들어옵니다. 아메리카노 5,500원, 로투스크로플 12,000원이 대표이고 매일 11:00~23:00까지 엽니다.
 
-<p id="store-4" class="place-head"><strong>미즐카페엠</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20미즐카페엠">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-4" class="place-head"><strong>미즐카페엠</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1446201981">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1446201981?p=FAcSR3PTFxHMHNUujPR8_g,132.97,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1446201981/menu/list">🍽 메뉴</a></p>
 
 4.19로 107의 통유리 통창 카페입니다. 커피·브런치·디저트를 내고 10:30~22:00(브레이크 15:00~16:30, 라스트오더 21:30) 운영합니다. 주차가 가능하고 저녁 시간대에는 비교적 한산합니다.
 
 ## 북한산우이역 권: 할아버지카페
 
-<p id="store-5" class="place-head"><strong>할아버지카페</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20할아버지카페">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-5" class="place-head"><strong>할아버지카페</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/2019841339">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/2019841339?p=ZhCpH5Ex6BCECTqhM47u1Q,-58.94,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/2019841339/menu/list">🍽 메뉴</a></p>
 
 삼양로173길 40의 카페입니다. 매장이 넓고 청결하며 좌석이 많아 가족 단위 손님이 편하게 이용할 수 있습니다. 월~토 10:00~21:30, 일요일 10:30~22:00 전후로 운영하며 전용 주차장은 없어 인근 교통광장 등 공영주차장을 이용합니다.
 

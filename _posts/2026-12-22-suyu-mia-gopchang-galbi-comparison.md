@@ -24,35 +24,35 @@ description: "수유역·미아사거리 일대 곱창·막창·돼지갈비 맛
 
 ## 돼지갈비·숯불구이
 
-<p id="store-1" class="place-head"><strong>수유갈비산성골</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20산성골">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-1" class="place-head"><strong>수유갈비산성골</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/31558585">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/31558585?p=DUZk1vzRRgIpCiPTrPd1ug,-145.30,14.75,75,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/31558585/menu/list">🍽 메뉴</a></p>
 
 특허 통돌이 초벌 시스템으로 참숯 화로에서 80%가량 미리 구워 나오는 생돼지갈비집입니다. 양념·매운돼지갈비, 삼겹살, 쪽갈비, 한우육회가 있고 평일 점심에는 345특선 갈비정식 19,000원이 있습니다. 룸(10~40명)과 단체석(최대 130명), 지하·지상 주차장이 있습니다.
 
-<p id="store-2" class="place-head"><strong>송원수제숯불갈비</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20송원수제숯불갈비">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-2" class="place-head"><strong>송원수제숯불갈비</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1169711970">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1169711970?p=gMKTFtP9RvenoaHHHnasIQ,-77.82,-2.57,100,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1169711970/menu/list">🍽 메뉴</a></p>
 
 미아사거리역 6번 출구 도보 2분(도봉로13가길 6)의 숯불갈비집입니다. 한돈 수제숯불갈비(300g) 18,000원, 한돈 생갈비(200g) 19,000원, 소갈비살 22,000원이 있고 후식냉면 5,000원, 된장찌개 2,000원이 있습니다. 화요일 휴무, 예약·유아의자·주차 가능(공간 협소).
 
 ## 소곱창·대창·부추곱창
 
-<p id="store-3" class="place-head"><strong>수유곱창 황주집</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20황주집">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-3" class="place-head"><strong>수유곱창 황주집</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/11708442">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/11708442?p=8LOqQ_QJ4UjS-E1uh-YKow,124.35,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/11708442/menu/list">🍽 메뉴</a></p>
 
 3대째 이어온 소곱창집(도봉로 372)입니다. 순곱창 42,000원이 대표이고 볶음밥으로 마무리합니다. 12:00~23:40, 둘째·넷째 일요일 휴무입니다.
 
-<p id="store-5" class="place-head"><strong>수유부추곱창</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20수유부추곱창">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-5" class="place-head"><strong>수유부추곱창</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/37111836">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/37111836?p=g6WjjfXFfQOnfi42PROsVA,-130.52,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/37111836/menu/list">🍽 메뉴</a></p>
 
 수유역 골목 안쪽(도봉로87길 26-21)의 곱창집입니다. 한우 소곱창·막창·대창에 우삼겹을 더한 모듬곱창 45,000원, 곱창 25,000원, 대창·막창 23,000원, 육회 23,000원이 있습니다. 17:00~01:00(토·일 15:00 오픈), 48석 규모에 10인 단체석이 있습니다.
 
-<p id="store-6" class="place-head"><strong>육육곱창 수유점</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20육육곱창">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-6" class="place-head"><strong>육육곱창 수유점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1149811259">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1149811259?p=-Ar3nIwrO5-qiOjNwyLhcw,117.44,15.18,90,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1149811259/menu/list">🍽 메뉴</a></p>
 
 30년 넘게 이어온 야채곱창집(도봉로87길 40 103호)입니다. 야채곱창 13,000원, 모둠소곱창 22,000원, 곱창전골 30,000원, 순대곱창 15,000원, 알곱창 14,000원, 주먹밥·계란찜·볶음밥 각 4,000원이 있습니다. 새벽 1시까지 운영하고 예약·포장·배달이 가능합니다.
 
 ## 전골·순대곱창
 
-<p id="store-4" class="place-head"><strong>원조할매곱창 미아점</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20원조할매곱창">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-4" class="place-head"><strong>원조할매곱창 미아점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/20879826">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/20879826?p=8rW383R_pyd4FaH9JqMLxw,117.67,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/20879826/menu/list">🍽 메뉴</a></p>
 
 미아사거리역 도보 2분(월계로3길 68)의 곱창전골 노포입니다. 곱창전골 1인 14,000원, 소금구이 15,000원, 양념막창 16,000원이 있고 11:30~05:30까지 운영합니다. 깻잎을 듬뿍 올린 곱창전골과 볶음밥이 대표입니다.
 
-<p id="store-7" class="place-head"><strong>순곱이네 미아점</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20순곱이네">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-7" class="place-head"><strong>순곱이네 미아점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1808196682">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1808196682?p=C5H36jlT7YdpTLE4dQTYmQ,49.61,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1808196682/menu/list">🍽 메뉴</a></p>
 
 미아사거리역 도보권(도봉로10가길 15, 2층)의 순대곱창전골집입니다. 순대곱창 버섯전골(소) 29,000원, 소곱창뚝배기전골 10,000원, 한우 차돌박이 17,000원이 있고 주차는 송중동 공용주차장을 이용합니다.
 

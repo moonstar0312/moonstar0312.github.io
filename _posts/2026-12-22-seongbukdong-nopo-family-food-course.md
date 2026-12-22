@@ -69,10 +69,10 @@ description: "성북동 반나절 코스로 딱 좋은 노포와 가족 외식 �
 ## 반나절 코스 짜 보기
 
 1. **오전 10시** 한성대입구역 6번 출구 → 1112번 버스로 성북동 이동
-2. **10:30** [성북동누룽지백숙](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EB%88%84%EB%A3%BD%EC%A7%80%EB%B0%B1%EC%88%99) 도착(주말이면 이름 먼저 적기) → 백숙과 메밀전 [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EB%88%84%EB%A3%BD%EC%A7%80%EB%B0%B1%EC%88%99)
-3. **12:30** [성북동 빵공장](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EB%B9%B5%EA%B3%B5%EC%9E%A5) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EB%B9%B5%EA%B3%B5%EC%9E%A5)(발렛 4시간 3,000원)에서 커피와 식빵 구경, 또는 [수연산방](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EC%88%98%EC%97%B0%EC%82%B0%EB%B0%A9) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%20%EC%88%98%EC%97%B0%EC%82%B0%EB%B0%A9)에서 차 한 잔
+2. **10:30** [성북동누룽지백숙](https://map.naver.com/p/entry/place/11727585) 도착(주말이면 이름 먼저 적기) → 백숙과 메밀전 [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/entry/place/11727585)
+3. **12:30** [성북동 빵공장](https://map.naver.com/p/entry/place/63234658) [📷 사진·메뉴](https://map.naver.com/p/entry/place/63234658)(발렛 4시간 3,000원)에서 커피와 식빵 구경, 또는 [수연산방](https://map.naver.com/p/entry/place/11569524) [📷 사진·메뉴](https://map.naver.com/p/entry/place/11569524)에서 차 한 잔
 4. **14:00** 길상사·성북구립미술관·간송미술관(관람 여부 확인) 산책
-5. **16:00** [쌍다리돼지불백](https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%EC%8C%8D%EB%8B%A4%EB%A6%AC%EB%8F%BC%EC%A7%80%EB%B6%88%EB%B0%B1) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%EC%8C%8D%EB%8B%A4%EB%A6%AC%EB%8F%BC%EC%A7%80%EB%B6%88%EB%B0%B1)에서 이른 저녁 또는 [성북동면옥집](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%EB%A9%B4%EC%98%A5%EC%A7%91) [📷 사진·메뉴](https://map.naver.com/p/search/%EC%84%B1%EB%B6%81%EB%8F%99%EB%A9%B4%EC%98%A5%EC%A7%91)에서 왕갈비찜
+5. **16:00** [쌍다리돼지불백](https://map.naver.com/p/entry/place/11707538) [📷 사진·메뉴](https://map.naver.com/p/entry/place/11707538)에서 이른 저녁 또는 [성북동면옥집](https://map.naver.com/p/entry/place/37101627) [📷 사진·메뉴](https://map.naver.com/p/entry/place/37101627)에서 왕갈비찜
 
 ## 가족 외식 방문 전 체크리스트
 

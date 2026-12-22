@@ -23,31 +23,31 @@ description: "공릉동 경춘선숲길과 노원 주변 대형 베이커리·�
 
 ## 대형 베이커리: 코타브레드·메트로폴리스
 
-<p id="store-1" class="place-head"><strong>코타브레드</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20코타브레드">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-1" class="place-head"><strong>코타브레드</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1917010147">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1917010147?p=Je7w774zoVbZ_VsLGAxpcg,-82.58,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1917010147/menu/list">🍽 메뉴</a></p>
 
 공릉역 2번 출구·경춘선숲길 인근(공릉로 165)의 3층 규모 대형 베이커리 카페입니다. 천연발효종과 프랑스산 밀가루·버터를 쓰고 냉동 생지를 쓰지 않으며, 소금빵·크로와상·치아바타·스콘·마들렌과 파스타·리조또 같은 브런치도 냅니다. 매장 앞 40~50대 주차와 발렛이 무료입니다.
 
-<p id="store-2" class="place-head"><strong>메트로폴리스</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20메트로폴리스%20베이커리">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-2" class="place-head"><strong>메트로폴리스</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1815424144">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1815424144?p=drxF0jvt5j73CWHLDggjRA,-98.53,10.00,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1815424144/menu/list">🍽 메뉴</a></p>
 
 공릉동 도깨비시장 바로 옆 골목(동일로178길 11-9)의 베이커리 카페입니다. 소금빵·크로와상·패스츄리·크로플 10,000원, 아메리카노 4,500원, 카페라떼 5,000원이 있습니다. 매일 10:00~24:00(라스트오더 23:30)까지 열어 저녁 늦게도 이용할 수 있고, 매장 앞·뒤에 주차 공간이 조금 있습니다.
 
 ## 로스터리 카페: 블루마일스·호이폴로이
 
-<p id="store-3" class="place-head"><strong>블루마일스커피로스터스</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20블루마일스커피로스터스">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-3" class="place-head"><strong>블루마일스커피로스터스</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1505598385">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1505598385?p=L_Z9MrN9FUZfM1IfqKmpxg,-109.72,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1505598385/menu/list">🍽 메뉴</a></p>
 
 경춘선숲길 앞 건물 2층(동일로190길 65)의 로스터리 카페입니다. 아메리카노 4,800원, 카페라떼 5,800원, 에스프레소듀엣 6,500원, 버터스카치 6,000원, 뉴욕르뱅쿠키 4,500원, 에그타르트스콘 4,200원이 있습니다. 화요일 휴무이며 수~월 11:00~23:00까지 엽니다. 전용 주차장은 없어 경춘선숲길 쪽 공영주차장을 이용합니다.
 
-<p id="store-4" class="place-head"><strong>호이폴로이커피로스터스</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20호이폴로이커피로스터스">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-4" class="place-head"><strong>호이폴로이커피로스터스</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1074070561">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1074070561?p=NS7dm9s4JN6VxjQjELbeSA,-160.54,4.47,90,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1074070561/menu/list">🍽 메뉴</a></p>
 
 동일로186길 64의 로스터리 카페입니다. 필터커피(배치브루) 4,300~4,500원, 카페라떼 5,000~5,200원, 소금빵 3,000원, 버터스콘 3,300원, 커피피칸마들렌 3,200원이 있습니다. 10:00~22:00까지 열고 반려동물 동반이 가능합니다.
 
 ## 디저트·브런치: 던모스·블라
 
-<p id="store-5" class="place-head"><strong>던모스</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20던모스">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-5" class="place-head"><strong>던모스</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1296655542">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1296655542?p=eLdWLOtXJnxXTWm2dCoFTw,92.02,-3.57,80,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1296655542/menu/list">🍽 메뉴</a></p>
 
 공릉로27길 8의 작은 디저트 카페입니다. 아메리카노 4,500원, 카페라떼 4,500원, 크림로얄밀크티 6,000원, 치즈케이크 6,800원, 쿠키 3,800원이 있습니다. 13세 미만은 출입이 제한되는 노키즈존입니다.
 
-<p id="store-6" class="place-head"><strong>블라</strong> <a class="map-btn" href="https://map.naver.com/p/search/노원구%20블라%20공릉">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-6" class="place-head"><strong>블라</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1559079320">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1559079320?p=UPssYOU5oAHhF-dpkg-1TQ,38.27,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1559079320/menu/list">🍽 메뉴</a></p>
 
 공릉로41길 6 건물 4·5층의 브런치 카페입니다. 통창으로 공릉동 풍경이 보이고 콜키지 프리(병당 무료)입니다. 브랙퍼스트 플래터 19,500원, 프렌치토스트 13,800원, 쉬림프 알리오올리오 파스타 17,500원, 키즈 오믈렛 8,500원이 있습니다. 09:00~18:30까지 열고 예약·유아의자가 있습니다.
 

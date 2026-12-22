@@ -25,39 +25,39 @@ description: "수유역 먹자골목과 강북구청 주변 맛집 8곳을 회�
 
 ## 회식·모임에 좋은 3곳
 
-<p id="store-1" class="place-head"><strong>수유갈비산성골</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20산성골">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-1" class="place-head"><strong>수유갈비산성골</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/31558585">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/31558585?p=DUZk1vzRRgIpCiPTrPd1ug,-145.30,14.75,75,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/31558585/menu/list">🍽 메뉴</a></p>
 
 참숯 화로에서 80%가량 초벌해 나오는 생돼지갈비집입니다. 룸(10~40명)과 단체석(최대 130명), 지하·지상 주차장이 있어 회식 장소로 적합합니다. 평일 점심에는 345특선 갈비정식 19,000원이 있습니다. 월요일 휴무이고 브레이크타임은 15:00~16:30입니다.
 
-<p id="store-2" class="place-head"><strong>수유부추곱창</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20수유부추곱창">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-2" class="place-head"><strong>수유부추곱창</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/37111836">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/37111836?p=g6WjjfXFfQOnfi42PROsVA,-130.52,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/37111836/menu/list">🍽 메뉴</a></p>
 
 수유역 골목 안쪽(도봉로87길 26-21)의 곱창집입니다. 모듬곱창 45,000원, 곱창 25,000원, 대창·막창 23,000원, 육회 23,000원이 있고 부추를 듬뿍 올려 나옵니다. 17:00~01:00(토·일 15:00 오픈)이며 48석 규모에 10인 단체석이 있습니다.
 
-<p id="store-3" class="place-head"><strong>낙지일번지 수유본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20낙지일번지">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-3" class="place-head"><strong>낙지일번지 수유본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/32465297">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/32465297?p=UeoopmLNBgd4RE4R0CVofw,79.58,9.63,80,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/32465297/menu/list">🍽 메뉴</a></p>
 
 수유역 8번 출구·강북구청 방향(도봉로89길 10)의 낙지·쭈꾸미집입니다. 전복낙지 1인 20,000원, 삼겹낙지 19,000원, 알쌈낙지 18,000원, 매콤쭈꾸미 16,000원이 있고 순한맛부터 불난맛까지 4단계 매운맛을 고를 수 있습니다. 매일 11:00~22:00(라스트오더 21:30), 예약·단체·포장이 됩니다.
 
 ## 저녁 곱창·고기 2곳
 
-<p id="store-4" class="place-head"><strong>육육곱창 수유점</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20육육곱창">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-4" class="place-head"><strong>육육곱창 수유점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1149811259">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1149811259?p=-Ar3nIwrO5-qiOjNwyLhcw,117.44,15.18,90,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1149811259/menu/list">🍽 메뉴</a></p>
 
 30년 넘게 이어온 수유의 야채곱창집(도봉로87길 40)입니다. 야채곱창 13,000원, 모둠소곱창 22,000원, 곱창전골 30,000원, 순대곱창 15,000원, 볶음밥 4,000원이 있습니다. 새벽 1시까지 운영하고 예약·포장·배달이 됩니다.
 
-<p id="store-7" class="place-head"><strong>수유곱창 황주집</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20황주집">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-7" class="place-head"><strong>수유곱창 황주집</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/11708442">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/11708442?p=8LOqQ_QJ4UjS-E1uh-YKow,124.35,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/11708442/menu/list">🍽 메뉴</a></p>
 
 3대째 이어온 소곱창집(도봉로 372)입니다. 순곱창 42,000원이 대표이고 마무리 볶음밥이 인기입니다. 12:00~23:40, 둘째·넷째 일요일 휴무입니다.
 
 ## 혼밥·점심 3곳
 
-<p id="store-5" class="place-head"><strong>상미규카츠 수유본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20상미규카츠">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-5" class="place-head"><strong>상미규카츠 수유본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1185003986">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1185003986?p=NGTq8HIbaQUoxhCbYGc_7A,36.15,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1185003986/menu/list">🍽 메뉴</a></p>
 
 수유역 도보 3분(도봉로87길 32)의 규카츠집입니다. 규카츠 화로구이 정식 16,500원, 상미 연어장 정식 14,500원, 규카츠 김치나베 15,000원, 런치 특선 철판 차슈 정식 11,500원이 있습니다.
 
-<p id="store-6" class="place-head"><strong>수유손칼국수</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20수유손칼국수">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-6" class="place-head"><strong>수유손칼국수</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/17949541">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/17949541?p=gG9MoF6oic07KqBHxWHh4Q,-122.23,10.00,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/17949541/menu/list">🍽 메뉴</a></p>
 
 1985년 문을 연 손칼국수집(도봉로101길 45)입니다. 바지락칼국수 9,000원, 칼국수 곱 10,000원, 소고기칼국수(곱) 12,000원이 있습니다. 10:30~16:00 전후로 운영하고 수요일 휴무입니다.
 
-<p id="store-8" class="place-head"><strong>카츠아키 수유본점</strong> <a class="map-btn" href="https://map.naver.com/p/search/강북구%20카츠아키">📷 네이버 지도 · 사진/메뉴 보기</a></p>
+<p id="store-8" class="place-head"><strong>카츠아키 수유본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1010435240">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1010435240?p=Ig_fx_to0Z09_rtCUTErfA,32.06,7.75,72,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1010435240/menu/list">🍽 메뉴</a></p>
 
 수유역 290m 거리(한천로139가길 26)의 돈카츠·마제소바집입니다. 로스카츠 8,900~10,500원, 마제소바 9,500원, 마제소바 돈카츠 14,500원, 돈카츠 김치나베 10,900원이 있고 11:00~21:30(브레이크 15:00~17:00) 운영합니다. 아기의자가 있고 아기를 동반할 수 있습니다.
 
