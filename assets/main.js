@@ -242,15 +242,34 @@
     if (a.textContent && a.textContent.indexOf('📷') !== -1) a.classList.add('map-btn');
   });
 
-  // 우측 고정 플로팅 뒤로가기 버튼 (같은 사이트에서 왔으면 history.back, 직접 진입이면 카테고리 목록)
+  // 본문·목차 같은 페이지 내 앵커(#store-N, #section-N 등) 이동은 브라우저 히스토리에 쌓지 않음
+  document.addEventListener('click', function (ev) {
+    var a = ev.target && ev.target.closest ? ev.target.closest('a[href^="#"]') : null;
+    if (!a) return;
+    var hash = a.getAttribute('href');
+    if (!hash || hash === '#') return;
+    var targetId = decodeURIComponent(hash.slice(1));
+    var target = document.getElementById(targetId);
+    if (!target) return;
+    ev.preventDefault();
+    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    try {
+      window.history.replaceState(null, '', hash);
+    } catch (e) {}
+  });
+
+  // 고정 플로팅 뒤로가기 버튼 (같은 페이지 스크롤 기록 무시하고 직전 페이지로 이동)
   var floatingBackBtn = document.getElementById('floating-back-btn');
   if (floatingBackBtn) {
     floatingBackBtn.addEventListener('click', function () {
       var fallback = floatingBackBtn.getAttribute('data-fallback-url') || '/';
       try {
-        if (window.history.length > 1 && document.referrer && new URL(document.referrer).origin === window.location.origin) {
-          window.history.back();
-          return;
+        if (document.referrer) {
+          var refUrl = new URL(document.referrer);
+          if (refUrl.origin === window.location.origin && refUrl.pathname !== window.location.pathname) {
+            window.location.href = refUrl.href;
+            return;
+          }
         }
       } catch (e) {}
       window.location.href = fallback;
