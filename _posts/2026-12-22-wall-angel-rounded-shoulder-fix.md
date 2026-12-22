@@ -33,12 +33,6 @@ description: "라운드숄더와 굽은 등을 펴 주는 월 엔젤(wall angel)
 </div>
 <p class="video-caption">영상: <strong>제일리핏케어 재활운동센터</strong> · <a href="https://www.youtube.com/watch?v=TRmcwKL4I7o" target="_blank" rel="noopener noreferrer">유튜브에서 크게 보기 ↗</a></p>
 
-## 왜 이 동작이 필요할까
-
-어깨가 앞으로 말리면 어깨 관절이 좁아져 팔을 올릴 때 충돌이 생기기 쉽고, 흉추가 굽으면 목이 앞으로 나가 목·어깨 통증으로 이어집니다. 월 엔젤은 등을 벽에 고정한 상태에서 팔을 위아래로 움직여, 어깨 뒤쪽 근육(중·하부 승모근, 후면 삼각근, 회전근)을 활성화하고 흉추의 펌을 유도합니다.
-
-질병관리청 국가건강정보포털의 [운동 안내](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5293)와 보건복지부 [한국인을 위한 신체활동 지침서](https://www.mohw.go.kr/board.es?act=view&bid=0019&list_no=1479208&mid=a10411010100&nPage=1)에서도 자세 교정과 근력 강화를 함께 권장합니다. 월 엔젤은 기구 없이 벽 한 면만 있으면 되고, 어깨가 아플 때 무리하지 않는 범위에서 할 수 있는 운동입니다.
-
 ## 정확한 수행법
 
 1. **벽에 등 대기**: 벽에 등을 대고 서서 뒤통수, 등 상부, 엉덩이를 벽에 붙입니다. 발뒤꿈치는 벽에서 5~10cm 떨어뜨립니다.
@@ -49,6 +43,12 @@ description: "라운드숄더와 굽은 등을 펴 주는 월 엔젤(wall angel)
 - **호흡**: 팔을 올릴 때 내쉬고, 내릴 때 마십니다. 숨을 참으면 어깨와 목에 힘이 들어갑니다.
 - **시선**: 정면을 보고 턱을 살짝 당깁니다. 목이 앞으로 나가지 않게 합니다.
 - **정렬**: 허리를 꺾어 팔을 올리지 말고, 골반을 살짝 말아 갈비뼈를 아래로 내립니다. 무릎은 살짝 굽혀도 좋습니다.
+
+## 왜 이 동작이 필요할까
+
+어깨가 앞으로 말리면 어깨 관절이 좁아져 팔을 올릴 때 충돌이 생기기 쉽고, 흉추가 굽으면 목이 앞으로 나가 목·어깨 통증으로 이어집니다. 월 엔젤은 등을 벽에 고정한 상태에서 팔을 위아래로 움직여, 어깨 뒤쪽 근육(중·하부 승모근, 후면 삼각근, 회전근)을 활성화하고 흉추의 펌을 유도합니다.
+
+질병관리청 국가건강정보포털의 [운동 안내](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5293)와 보건복지부 [한국인을 위한 신체활동 지침서](https://www.mohw.go.kr/board.es?act=view&bid=0019&list_no=1479208&mid=a10411010100&nPage=1)에서도 자세 교정과 근력 강화를 함께 권장합니다. 월 엔젤은 기구 없이 벽 한 면만 있으면 되고, 어깨가 아플 때 무리하지 않는 범위에서 할 수 있는 운동입니다.
 
 ## 초보자 변형과 난이도 조절
 

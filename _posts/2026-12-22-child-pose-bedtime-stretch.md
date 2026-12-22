@@ -33,12 +33,6 @@ description: "자기 전 허리와 어깨 긴장을 풀어 주는 아기 자세(
 </div>
 <p class="video-caption">영상: <strong>요가소년</strong> · <a href="https://www.youtube.com/watch?v=OA6l5X9RWMQ" target="_blank" rel="noopener noreferrer">유튜브에서 크게 보기 ↗</a></p>
 
-## 왜 이 동작이 필요할까
-
-하루 종일 앉아 있으면 허리와 등이 굽은 자세로 오래 머물고, 어깨와 등 상부 근육이 긴장한 채 굳습니다. 아기 자세는 엉덩이를 뒤꿈치에 내리고 상체를 길게 늘이면서 허리·등·어깨를 동시에 이완시킵니다. 깊게 숨을 쉬기 쉬운 자세라, 자기 전 부교감신경을 활성화해 마음을 가라앉히는 데에도 잘 맞습니다.
-
-질병관리청 국가건강정보포털의 [운동 안내](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5293)와 [노인 운동 안내](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6758)에서도 유연성 운동과 올바른 호흡을 권장합니다. 아기 자세는 별도 기구 없이 매트와 편한 공간만 있으면 되는 가벼운 스트레칭입니다.
-
 ## 정확한 수행법
 
 1. **무릎 꿇기**: 매트 위에 두 무릎을 엉덩이 너비 정도로 벌리고 꿇습니다. 발등은 바닥에 두거나, 발목이 불편하면 발가락을 세웁니다.
@@ -49,6 +43,12 @@ description: "자기 전 허리와 어깨 긴장을 풀어 주는 아기 자세(
 - **호흡**: 길게 내쉬는 호흡이 이완의 핵심입니다. 들이쉬는 시간보다 내쉬는 시간을 길게 합니다.
 - **시선**: 아래를 향하거나 눈을 감습니다. 목에 힘을 주지 않습니다.
 - **정렬**: 허리는 억지로 바닥으로 누르지 않고, 자연스럽게 늘어나도록 둡니다. 팔꿈치는 잠그지 않습니다.
+
+## 왜 이 동작이 필요할까
+
+하루 종일 앉아 있으면 허리와 등이 굽은 자세로 오래 머물고, 어깨와 등 상부 근육이 긴장한 채 굳습니다. 아기 자세는 엉덩이를 뒤꿈치에 내리고 상체를 길게 늘이면서 허리·등·어깨를 동시에 이완시킵니다. 깊게 숨을 쉬기 쉬운 자세라, 자기 전 부교감신경을 활성화해 마음을 가라앉히는 데에도 잘 맞습니다.
+
+질병관리청 국가건강정보포털의 [운동 안내](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5293)와 [노인 운동 안내](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6758)에서도 유연성 운동과 올바른 호흡을 권장합니다. 아기 자세는 별도 기구 없이 매트와 편한 공간만 있으면 되는 가벼운 스트레칭입니다.
 
 ## 초보자 변형과 난이도 조절
 

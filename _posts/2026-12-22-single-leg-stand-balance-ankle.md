@@ -33,12 +33,6 @@ description: "한 발 서기로 균형감각과 발목 안정성을 키우는 �
 </div>
 <p class="video-caption">영상: <strong>KBS 생로병사의 비밀</strong> · <a href="https://www.youtube.com/watch?v=94HvLXRJz3k" target="_blank" rel="noopener noreferrer">유튜브에서 크게 보기 ↗</a></p>
 
-## 왜 이 동작이 필요할까
-
-걷거나 계단을 오를 때 우리는 한 발로 체중을 지지하는 순간을 계속 만듭니다. 발목 주변 근육과 고유수용감각이 약하면 발목이 쉽게 접질리고, 균형을 잡으려고 몸통을 크게 흔들며 허리·고관절에 부담이 갑니다. 한 발 서기는 이런 상황에서 몸을 안정적으로 잡아 주는 능력을 직접 연습하는 운동입니다.
-
-질병관리청 국가건강정보포털의 [노인 운동 안내](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6758)와 WHO [신체활동 권고](https://www.who.int/news-room/fact-sheets/detail/physical-activity)에서도 균형 운동을 꾸준히 하도록 강조합니다. 한 발 서기는 기구 없이 매일 조금씩 연습할 수 있는 대표적인 균형 운동입니다.
-
 ## 정확한 수행법
 
 1. **안전한 자리 확인**: 단단한 바닥에서 벽·싱크대·의자처럼 손을 짚을 수 있는 곳 옆에 섭니다.
@@ -49,6 +43,12 @@ description: "한 발 서기로 균형감각과 발목 안정성을 키우는 �
 - **호흡**: 자연스럽게 계속 호흡합니다. 숨을 참으면 몸이 더 뻣뻣해집니다.
 - **시선**: 정면의 한 점을 봅니다. 발끝을 내려다보면 균형이 흔들리기 쉽습니다.
 - **정렬**: 골반이 한쪽으로 쏠리지 않게 양쪽 골반뼈를 수평으로 유지합니다.
+
+## 왜 이 동작이 필요할까
+
+걷거나 계단을 오를 때 우리는 한 발로 체중을 지지하는 순간을 계속 만듭니다. 발목 주변 근육과 고유수용감각이 약하면 발목이 쉽게 접질리고, 균형을 잡으려고 몸통을 크게 흔들며 허리·고관절에 부담이 갑니다. 한 발 서기는 이런 상황에서 몸을 안정적으로 잡아 주는 능력을 직접 연습하는 운동입니다.
+
+질병관리청 국가건강정보포털의 [노인 운동 안내](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6758)와 WHO [신체활동 권고](https://www.who.int/news-room/fact-sheets/detail/physical-activity)에서도 균형 운동을 꾸준히 하도록 강조합니다. 한 발 서기는 기구 없이 매일 조금씩 연습할 수 있는 대표적인 균형 운동입니다.
 
 ## 초보자 변형과 난이도 조절
 
