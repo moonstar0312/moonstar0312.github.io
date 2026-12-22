@@ -877,9 +877,10 @@ main { padding: 22px 18px 48px; }
   .blog-search-submit { padding: 0 12px; font-size: .82rem; }
 }
 
-/* 미환급금 글: SVG 단계 흐름도 · 접이식 FAQ */
+/* 절약·지원금 글: SVG 단계 흐름도 · 접이식 FAQ */
 .flow-diagram,
-.post-content img[src*="/assets/img/refund-flow-"] {
+.post-content img[src*="/assets/img/refund-flow-"],
+.post-content img[src*="/assets/img/savings-flow-"] {
   width: 100%;
   max-width: 100%;
   height: auto;

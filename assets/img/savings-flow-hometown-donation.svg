@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 180" width="800" height="180" role="img" aria-label="고향사랑기부제 신청 흐름: 1 주소지 확인, 2 지자체·금액 선택, 3 12월 31일 전 결제, 4 답례품·공제 확인">
+  <title>고향사랑기부제 신청 흐름: 1 주소지 확인, 2 지자체·금액 선택, 3 12월 31일 전 결제, 4 답례품·공제 확인</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1e3a5f"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="798" height="178" rx="16" fill="#ffffff" stroke="#e3e8ef" stroke-width="1.5"/>
+  <text x="24" y="29" font-family="Pretendard, 'Pretendard Variable', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="13" font-weight="700" fill="#1e3a5f">고향사랑기부제 신청 흐름</text>
+  <text x="776" y="29" text-anchor="end" font-family="Pretendard, 'Pretendard Variable', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="10" font-weight="600" fill="#8b98a8">소다파파의 정보공유</text>
+  <rect x="24" y="42" width="174" height="108" rx="12" fill="#ffffff" stroke="#c7d5e6" stroke-width="1.5"/>
+  <circle cx="44" cy="64" r="11" fill="#1e3a5f"/>
+  <text x="44" y="68.5" text-anchor="middle" font-family="Pretendard, 'Pretendard Variable', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="12" font-weight="700" fill="#ffffff">1</text>
+  <text x="61" y="68" font-family="Pretendard, 'Pretendard Variable', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#7b8ba0">STEP 1</text>
+  <text x="38" y="99" font-family="Pretendard, 'Pretendard Variable', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="700" fill="#1e3a5f">주소지 확인</text>
+  <text x="38" y="121" font-family="Pretendard, 'Pretendard Variable', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="11" font-weight="400" fill="#5c6b7a">고를 수 없는 지자체</text>
+  <line x1="200" y1="96" x2="211" y2="96" stroke="#1e3a5f" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="216" y="42" width="174" height="108" rx="12" fill="#ffffff" stroke="#c7d5e6" stroke-width="1.5"/>
+  <circle cx="236" cy="64" r="11" fill="#1e3a5f"/>
+  <text x="236" y="68.5" text-anchor="middle" font-family="Pretendard, 'Pretendard Variable', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="12" font-weight="700" fill="#ffffff">2</text>
+  <text x="253" y="68" font-family="Pretendard, 'Pretendard Variable', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#7b8ba0">STEP 2</text>
+  <text x="230" y="99" font-family="Pretendard, 'Pretendard Variable', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="700" fill="#1e3a5f">지자체·금액 선택</text>
+  <text x="230" y="121" font-family="Pretendard, 'Pretendard Variable', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="11" font-weight="400" fill="#5c6b7a">10만~20만 원 44%</text>
+  <line x1="392" y1="96" x2="403" y2="96" stroke="#1e3a5f" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="409" y="42" width="174" height="108" rx="12" fill="#ffffff" stroke="#c7d5e6" stroke-width="1.5"/>
+  <circle cx="429" cy="64" r="11" fill="#1e3a5f"/>
+  <text x="429" y="68.5" text-anchor="middle" font-family="Pretendard, 'Pretendard Variable', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="12" font-weight="700" fill="#ffffff">3</text>
+  <text x="446" y="68" font-family="Pretendard, 'Pretendard Variable', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#7b8ba0">STEP 3</text>
+  <text x="423" y="99" font-family="Pretendard, 'Pretendard Variable', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="700" fill="#1e3a5f">12월 31일 전 결제</text>
+  <text x="423" y="121" font-family="Pretendard, 'Pretendard Variable', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="11" font-weight="400" fill="#5c6b7a">2026년 귀속 반영</text>
+  <line x1="585" y1="96" x2="596" y2="96" stroke="#1e3a5f" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="602" y="42" width="174" height="108" rx="12" fill="#f2f7fc" stroke="#b9cde2" stroke-width="1.5"/>
+  <circle cx="622" cy="64" r="11" fill="#1e3a5f"/>
+  <text x="622" y="68.5" text-anchor="middle" font-family="Pretendard, 'Pretendard Variable', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="12" font-weight="700" fill="#ffffff">4</text>
+  <text x="639" y="68" font-family="Pretendard, 'Pretendard Variable', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#7b8ba0">STEP 4</text>
+  <text x="616" y="99" font-family="Pretendard, 'Pretendard Variable', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="700" fill="#1e3a5f">답례품·공제 확인</text>
+  <text x="616" y="121" font-family="Pretendard, 'Pretendard Variable', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="11" font-weight="400" fill="#5c6b7a">30% 답례품·간소화</text>
+</svg>
