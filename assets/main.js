@@ -17,10 +17,34 @@
     });
   }
 
-  // 맛집 3단계 지역 필터: 시·도 → 군·구 (index.html / food.md 공통, 데이터 기반 자동 생성)
+  // 맛집 3단계 지역 필터: 시·도(서울에서 가까운 순) → 군·구(가나다순), 모바일 가로 스와이프
+  var attachScrollHint = function (wrap, bar, hint) {
+    if (!wrap || !bar || !hint) return function () {};
+    var sync = function () {
+      var canScroll = bar.scrollWidth > bar.clientWidth + 4;
+      var atEnd = bar.scrollLeft + bar.clientWidth >= bar.scrollWidth - 4;
+      var show = canScroll && !atEnd;
+      wrap.classList.toggle('has-more-right', show);
+      hint.hidden = !show;
+    };
+    bar.addEventListener('scroll', sync, { passive: true });
+    window.addEventListener('resize', sync);
+    hint.addEventListener('click', function () {
+      bar.scrollBy({ left: 160, behavior: 'smooth' });
+    });
+    sync();
+    return sync;
+  };
+
+  var sidoWrap = document.getElementById('food-sido-wrap');
   var sidoBar = document.getElementById('food-sido-bar');
+  var sidoHint = document.getElementById('food-sido-hint');
+  var sigunguWrap = document.getElementById('food-sigungu-wrap');
   var sigunguBar = document.getElementById('food-sigungu-bar');
+  var sigunguHint = document.getElementById('food-sigungu-hint');
   if (sidoBar && sigunguBar) {
+    var syncSidoHint = attachScrollHint(sidoWrap, sidoBar, sidoHint);
+    var syncSigunguHint = attachScrollHint(sigunguWrap, sigunguBar, sigunguHint);
     var scope = sidoBar.closest('.post-section') || document;
     var regionCards = Array.prototype.slice.call(scope.querySelectorAll('.post-card[data-sido]'));
     var sidoCounts = {};
@@ -35,7 +59,16 @@
         sigunguMap[sido][sigungu] = (sigunguMap[sido][sigungu] || 0) + 1;
       }
     });
-    var sidoNames = Object.keys(sidoCounts);
+    // 서울에서 가까운 순 정렬 (미등록 시·도는 뒤쪽 가나다순)
+    var SIDO_ORDER = ['서울', '서울특별시', '인천', '인천광역시', '경기', '경기도', '강원', '강원특별자치도', '충북', '충청북도', '충남', '충청남도', '세종', '세종특별자치시', '대전', '대전광역시', '전북', '전북특별자치도', '광주', '광주광역시', '전남', '전라남도', '경북', '경상북도', '대구', '대구광역시', '울산', '울산광역시', '경남', '경상남도', '부산', '부산광역시', '제주', '제주특별자치도'];
+    var sidoNames = Object.keys(sidoCounts).sort(function (a, b) {
+      var ia = SIDO_ORDER.indexOf(a);
+      var ib = SIDO_ORDER.indexOf(b);
+      if (ia !== -1 && ib !== -1) return ia - ib;
+      if (ia !== -1) return -1;
+      if (ib !== -1) return 1;
+      return a.localeCompare(b, 'ko');
+    });
     var regionState = { sido: null, sigungu: null };
 
     var makeBtn = function (label, active, onClick) {
@@ -60,11 +93,15 @@
     var renderSigungu = function (forceHidden) {
       sigunguBar.innerHTML = '';
       if (forceHidden || !regionState.sido) {
+        if (sigunguWrap) sigunguWrap.hidden = true;
         sigunguBar.hidden = true;
         return;
       }
       var list = sigunguMap[regionState.sido] || {};
-      var names = Object.keys(list);
+      // 군·구 가나다순 정렬
+      var names = Object.keys(list).sort(function (a, b) {
+        return a.localeCompare(b, 'ko');
+      });
       var total = sidoCounts[regionState.sido];
       sigunguBar.appendChild(makeBtn('전체 (' + total + ')', regionState.sigungu === null, function () {
         regionState.sigungu = null;
@@ -78,7 +115,9 @@
           renderSigungu();
         }));
       });
+      if (sigunguWrap) sigunguWrap.hidden = false;
       sigunguBar.hidden = false;
+      setTimeout(syncSigunguHint, 0);
     };
 
     var renderSido = function () {
@@ -99,6 +138,7 @@
           renderSigungu();
         }));
       });
+      setTimeout(syncSidoHint, 0);
     };
 
     var resetRegion = function () {
@@ -113,15 +153,21 @@
 
     if (filterButtons.length) {
       // 홈: '맛집' 필터를 눌렀을 때만 시·도 → 군·구 줄이 나타남
+      if (sidoWrap) sidoWrap.hidden = true;
+      if (sigunguWrap) sigunguWrap.hidden = true;
       sidoBar.hidden = true;
       sigunguBar.hidden = true;
       filterButtons.forEach(function (btn) {
         btn.addEventListener('click', function () {
           if (btn.getAttribute('data-filter') === 'food') {
+            if (sidoWrap) sidoWrap.hidden = false;
             sidoBar.hidden = false;
+            setTimeout(syncSidoHint, 0);
             if (regionState.sido) renderSigungu();
           } else {
             resetRegion();
+            if (sidoWrap) sidoWrap.hidden = true;
+            if (sigunguWrap) sigunguWrap.hidden = true;
             sidoBar.hidden = true;
             sigunguBar.hidden = true;
           }
@@ -129,8 +175,11 @@
       });
     } else {
       // /food/ 페이지: 시·도 줄을 바로 보여주고, 시·도를 고르면 군·구 줄이 펼쳐짐
+      if (sidoWrap) sidoWrap.hidden = false;
+      if (sigunguWrap) sigunguWrap.hidden = true;
       sidoBar.hidden = false;
       sigunguBar.hidden = true;
+      setTimeout(syncSidoHint, 0);
     }
   }
 

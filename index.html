@@ -88,8 +88,18 @@ layout: default
     <h2>맛집</h2>
     <a class="section-link" href="{{ '/food/' | relative_url }}">전체 보기 →</a>
   </div>
-  <div class="sub-filter-bar" id="food-sido-bar" aria-label="시·도 선택" hidden></div>
-  <div class="sub-filter-bar sub-filter-bar-nested" id="food-sigungu-bar" aria-label="군·구 선택" hidden></div>
+  <div class="sub-filter-bar-wrap" id="food-sido-wrap" hidden>
+    <div class="sub-filter-bar" id="food-sido-bar" aria-label="시·도 선택"></div>
+    <button type="button" class="filter-scroll-hint" id="food-sido-hint" aria-label="더 많은 시·도 보기" hidden>
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+  </div>
+  <div class="sub-filter-bar-wrap sub-filter-bar-nested-wrap" id="food-sigungu-wrap" hidden>
+    <div class="sub-filter-bar sub-filter-bar-nested" id="food-sigungu-bar" aria-label="군·구 선택"></div>
+    <button type="button" class="filter-scroll-hint" id="food-sigungu-hint" aria-label="더 많은 군·구 보기" hidden>
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+  </div>
   <div class="post-grid">
     {% assign food_posts = site.posts | where: "group", "food" | sort: "priority" %}
     {% for post in food_posts %}
