@@ -22,6 +22,17 @@ description: "자기 전 허리와 어깨 긴장을 풀어 주는 아기 자세(
 | 추천 타이밍 | 취침 전, 운동 후 정리 |
 | 난이도 | 초급 |
 
+## 자극 부위 한눈에 보기
+
+![아기 자세 스트레칭 (child's pose) 자극 부위](/assets/img/muscle/child-pose.jpg)
+
+## 따라 하기 영상
+
+<div class="video-box">
+  <iframe src="https://www.youtube-nocookie.com/embed/OA6l5X9RWMQ" title="몸과 마음의 긴장을 풀어주는 아기 자세 살펴보기 | 요가 자세 튜토리얼 | 요가소년 130" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p class="video-caption">영상: <strong>요가소년</strong> · <a href="https://www.youtube.com/watch?v=OA6l5X9RWMQ" target="_blank" rel="noopener noreferrer">유튜브에서 크게 보기 ↗</a></p>
+
 ## 왜 이 동작이 필요할까
 
 하루 종일 앉아 있으면 허리와 등이 굽은 자세로 오래 머물고, 어깨와 등 상부 근육이 긴장한 채 굳습니다. 아기 자세는 엉덩이를 뒤꿈치에 내리고 상체를 길게 늘이면서 허리·등·어깨를 동시에 이완시킵니다. 깊게 숨을 쉬기 쉬운 자세라, 자기 전 부교감신경을 활성화해 마음을 가라앉히는 데에도 잘 맞습니다.

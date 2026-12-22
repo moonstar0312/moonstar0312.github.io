@@ -22,6 +22,17 @@ description: "허리를 중립으로 유지하며 복근을 강화하는 맥길 
 | 추천 타이밍 | 주 3~5회, 복근·코어 운동 날 |
 | 난이도 | 초급 |
 
+## 자극 부위 한눈에 보기
+
+![맥길 컬업 자극 부위](/assets/img/muscle/mcgill-curl-up.jpg)
+
+## 따라 하기 영상
+
+<div class="video-box">
+  <iframe src="https://www.youtube-nocookie.com/embed/pdG7hwi6I0U" title="허리건강 필수 운동 [맥길빅3 #1 컬업(Curl up)]" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p class="video-caption">영상: <strong>디스크마스터</strong> · <a href="https://www.youtube.com/watch?v=pdG7hwi6I0U" target="_blank" rel="noopener noreferrer">유튜브에서 크게 보기 ↗</a></p>
+
 ## 왜 이 동작이 필요할까
 
 크런치나 싯업은 상체를 크게 말아 올리기 때문에 허리 굴곡이 커지고, 허리 디스크나 요통이 있는 사람에게 부담이 됩니다. 반대로 맥길 컬업은 **허리를 바닥에 붙인 중립 자세**를 유지한 채, 머리와 어깨를 조금만 들어 올려 복부를 버티게 합니다. 복근은 강화되면서 허리 굴곡은 최소화되므로, 허리 보호와 복부 안정을 함께 노릴 수 있습니다.

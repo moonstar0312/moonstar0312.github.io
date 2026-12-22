@@ -24,6 +24,17 @@ description: "맨몸 스쿼트·런지·월 싯·불가리안 스플릿 스쿼�
 - 세트 간 휴식은 60~90초, 주 2~3회로 나눠 합니다.
 - 운동 전후 5~10분 가벼운 걷기·관절 돌리기·스트레칭으로 준비와 마무리를 합니다.
 
+## 자극 부위 한눈에 보기
+
+![하체 맨손운동 정석 (스쿼트·런지) 자극 부위](/assets/img/muscle/leg-guide.jpg)
+
+## 따라 하기 영상
+
+<div class="video-box">
+  <iframe src="https://www.youtube-nocookie.com/embed/mvcOccc-zas" title="'중년 체력의 비결' 무릎에 무리 없이 하체 근력 키우는 ‘스쿼트, 런지’ 운동법  (김병곤 박사 1부)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p class="video-caption">영상: <strong>건강하마</strong> · <a href="https://www.youtube.com/watch?v=mvcOccc-zas" target="_blank" rel="noopener noreferrer">유튜브에서 크게 보기 ↗</a></p>
+
 ## 1. 맨몸 스쿼트 — 하체 맨손운동의 기본
 
 ### 자세

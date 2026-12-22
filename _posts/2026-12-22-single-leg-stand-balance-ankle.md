@@ -22,6 +22,17 @@ description: "한 발 서기로 균형감각과 발목 안정성을 키우는 �
 | 추천 타이밍 | 매일, 양치·설거지 등 일상 중 |
 | 난이도 | 초급 |
 
+## 자극 부위 한눈에 보기
+
+![한 발 서기 연습 (균형/발목) 자극 부위](/assets/img/muscle/single-leg-stand.jpg)
+
+## 따라 하기 영상
+
+<div class="video-box">
+  <iframe src="https://www.youtube-nocookie.com/embed/94HvLXRJz3k" title="한 발 서기 운동법 I KBS 생로병사의 비밀 20260429 방송" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p class="video-caption">영상: <strong>KBS 생로병사의 비밀</strong> · <a href="https://www.youtube.com/watch?v=94HvLXRJz3k" target="_blank" rel="noopener noreferrer">유튜브에서 크게 보기 ↗</a></p>
+
 ## 왜 이 동작이 필요할까
 
 걷거나 계단을 오를 때 우리는 한 발로 체중을 지지하는 순간을 계속 만듭니다. 발목 주변 근육과 고유수용감각이 약하면 발목이 쉽게 접질리고, 균형을 잡으려고 몸통을 크게 흔들며 허리·고관절에 부담이 갑니다. 한 발 서기는 이런 상황에서 몸을 안정적으로 잡아 주는 능력을 직접 연습하는 운동입니다.

@@ -24,6 +24,17 @@ description: "파이크 푸시업·암서클·숄더탭·사이드 플랭크·W-
 - 이 루틴은 **주 2~3회**, 15~20분이면 충분합니다.
 - 어깨 운동 전에는 항상 3~5분 어깨 돌리기와 가슴·겨드랑이 스트레칭으로 준비합니다.
 
+## 자극 부위 한눈에 보기
+
+![어깨 맨손운동 루틴 자극 부위](/assets/img/muscle/shoulder-routine.jpg)
+
+## 따라 하기 영상
+
+<div class="video-box">
+  <iframe src="https://www.youtube-nocookie.com/embed/BGLkbXAekYo" title="어깨 넓어지는 맨몸운동 BEST5 - 집에서 따라하는 어깨깡패 홈트레이닝" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p class="video-caption">영상: <strong>바벨라토르 홈트레이닝 BARBELLATOR</strong> · <a href="https://www.youtube.com/watch?v=BGLkbXAekYo" target="_blank" rel="noopener noreferrer">유튜브에서 크게 보기 ↗</a></p>
+
 ## 1. 파이크 푸시업 — 집에서 어깨에 가장 큰 부하
 
 ### 자세

@@ -23,6 +23,17 @@ description: "기구 없이 집에서 등 근육을 단련하는 맨손운동 5�
 - 세트 간 휴식은 45~90초입니다. 5가지 동작을 모두 하면 15~20분이면 충분합니다.
 - 엎드린 동작이 많으므로 **허리 통증이 있다면 통증이 없는 범위에서만** 진행하고, 통증이 심하면 의사와 상담하세요.
 
+## 자극 부위 한눈에 보기
+
+![기구 없는 등 맨손운동 자극 부위](/assets/img/muscle/back-exercises.jpg)
+
+## 따라 하기 영상
+
+<div class="video-box">
+  <iframe src="https://www.youtube-nocookie.com/embed/ygUYcoLy8OU" title="턱걸이기구❌ 운동도구 '없이' 따라하는 등운동 BEST 4 홈트레이닝" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p class="video-caption">영상: <strong>바벨라토르 홈트레이닝 BARBELLATOR</strong> · <a href="https://www.youtube.com/watch?v=ygUYcoLy8OU" target="_blank" rel="noopener noreferrer">유튜브에서 크게 보기 ↗</a></p>
+
 ## 1. 슈퍼맨 — 후면 사슬을 한 번에
 
 ### 자세

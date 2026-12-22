@@ -18,6 +18,17 @@ description: "점프 없이 발소리와 기구 소음을 줄인 전신 맨손�
 | 2. 본 운동 | 12분 | 35초 동작 + 25초 휴식 × 6동작 × 2라운드 (휴식 시 천천히 걷기) |
 | 3. 정리운동 | 5분 | 가슴·허벅지·종아리·등 스트레칭과 느린 호흡 |
 
+## 자극 부위 한눈에 보기
+
+![층간소음 없는 전신 맨손운동 20분 루틴 자극 부위](/assets/img/muscle/quiet-workout.jpg)
+
+## 따라 하기 영상
+
+<div class="video-box">
+  <iframe src="https://www.youtube-nocookie.com/embed/Fo9mwtmINdI" title="이 운동하고 전신 순환 좋아지고 근육이 엄청 늘었어요🔥 무릎 부담 없는 20분 전신 근력 운동 (4050 홈트, 층간소음X)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p class="video-caption">영상: <strong>엄마TV</strong> · <a href="https://www.youtube.com/watch?v=Fo9mwtmINdI" target="_blank" rel="noopener noreferrer">유튜브에서 크게 보기 ↗</a></p>
+
 ## 동작 8가지와 소음 줄이는 방법
 
 ### 1. 스텝 잭(점프 없는 제자리 팔 들기)

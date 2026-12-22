@@ -22,6 +22,17 @@ description: "거북목을 고치는 대표 동작인 턱 당기기(chin tuck)�
 | 추천 타이밍 | 아침 기상 직후, 1시간 이상 앉아 있었을 때 |
 | 난이도 | 초급(누구나 가능) |
 
+## 자극 부위 한눈에 보기
+
+![거북목 턱 당기기 운동 자극 부위](/assets/img/muscle/chin-tuck.jpg)
+
+## 따라 하기 영상
+
+<div class="video-box">
+  <iframe src="https://www.youtube-nocookie.com/embed/H0r_ntsH4v4" title="거북목 교정 '턱 당기기' 제대로 하는법 (일자목, 역C목)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p class="video-caption">영상: <strong>피지컬갤러리</strong> · <a href="https://www.youtube.com/watch?v=H0r_ntsH4v4" target="_blank" rel="noopener noreferrer">유튜브에서 크게 보기 ↗</a></p>
+
 ## 왜 이 동작이 필요할까
 
 머리가 몸통 위에서 앞으로 2~3cm만 나가도 목과 어깨에 걸리는 부담은 커집니다. 이때 목 뒤쪽의 **후두하근, 상부 승모근, 견갑거근**은 계속 긴장하고, 반대로 목 앞쪽의 **깊은 목 굴곡근(경장근·두장근)**은 약해져 머리를 바로 세우는 힘이 줄어듭니다. 그 결과 "목이 굳었다"는 느낌, 어깨가 올라가는 자세, 긴장형 두통이 반복되기 쉽습니다.

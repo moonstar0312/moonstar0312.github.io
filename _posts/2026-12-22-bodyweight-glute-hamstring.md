@@ -25,6 +25,17 @@ description: "글루트 브리지·힙 쓰러스트·클램쉘·싱글 레그 �
 - 세트 간 휴식은 45~75초, 주 2~3회면 충분합니다.
 - 엉덩이 운동은 하체·복부 운동과 함께 주 2~3회 루틴에 넣으면 좋습니다.
 
+## 자극 부위 한눈에 보기
+
+![엉덩이·햄스트링 맨손운동 (글루트 브리지 등) 자극 부위](/assets/img/muscle/glute-hamstring.jpg)
+
+## 따라 하기 영상
+
+<div class="video-box">
+  <iframe src="https://www.youtube-nocookie.com/embed/dlKPfzkn2HI" title="힙업 힙딥 해결에 필수! 허리 고관절 통증 잡는 변형 브릿지 클램쉘 사이드플랭크 중둔근 운동: 브릿지 할 때 허리아프면 꼭 보세요!" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p class="video-caption">영상: <strong>Mr.Physio 호주물리치료사</strong> · <a href="https://www.youtube.com/watch?v=dlKPfzkn2HI" target="_blank" rel="noopener noreferrer">유튜브에서 크게 보기 ↗</a></p>
+
 ## 1. 글루트 브리지 — 가장 안전한 엉덩이 운동
 
 ### 자세

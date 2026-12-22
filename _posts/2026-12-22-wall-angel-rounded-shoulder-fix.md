@@ -22,6 +22,17 @@ description: "라운드숄더와 굽은 등을 펴 주는 월 엔젤(wall angel)
 | 추천 타이밍 | 오래 앉은 뒤, 운동 전 워밍업, 주 3~5회 |
 | 난이도 | 초급~중급 |
 
+## 자극 부위 한눈에 보기
+
+![월 엔젤 운동 자극 부위](/assets/img/muscle/wall-angel.jpg)
+
+## 따라 하기 영상
+
+<div class="video-box">
+  <iframe src="https://www.youtube-nocookie.com/embed/TRmcwKL4I7o" title="어깨가동성 up 거북목증상 완화하는 월엔젤운동(wall angel)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p class="video-caption">영상: <strong>제일리핏케어 재활운동센터</strong> · <a href="https://www.youtube.com/watch?v=TRmcwKL4I7o" target="_blank" rel="noopener noreferrer">유튜브에서 크게 보기 ↗</a></p>
+
 ## 왜 이 동작이 필요할까
 
 어깨가 앞으로 말리면 어깨 관절이 좁아져 팔을 올릴 때 충돌이 생기기 쉽고, 흉추가 굽으면 목이 앞으로 나가 목·어깨 통증으로 이어집니다. 월 엔젤은 등을 벽에 고정한 상태에서 팔을 위아래로 움직여, 어깨 뒤쪽 근육(중·하부 승모근, 후면 삼각근, 회전근)을 활성화하고 흉추의 펌을 유도합니다.

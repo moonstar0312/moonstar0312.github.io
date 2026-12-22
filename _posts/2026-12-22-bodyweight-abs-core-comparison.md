@@ -25,6 +25,17 @@ description: "플랭크·크런치·레그레이즈·데드버그·사이드 플
 - 코어 운동은 **주 2~3회, 10~15분**이면 충분합니다.
 - 세트 간 휴식은 30~60초이고, 동작이 무너지면 바로 멈춥니다.
 
+## 자극 부위 한눈에 보기
+
+![복근·코어 맨손운동 자극 부위](/assets/img/muscle/abs-core.jpg)
+
+## 따라 하기 영상
+
+<div class="video-box">
+  <iframe src="https://www.youtube-nocookie.com/embed/IS7eqOwHhnc" title="복근운동 이것만 하세요! 상/하복근 한번에 끝내기!" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p class="video-caption">영상: <strong>핏블리 FITVELY</strong> · <a href="https://www.youtube.com/watch?v=IS7eqOwHhnc" target="_blank" rel="noopener noreferrer">유튜브에서 크게 보기 ↗</a></p>
+
 ## 1. 플랭크 — 코어 전체를 고정하는 기본
 
 ### 자세

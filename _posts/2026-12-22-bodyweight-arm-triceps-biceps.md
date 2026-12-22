@@ -24,6 +24,17 @@ description: "의자 딥스·다이아몬드 푸시업·내로우 푸시업·수
 - 세트 간 휴식은 **1~2분**입니다.
 - 팔 운동은 큰 근육(가슴·등) 운동 뒤에 하는 것이 일반적이며, 주 2~3회면 충분합니다.
 
+## 자극 부위 한눈에 보기
+
+![팔뚝·삼두·이두 맨손운동 자극 부위](/assets/img/muscle/arm-routine.jpg)
+
+## 따라 하기 영상
+
+<div class="video-box">
+  <iframe src="https://www.youtube-nocookie.com/embed/8vSnMTlxrYM" title="알찬 팔근육 만드는 맨몸운동 BEST4 - 집에서 따라하는 이두&amp;삼두 홈트레이닝" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p class="video-caption">영상: <strong>바벨라토르 홈트레이닝 BARBELLATOR</strong> · <a href="https://www.youtube.com/watch?v=8vSnMTlxrYM" target="_blank" rel="noopener noreferrer">유튜브에서 크게 보기 ↗</a></p>
+
 ## 1. 의자 딥스 — 삼두를 가장 쉽게 자극
 
 ### 자세

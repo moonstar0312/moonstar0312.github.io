@@ -22,6 +22,17 @@ description: "장요근(대요근·소요근) 스트레칭의 정확한 자세�
 | 추천 타이밍 | 오래 앉은 뒤, 운동 전후, 잠자기 전 |
 | 난이도 | 초급~중급 |
 
+## 자극 부위 한눈에 보기
+
+![장요근 스트레칭 자극 부위](/assets/img/muscle/hip-flexor.jpg)
+
+## 따라 하기 영상
+
+<div class="video-box">
+  <iframe src="https://www.youtube-nocookie.com/embed/B--82QFa7JY" title="허리 골반에 통증이 있을 때 꼭 하는 장요근 스트레칭" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p class="video-caption">영상: <strong>물김치TV-물리치료사김선생의셀프치료</strong> · <a href="https://www.youtube.com/watch?v=B--82QFa7JY" target="_blank" rel="noopener noreferrer">유튜브에서 크게 보기 ↗</a></p>
+
 ## 왜 이 동작이 필요할까
 
 장요근은 요추와 골반에서 시작해 허벅지뼈 위쪽에 붙는 근육으로, 다리를 들어 올리고 몸통과 골반을 이어 주는 역할을 합니다. 앉아 있을 때는 이 근육이 짧아진 상태로 오래 머무르고, 일어서면 골반을 앞쪽으로 잡아당겨 허리가 과하게 꺾이게 됩니다. 이 상태가 반복되면 허리 통증과 둔부·대퇴 뒤쪽의 뻣뻣함으로 이어질 수 있습니다.

@@ -24,6 +24,17 @@ description: "벽 푸시업부터 디클라인 푸시업까지 가슴 맨손운�
 - 처음에는 **벽 → 무릎 → 일반** 순서로 올라가고, 12회를 여유 있게 할 수 있게 되면 다음 단계로 넘어갑니다.
 - 푸시업은 "많이"보다 **자세가 무너지기 전까지** 하는 것이 핵심입니다.
 
+## 자극 부위 한눈에 보기
+
+![가슴 맨손운동 / 푸시업 종류 자극 부위](/assets/img/muscle/chest-pushup.jpg)
+
+## 따라 하기 영상
+
+<div class="video-box">
+  <iframe src="https://www.youtube-nocookie.com/embed/CXmzmtlQetE" title="[맨몸운동] 운동 초보자를 위한 7가지 단계별 푸쉬업" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p class="video-caption">영상: <strong>미스터황TV</strong> · <a href="https://www.youtube.com/watch?v=CXmzmtlQetE" target="_blank" rel="noopener noreferrer">유튜브에서 크게 보기 ↗</a></p>
+
 ## 1. 벽 푸시업 — 처음 시작하는 사람의 기준 동작
 
 ### 자세

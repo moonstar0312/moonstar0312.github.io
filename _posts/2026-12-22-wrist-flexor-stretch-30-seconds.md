@@ -22,6 +22,17 @@ description: "마우스·키보드·가사·설거지로 굳은 손목 앞쪽 �
 | 추천 타이밍 | 작업 전후, 30~60분 작업마다 |
 | 난이도 | 초급 |
 
+## 자극 부위 한눈에 보기
+
+![손목 굴근 스트레칭 자극 부위](/assets/img/muscle/wrist-flexor.jpg)
+
+## 따라 하기 영상
+
+<div class="video-box">
+  <iframe src="https://www.youtube-nocookie.com/embed/TPSxX_ULUP4" title="손목 스트레칭 손목터널증후군 테니스엘보 골퍼엘보를 위한 손가락굴곡근 스트레칭" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p class="video-caption">영상: <strong>안아파연구소</strong> · <a href="https://www.youtube.com/watch?v=TPSxX_ULUP4" target="_blank" rel="noopener noreferrer">유튜브에서 크게 보기 ↗</a></p>
+
 ## 왜 이 동작이 필요할까
 
 손가락과 손목을 구부리는 근육은 팔꿈치 안쪽에서 시작해 손바닥과 손가락으로 이어집니다. 이 근육을 오랫동안 같은 자세로 쓰면 전완 앞쪽이 뻣뻣해지고, 손목 터널 안의 압력이 높아지거나 팔꿈치 안쪽 힘줄에 부담이 쌓이기 쉽습니다.

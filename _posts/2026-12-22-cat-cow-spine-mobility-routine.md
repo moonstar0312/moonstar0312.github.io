@@ -22,6 +22,17 @@ description: "고양이·낙타 자세(cat-cow)로 굽은 등과 뻣뻣한 척�
 | 추천 타이밍 | 아침 기상 직후, 오래 앉은 뒤, 운동 전 워밍업 |
 | 난이도 | 초급 |
 
+## 자극 부위 한눈에 보기
+
+![고양이·낙타 자세 (cat cow) 자극 부위](/assets/img/muscle/cat-cow.jpg)
+
+## 따라 하기 영상
+
+<div class="video-box">
+  <iframe src="https://www.youtube-nocookie.com/embed/RXjeu2Fue0Q" title="척추,골반 교정의 시작! 네발기기자세에서 하는 캣카우 운동" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p class="video-caption">영상: <strong>물김치TV-물리치료사김선생의셀프치료</strong> · <a href="https://www.youtube.com/watch?v=RXjeu2Fue0Q" target="_blank" rel="noopener noreferrer">유튜브에서 크게 보기 ↗</a></p>
+
 ## 왜 이 동작이 필요할까
 
 척추는 굽힘과 펌이 어느 한쪽으로만 굳어 있으면 주변 근육이 긴장하고, 목·어깨·허리로 부담이 옮겨갑니다. 고양이·낙타 자세는 척추를 **둥글게 말았다가 다시 펴는** 움직임을 통해 목부터 허리까지 관절 하나하나의 움직임과 혈액 순환을 돕습니다.

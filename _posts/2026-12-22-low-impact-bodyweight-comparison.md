@@ -30,6 +30,17 @@ description: "점프 스쿼트·버피·런지 점프·레그레이즈처럼 부
 - 표는 "이 동작이 나쁘다"는 뜻이 아니라, **관절 부담을 낮춰야 하는 상황에서 같은 부위를 자극하는 대안**입니다.
 - 초보자·중장년·관절이 약한 사람은 위 대체 동작부터 시작해, 통증 없이 12회 이상 여유롭게 할 수 있게 되면 원래 동작을 조금씩 섞습니다.
 
+## 자극 부위 한눈에 보기
+
+![무릎·허리 부담 줄이는 저충격 맨손운동 자극 부위](/assets/img/muscle/low-impact.jpg)
+
+## 따라 하기 영상
+
+<div class="video-box">
+  <iframe src="https://www.youtube-nocookie.com/embed/MucBqlvwWkE" title="무릎·허리 부담 없이 전신 체지방 태우는 8분 홈트 | 점프 없는 다이어트 운동" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p class="video-caption">영상: <strong>홈트마미</strong> · <a href="https://www.youtube.com/watch?v=MucBqlvwWkE" target="_blank" rel="noopener noreferrer">유튜브에서 크게 보기 ↗</a></p>
+
 ## 저충격 운동의 5가지 원칙
 
 1. **통증은 0~2/10 이하로**: 운동 중 관절 통증이 3/10 이상이면 범위를 줄이거나 동작을 바꿉니다. "참고 하는" 통증은 피합니다.

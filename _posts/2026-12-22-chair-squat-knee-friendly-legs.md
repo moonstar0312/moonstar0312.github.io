@@ -22,6 +22,17 @@ description: "의자에 앉았다 일어나며 하체 근력을 기르는 의자
 | 추천 타이밍 | 주 3~4회, 일상 중에도 10회씩 |
 | 난이도 | 초급 |
 
+## 자극 부위 한눈에 보기
+
+![의자 스쿼트 자극 부위](/assets/img/muscle/chair-squat.jpg)
+
+## 따라 하기 영상
+
+<div class="video-box">
+  <iframe src="https://www.youtube-nocookie.com/embed/9XZT6RmgGcE" title="하루 1분 무릎 안아픈 하체운동 의자만 준비하세요! 의자 스쿼트 하는 방법" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p class="video-caption">영상: <strong>몸박사 정주호</strong> · <a href="https://www.youtube.com/watch?v=9XZT6RmgGcE" target="_blank" rel="noopener noreferrer">유튜브에서 크게 보기 ↗</a></p>
+
 ## 왜 이 동작이 필요할까
 
 나이가 들거나 활동이 줄면 하체 근육이 빠르게 줄고, 그 결과 계단 오르기·의자에서 일어나기가 힘들어집니다. 의자 스쿼트는 의자의 높이를 이용해 무릎이 굽히는 깊이를 조절할 수 있어, 무릎 관절에 부담을 덜 주면서 하체 근력을 유지하기 좋은 동작입니다.

@@ -25,6 +25,17 @@ description: "양발·싱글 레그·계단 카프 레이즈와 발목 펌핑·�
 - 운동은 주 3~5회, 10~15분이면 충분합니다. 가벼운 동작이라 매일 해도 무리 없는 편입니다.
 - 서 있거나 앉아 있는 시간이 긴 날에는 오후·저녁에 한 번씩 해 주면 좋습니다.
 
+## 자극 부위 한눈에 보기
+
+![종아리·발목 강화 맨손운동 자극 부위](/assets/img/muscle/calf-ankle.jpg)
+
+## 따라 하기 영상
+
+<div class="video-box">
+  <iframe src="https://www.youtube-nocookie.com/embed/MmHuzhdnbik" title="종아리 운동을 가장 효과적으로 하는 방법!" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p class="video-caption">영상: <strong>관절사용설명서</strong> · <a href="https://www.youtube.com/watch?v=MmHuzhdnbik" target="_blank" rel="noopener noreferrer">유튜브에서 크게 보기 ↗</a></p>
+
 ## 1. 양발 카프 레이즈 — 종아리 운동의 기본
 
 ### 자세

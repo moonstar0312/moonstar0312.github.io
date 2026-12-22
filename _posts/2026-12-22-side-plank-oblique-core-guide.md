@@ -22,6 +22,17 @@ description: "사이드 플랭크의 정확한 자세와 버티기 시간, 호�
 | 추천 타이밍 | 주 3~4회, 전신 운동 마지막 |
 | 난이도 | 초급~중급 |
 
+## 자극 부위 한눈에 보기
+
+![사이드 플랭크 자극 부위](/assets/img/muscle/side-plank.jpg)
+
+## 따라 하기 영상
+
+<div class="video-box">
+  <iframe src="https://www.youtube-nocookie.com/embed/fHJA-x1bh58" title="사이드 플랭크 (옆구리 운동, 중둔근 운동, 허리디스크 재활)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p class="video-caption">영상: <strong>채코치의 운동생활</strong> · <a href="https://www.youtube.com/watch?v=fHJA-x1bh58" target="_blank" rel="noopener noreferrer">유튜브에서 크게 보기 ↗</a></p>
+
 ## 왜 이 동작이 필요할까
 
 우리는 걷고 서 있을 때 몸통을 옆으로 기울지 않게 잡아 주는 **측면 코어**를 항상 씁니다. 이 힘이 약하면 한쪽 골반이 처지거나 몸이 한쪽으로 기울고, 허리와 고관절이 대신 부담을 받기 쉽습니다. 사이드 플랭크는 이 측면 코어를 등척성(버티기)으로 강하게 단련하는 대표 동작입니다.
