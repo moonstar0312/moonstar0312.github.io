@@ -614,10 +614,81 @@ main { padding: 22px 18px 48px; }
   }
   .floating-back-btn:hover { transform: translateY(-50%); }
   .floating-back-btn:active { transform: translateY(-50%) scale(.96); }
-  .floating-back-btn span {
+.floating-back-btn span {
     word-break: break-all;
     width: 1em;
     line-height: 1.2;
     text-align: center;
   }
 }
+
+/* Stage 2 live price API results (/price/) */
+.price-live { margin-top: 22px; }
+.live-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+.live-card {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.live-thumb {
+  flex: 0 0 84px;
+  width: 84px;
+  height: 84px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #f4f6f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.live-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.live-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.live-title {
+  font-size: .9rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-decoration: none;
+}
+.live-title:hover { color: var(--brand); text-decoration: underline; }
+.live-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.live-mall { font-size: .76rem; color: var(--muted); background: var(--brand-soft); padding: 2px 7px; border-radius: 999px; font-weight: 600; }
+.live-price { font-size: 1rem; color: var(--brand-dark); font-weight: 800; }
+.live-actions { display: flex; gap: 6px; margin-top: auto; flex-wrap: wrap; }
+.live-calc-btn {
+  min-height: 30px;
+  padding: 0 10px;
+  border-radius: 8px;
+  border: 1px solid var(--brand-line);
+  background: var(--brand-soft);
+  color: var(--brand);
+  font-size: .76rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.live-go-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  padding: 0 10px;
+  border-radius: 8px;
+  background: var(--brand);
+  color: #fff;
+  font-size: .76rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.live-go-btn:hover { background: var(--brand-dark); text-decoration: none; }

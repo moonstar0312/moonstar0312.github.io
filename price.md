@@ -33,6 +33,14 @@ permalink: /price/
     <button type="button" id="price-recent-clear" class="price-recent-clear">지우기</button>
   </div>
 
+  <div id="price-live-wrap" class="price-live" hidden>
+    <div class="price-results-head">
+      <h2>실시간 최저가 목록 <span id="price-live-meta" class="table-hint"></span></h2>
+      <p id="price-live-status">네이버 쇼핑 검색 API 실시간 낮은가격순 결과입니다. <strong>계산기에 넣기</strong>를 누르면 아래 체감가 계산기에 판매가가 바로 채워집니다.</p>
+    </div>
+    <div id="price-live-grid" class="live-grid"></div>
+  </div>
+
   <div id="price-results" class="price-results" hidden>
     <div class="price-results-head">
       <h2><strong id="price-results-keyword"></strong> 비교 바로가기</h2>
@@ -92,8 +100,14 @@ permalink: /price/
   'use strict';
 
   var STORAGE_KEY = 'sodapapa_recent_price_queries';
+  // 2단계 실시간 최저가 프록시 URL (Cloudflare Worker 배포 후 채워짐)
+  var LIVE_API_URL = '';
   var form = document.getElementById('price-search-form');
   var input = document.getElementById('price-query');
+  var liveWrap = document.getElementById('price-live-wrap');
+  var liveGrid = document.getElementById('price-live-grid');
+  var liveMeta = document.getElementById('price-live-meta');
+  var liveStatus = document.getElementById('price-live-status');
   var results = document.getElementById('price-results');
   var resultsKeyword = document.getElementById('price-results-keyword');
   var mallGrid = document.getElementById('mall-grid');
@@ -183,9 +197,103 @@ permalink: /price/
     recentWrap.hidden = false;
   }
 
+  function fetchLivePrices(q) {
+    if (!LIVE_API_URL) {
+      liveWrap.hidden = true;
+      return;
+    }
+    liveWrap.hidden = false;
+    liveMeta.textContent = '(불러오는 중...)';
+    liveStatus.textContent = '네이버 쇼핑 실시간 낮은 가격순 결과를 조회하고 있습니다.';
+    liveGrid.innerHTML = '';
+
+    var api = LIVE_API_URL.replace(/\/$/, '') + '?q=' + encodeURIComponent(q) + '&display=12&sort=asc';
+    fetch(api)
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        if (!data || !data.ok || !Array.isArray(data.items) || !data.items.length) {
+          liveMeta.textContent = '(결과 없음)';
+          liveStatus.textContent = '조건에 맞는 실시간 결과를 찾지 못했습니다. 아래 쇼핑몰 바로가기로 확인해 보세요.';
+          return;
+        }
+        liveMeta.textContent = '(' + data.items.length + '건 · 낮은 가격순)';
+        liveStatus.textContent = '계산기에 넣기를 누르면 판매가가 아래 체감가 계산기에 자동 입력됩니다.';
+        data.items.forEach(function (it) {
+          var card = document.createElement('div');
+          card.className = 'live-card';
+
+          var imgWrap = document.createElement('a');
+          imgWrap.className = 'live-thumb';
+          imgWrap.href = it.link;
+          imgWrap.target = '_blank';
+          imgWrap.rel = 'noopener noreferrer nofollow';
+          if (it.image) {
+            var img = document.createElement('img');
+            img.src = it.image;
+            img.alt = it.title;
+            img.loading = 'lazy';
+            imgWrap.appendChild(img);
+          }
+
+          var body = document.createElement('div');
+          body.className = 'live-body';
+          var title = document.createElement('a');
+          title.className = 'live-title';
+          title.href = it.link;
+          title.target = '_blank';
+          title.rel = 'noopener noreferrer nofollow';
+          title.textContent = it.title;
+
+          var meta = document.createElement('div');
+          meta.className = 'live-meta';
+          var mall = document.createElement('span');
+          mall.className = 'live-mall';
+          mall.textContent = it.mallName || '쇼핑몰';
+          var price = document.createElement('strong');
+          price.className = 'live-price';
+          price.textContent = (parseInt(it.lprice, 10) || 0).toLocaleString('ko-KR') + '원';
+          meta.appendChild(mall);
+          meta.appendChild(price);
+
+          var actions = document.createElement('div');
+          actions.className = 'live-actions';
+          var calcBtn = document.createElement('button');
+          calcBtn.type = 'button';
+          calcBtn.className = 'live-calc-btn';
+          calcBtn.textContent = '계산기에 넣기';
+          calcBtn.addEventListener('click', function () {
+            document.getElementById('calc-price').value = String(parseInt(it.lprice, 10) || 0);
+            updateCalc();
+            document.querySelector('.price-calc').scrollIntoView({ behavior: 'smooth', block: 'center' });
+          });
+          var goLink = document.createElement('a');
+          goLink.className = 'live-go-btn';
+          goLink.href = it.link;
+          goLink.target = '_blank';
+          goLink.rel = 'noopener noreferrer nofollow';
+          goLink.textContent = '보러가기 →';
+          actions.appendChild(calcBtn);
+          actions.appendChild(goLink);
+
+          body.appendChild(title);
+          body.appendChild(meta);
+          body.appendChild(actions);
+
+          card.appendChild(imgWrap);
+          card.appendChild(body);
+          liveGrid.appendChild(card);
+        });
+      })
+      .catch(function () {
+        liveMeta.textContent = '(조회 실패)';
+        liveStatus.textContent = '실시간 조회 중 오류가 발생했습니다. 아래 쇼핑몰 바로가기를 이용해 주세요.';
+      });
+  }
+
   function runSearch(query) {
     var q = (query || '').trim();
     if (!q) return;
+    fetchLivePrices(q);
     resultsKeyword.textContent = '“' + q + '”';
     mallGrid.innerHTML = '';
     MALLS.forEach(function (mall) {
