@@ -244,15 +244,29 @@ main { padding: 22px 18px 48px; }
 .lead { margin: 0; color: #3f4f4c; font-size: 1rem; line-height: 1.72; }
 
 .toc {
-  margin: 16px 0 20px; padding: 14px 16px; background: var(--surface);
+  margin: 14px 0 18px; padding: 10px 14px; background: var(--surface);
   border: 1px solid var(--line); border-left: 4px solid var(--brand); border-radius: 10px;
-  font-size: .9rem;
+  font-size: .88rem;
 }
 .toc[hidden] { display: none; }
-.toc-title { display: block; margin-bottom: 6px; font-size: .86rem; color: var(--brand-dark); }
-.toc ol { margin: 0; padding-left: 20px; }
-.toc li { margin: 3px 0; line-height: 1.5; }
-.toc li.toc-h3 { margin-left: 12px; font-size: .86rem; list-style-type: circle; }
+.toc-title {
+  display: flex; align-items: center; gap: 6px; cursor: pointer;
+  font-size: .88rem; font-weight: 700; color: var(--brand-dark);
+  list-style: none; user-select: none;
+}
+.toc-title::-webkit-details-marker { display: none; }
+.toc-title::after {
+  content: '▾'; margin-left: auto; font-size: .85rem; color: var(--muted);
+  transition: transform .16s ease;
+}
+.toc[open] .toc-title::after { transform: rotate(180deg); }
+.toc-count { font-size: .78rem; font-weight: 500; color: var(--muted); }
+.toc[open] .toc-title { margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.toc ol { margin: 0; padding-left: 18px; }
+.toc li { margin: 3px 0; line-height: 1.45; }
+@media (min-width: 760px) {
+  .toc ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; row-gap: 3px; }
+}
 
 .post-content {
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
@@ -862,3 +876,44 @@ main { padding: 22px 18px 48px; }
   .blog-search-form { padding: 5px 6px 5px 10px; gap: 6px; }
   .blog-search-submit { padding: 0 12px; font-size: .82rem; }
 }
+
+/* 미환급금 글: SVG 단계 흐름도 · 접이식 FAQ */
+.flow-diagram {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 16px 0 20px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+.post-content details {
+  margin: 12px 0;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fafcfb;
+}
+.post-content details > summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--brand-dark);
+  list-style: none;
+  user-select: none;
+}
+.post-content details > summary::-webkit-details-marker { display: none; }
+.post-content details > summary::after {
+  content: '▾';
+  display: inline-block;
+  float: right;
+  color: var(--muted);
+  transition: transform .16s ease;
+}
+.post-content details[open] > summary {
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+}
+.post-content details[open] > summary::after { transform: rotate(180deg); }
+.post-content details > :last-child { margin-bottom: 0; }

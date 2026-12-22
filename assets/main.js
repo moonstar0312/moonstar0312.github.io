@@ -134,17 +134,21 @@
     }
   }
 
-  // Build table of contents for post pages
+  // Build table of contents for post pages (h2 only, collapsible)
   var toc = document.getElementById('toc');
   var tocList = document.getElementById('toc-list');
+  var tocCount = document.getElementById('toc-count');
   var content = document.getElementById('post-content');
   if (toc && tocList && content) {
-    var headings = content.querySelectorAll('h2, h3');
-    if (headings.length >= 2) {
-      headings.forEach(function (heading, index) {
-        if (!heading.id) heading.id = 'section-' + (index + 1);
+    var allHeadings = content.querySelectorAll('h2, h3');
+    allHeadings.forEach(function (heading, index) {
+      if (!heading.id) heading.id = 'section-' + (index + 1);
+    });
+    var h2Headings = content.querySelectorAll('h2');
+    if (h2Headings.length >= 2) {
+      h2Headings.forEach(function (heading) {
         var li = document.createElement('li');
-        li.className = heading.tagName === 'H3' ? 'toc-h3' : 'toc-h2';
+        li.className = 'toc-h2';
         var a = document.createElement('a');
         a.href = '#' + heading.id;
         var labelSource = heading.cloneNode(true);
@@ -153,6 +157,7 @@
         li.appendChild(a);
         tocList.appendChild(li);
       });
+      if (tocCount) tocCount.textContent = '(' + h2Headings.length + '개 항목 · 펼쳐보기)';
       toc.hidden = false;
     }
   }

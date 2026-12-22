@@ -41,10 +41,10 @@ layout: default
     {% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
   </header>
 
-  <nav id="toc" class="toc" aria-label="목차" hidden>
-    <strong class="toc-title">목차</strong>
+  <details id="toc" class="toc" aria-label="목차" hidden>
+    <summary class="toc-title">목차 <span class="toc-count" id="toc-count"></span></summary>
     <ol id="toc-list"></ol>
-  </nav>
+  </details>
 
   <div class="post-content" id="post-content">
     {{ content }}
