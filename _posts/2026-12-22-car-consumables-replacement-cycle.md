@@ -19,7 +19,15 @@ description: "국토교통부 자동차365 일반 기준과 제조사 취급설�
 | 설명서 확인 | [현대자동차 설명서](https://ownersmanual.hyundai.com) · [기아 설명서](https://ownersmanual.kia.com) |
 | 정비 이력 | [자동차365 통합이력조회](https://www.car365.go.kr/ccpt/schdcar/unityhstry/utztnView.do) · [자동차리콜센터](https://car.go.kr/ri/recall/list.do) |
 
-![자동차 소모품 교체주기 확인 4단계 흐름도](/assets/img/car-flow-consumables-cycle.svg)
+<div class="step-flow" role="region" aria-label="소모품 교체주기 확인 흐름">
+  <div class="step-flow-title">소모품 교체주기 확인 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>설명서 열기</strong><span class="step-flow-desc">취급설명서 정기 점검표</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>엔진·연식 확인</strong><span class="step-flow-desc">내 차에 맞는 표</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>거리·기간 비교</strong><span class="step-flow-desc">먼저 오는 쪽 적용</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>가혹 조건 점검</strong><span class="step-flow-desc">해당하면 짧게</span></li>
+  </ol>
+</div>
 
 ## 자동차365 일반 기준 (14개 항목)
 

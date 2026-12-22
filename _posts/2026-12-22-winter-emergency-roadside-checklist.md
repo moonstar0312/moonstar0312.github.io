@@ -20,7 +20,15 @@ description: "한파 전에 보험사·카드사·제조사 긴급출동 서비�
 | 예열 | 최근 차량은 겨울에도 1분 안팎 |
 | 확인처 | [자동차365](https://www.car365.go.kr/ccpt/carlife/operate/carImprmnView.do) · [자동차리콜센터](https://car.go.kr/ri/recall/list.do) · [사이버검사소](https://www.cyberts.kr/portal/main.do) |
 
-![겨울 긴급출동 준비 4단계 흐름도](/assets/img/car-flow-winter-emergency.svg)
+<div class="step-flow" role="region" aria-label="겨울 긴급출동 준비 흐름">
+  <div class="step-flow-title">겨울 긴급출동 준비 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>긴급출동 특약</strong><span class="step-flow-desc">보험·카드·제조사 확인</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>번호·앱 저장</strong><span class="step-flow-desc">출동 요청 정보 확인</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>월동용품 적재</strong><span class="step-flow-desc">체인·삽·스크래퍼</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>감속 기준</strong><span class="step-flow-desc">비 20%·결빙 50%</span></li>
+  </ol>
+</div>
 
 ## 긴급출동 특약 점검
 

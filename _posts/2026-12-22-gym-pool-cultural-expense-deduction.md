@@ -20,7 +20,15 @@ description: "2025년 7월 1일 이후 헬스장·수영장 이용료도 문화�
 | 제외 | 개인 강습비(PT)·입회금·운동용품·음료 등 |
 | 문의 | 문화비 소득공제 고객센터 **1688-0700** |
 
-![헬스장·수영장 문화비 소득공제 4단계 흐름도](/assets/img/savings-flow-gym-pool.svg)
+<div class="step-flow" role="region" aria-label="헬스장·수영장 문화비 소득공제 흐름">
+  <div class="step-flow-title">헬스장·수영장 문화비 소득공제 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>등록 시설 조회</strong><span class="step-flow-desc">culture.go.kr/deduction</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>이용료 결제</strong><span class="step-flow-desc">12월 31일까지 사용분</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>30% 소득공제</strong><span class="step-flow-desc">추가 한도 300만 원</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>간소화 확인</strong><span class="step-flow-desc">신용카드 사용액 반영</span></li>
+  </ol>
+</div>
 
 ## 준비물 3가지
 

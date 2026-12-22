@@ -10,7 +10,15 @@ description: "키자니아 서울의 운영시간과 평일 5시간·종일·3�
 
 ## 한눈에 보기
 
-![키자니아 서울 이용 4단계 흐름도](/assets/img/kids-flow-kidzania.svg)
+<div class="step-flow" role="region" aria-label="키자니아 서울 이용 흐름">
+  <div class="step-flow-title">키자니아 서울 이용 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>권종 선택</strong><span class="step-flow-desc">평일 5시간·주말 반일</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>입장 후 팔찌</strong><span class="step-flow-desc">어린이 팔찌로 예약</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>인기 체험 먼저</strong><span class="step-flow-desc">소방서·경찰서·드라이빙</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>키조 벌고 쓰기</strong><span class="step-flow-desc">10키조 벌기·15키조 쓰기</span></li>
+  </ol>
+</div>
 
 | 항목 | 내용 |
 | --- | --- |

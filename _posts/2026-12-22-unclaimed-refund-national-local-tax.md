@@ -20,7 +20,15 @@ description: "정부24에서 국세·지방세 미환급금을 함께 확인한 
 | 소멸시효 | **5년**(국세기본법 제54조) | **5년**(지방세기본법 제64조) |
 | 문의 | 국세상담센터 126, ARS 1544-9944 | 관할 지자체 세무부서, 110, 서울시 ETAX 1566-3900·ARS 1599-3900 |
 
-![국세·지방세 미환급금 신청 4단계 흐름도](/assets/img/refund-flow-tax.svg)
+<div class="step-flow" role="region" aria-label="국세·지방세 미환급금 신청 흐름">
+  <div class="step-flow-title">국세·지방세 미환급금 신청 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>정부24 통합조회</strong><span class="step-flow-desc">국세·지방세 한 번에</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>홈택스·위택스 이동</strong><span class="step-flow-desc">국세는 신청 · 지방세는 이동</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>본인인증·계좌 입력</strong><span class="step-flow-desc">본인 명의 계좌만</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>입금 (시효 5년)</strong><span class="step-flow-desc">국세·지방세 모두 5년</span></li>
+  </ol>
+</div>
 
 ## 준비물 3가지
 

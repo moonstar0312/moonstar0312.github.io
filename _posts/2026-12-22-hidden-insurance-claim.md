@@ -20,7 +20,15 @@ description: "생명보험협회·손해보험협회 내보험찾아줌(cont.ins
 | 제외 | 새마을금고·우체국·신협·수협 등 공제 상품 |
 | 문의 | 생명보험협회·손해보험협회 |
 
-![숨은 보험금 조회·청구 4단계 흐름도](/assets/img/savings-flow-hidden-insurance.svg)
+<div class="step-flow" role="region" aria-label="숨은 보험금 조회·청구 흐름">
+  <div class="step-flow-title">숨은 보험금 조회·청구 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>내보험찾아줌 접속</strong><span class="step-flow-desc">생명·손해보험협회</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>본인인증 조회</strong><span class="step-flow-desc">24시간 실시간</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>보험금 유형 확인</strong><span class="step-flow-desc">중도·만기·휴면</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>간편청구</strong><span class="step-flow-desc">생존자 본인</span></li>
+  </ol>
+</div>
 
 ## 준비물 3가지
 

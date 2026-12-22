@@ -21,7 +21,15 @@ description: "타이어 위치교환은 10,000km 또는 6~12개월마다 하는 
 | 함께 점검 | 브레이크 패드·디스크, 공기압, 휠 밸런스·얼라인먼트 |
 | 검사 예약 | [한국교통안전공단 자동차검사 예약(사이버검사소)](https://www.cyberts.kr/portal/main.do) |
 
-![타이어 위치교환 4단계 흐름도](/assets/img/car-flow-tire-rotation.svg)
+<div class="step-flow" role="region" aria-label="타이어 위치교환 흐름">
+  <div class="step-flow-title">타이어 위치교환 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>주기 확인</strong><span class="step-flow-desc">10,000km·6~12개월</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>구동 방식 확인</strong><span class="step-flow-desc">전륜·후륜·사륜</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>패턴 확인</strong><span class="step-flow-desc">방향성·비대칭</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>교환 후 점검</strong><span class="step-flow-desc">밸런스·얼라인먼트</span></li>
+  </ol>
+</div>
 
 ## 위치교환 주기 — 10,000km
 

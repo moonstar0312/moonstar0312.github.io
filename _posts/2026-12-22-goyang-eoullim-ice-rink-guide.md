@@ -10,7 +10,15 @@ description: "고양어울림누리 얼음마루의 일일 자유스케이팅 �
 
 ## 한눈에 보기
 
-![고양 얼음마루 이용 4단계 흐름도](/assets/img/kids-flow-goyang-ice.svg)
+<div class="step-flow" role="region" aria-label="고양 얼음마루 이용 흐름">
+  <div class="step-flow-title">고양 얼음마루 이용 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>운영 시간</strong><span class="step-flow-desc">평일 14시·주말 12시</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>7세 이상</strong><span class="step-flow-desc">180mm 사이즈부터</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>헬멧·장갑 필수</strong><span class="step-flow-desc">헬멧 500원</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>휴관일 확인</strong><span class="step-flow-desc">첫째 월·셋째 화</span></li>
+  </ol>
+</div>
 
 | 항목 | 내용 |
 | --- | --- |

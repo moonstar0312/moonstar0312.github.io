@@ -21,7 +21,15 @@ description: "cardpoint.or.kr에서 카드사별 포인트를 한 번에 조회�
 | 주의 | 정상 접수 시 즉시 차감, **취소·정정 불가** |
 | 문의 | 각 카드사 고객센터 |
 
-![카드포인트 통합조회·현금화 4단계 흐름도](/assets/img/savings-flow-card-points.svg)
+<div class="step-flow" role="region" aria-label="카드포인트 통합조회·현금화 흐름">
+  <div class="step-flow-title">카드포인트 통합조회·현금화 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>통합조회 접속</strong><span class="step-flow-desc">cardpoint.or.kr</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>본인인증·동의</strong><span class="step-flow-desc">휴대폰·카드·IPIN</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>포인트 확인</strong><span class="step-flow-desc">카드사별 잔여·소멸</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>본인 계좌 입금</strong><span class="step-flow-desc">1포인트=1원</span></li>
+  </ol>
+</div>
 
 ## 준비물 3가지
 

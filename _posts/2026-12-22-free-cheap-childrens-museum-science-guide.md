@@ -10,7 +10,15 @@ description: "겨울방학에 아이와 가기 좋은 수도권 무료·저렴 �
 
 ## 한눈에 보기
 
-![어린이박물관·과학관 예약 4단계 흐름도](/assets/img/kids-flow-museum-science.svg)
+<div class="step-flow" role="region" aria-label="어린이박물관·과학관 예약 흐름">
+  <div class="step-flow-title">어린이박물관·과학관 예약 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>무료부터 고르기</strong><span class="step-flow-desc">중앙박물관·항공박물관</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>예약 오픈 시각</strong><span class="step-flow-desc">14일·7일 전 0시</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>인원·증빙 확인</strong><span class="step-flow-desc">36개월 미만도 포함</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>미입장 주의</strong><span class="step-flow-desc">60일·6개월 제한</span></li>
+  </ol>
+</div>
 
 ## 8곳 한눈에 비교
 

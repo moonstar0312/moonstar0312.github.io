@@ -20,7 +20,15 @@ description: "제조사 취급설명서 기준 엔진오일 교체주기를 자�
 | 오일 점도·규격 | [점도 표기 읽는 법(0W-20 vs 5W-30)](/2026/12/22/engine-oil-viscosity-0w20-5w30/) |
 | 설명서 확인 | [현대자동차 설명서](https://ownersmanual.hyundai.com) · [기아 설명서](https://ownersmanual.kia.com) |
 
-![엔진오일 교체주기 확인 4단계 흐름도](/assets/img/car-flow-engine-oil-interval.svg)
+<div class="step-flow" role="region" aria-label="엔진오일 교체주기 확인 흐름">
+  <div class="step-flow-title">엔진오일 교체주기 확인 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>엔진 형식 확인</strong><span class="step-flow-desc">가솔린·디젤·하이브리드</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>설명서 주기</strong><span class="step-flow-desc">통상 조건 거리·기간</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>가혹 조건 확인</strong><span class="step-flow-desc">정체·단거리·한랭</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>먼저 오는 쪽</strong><span class="step-flow-desc">거리 또는 기간</span></li>
+  </ol>
+</div>
 
 ## 엔진 형식별 교체주기 (설명서 통상 조건)
 

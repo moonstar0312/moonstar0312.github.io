@@ -20,7 +20,15 @@ description: "한전 전기요금 복지할인 가구의 고효율 가전 구매
 | 기간 | 2026년 2월 9일~12월 31일(예산 소진 시 종료) |
 | 문의 | 사업 고객센터 **1551-1212** |
 
-![고효율 가전 구매비 지원 4단계 흐름도](/assets/img/savings-flow-appliance-subsidy.svg)
+<div class="step-flow" role="region" aria-label="고효율 가전 구매비 지원 흐름">
+  <div class="step-flow-title">고효율 가전 구매비 지원 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>복지할인 확인</strong><span class="step-flow-desc">한전 전기요금 복지할인</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>고효율 가전 구매</strong><span class="step-flow-desc">2026년 1월 1일 이후</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>사진·영수증 준비</strong><span class="step-flow-desc">라벨·명판·거래내역서</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>12월 31일 신청</strong><span class="step-flow-desc">예산 소진 시 종료</span></li>
+  </ol>
+</div>
 
 ## 준비물 3가지
 

@@ -19,7 +19,15 @@ description: "잠자는 계좌는 어카운트인포에서, 금융회사가 서�
 | 해지·이체 시간 | 어카운트인포 영업일 09:00~22:00(증권계좌 09:00~16:00) |
 | 문의 | 서민금융콜센터 **1397**, 어카운트인포 **1577-5500** |
 
-![휴면예금·미수령금 찾기 4단계 흐름도](/assets/img/savings-flow-dormant-deposit.svg)
+<div class="step-flow" role="region" aria-label="휴면예금·미수령금 찾기 흐름">
+  <div class="step-flow-title">휴면예금·미수령금 찾기 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>숨은 계좌 조회</strong><span class="step-flow-desc">어카운트인포</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>휴면예금 조회</strong><span class="step-flow-desc">휴면예금 찾아줌</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>본인인증·신청</strong><span class="step-flow-desc">건별 2,000만 원 이하</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>본인 계좌 입금</strong><span class="step-flow-desc">정상 접수 당일</span></li>
+  </ol>
+</div>
 
 ## 준비물 3가지
 

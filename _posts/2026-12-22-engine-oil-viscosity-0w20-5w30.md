@@ -17,7 +17,15 @@ description: "0W-20·5W-30 점도 표기의 앞숫자(W)와 뒷숫자가 뜻하�
 | 품질 규격 | 오일의 성능 등급 | 가솔린 API SP·ILSAC GF-6, 디젤 ACEA C2·C3·C5 |
 | 우선 기준 | 제조사가 지정한 점도와 규격 | [현대자동차 설명서](https://ownersmanual.hyundai.com) · [기아 설명서](https://ownersmanual.kia.com) |
 
-![엔진오일 점도 고르기 4단계 흐름도](/assets/img/car-flow-engine-oil-viscosity.svg)
+<div class="step-flow" role="region" aria-label="엔진오일 점도 고르기 흐름">
+  <div class="step-flow-title">엔진오일 점도 고르기 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>지정 점도 확인</strong><span class="step-flow-desc">0W-20? 5W-30?</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>품질 규격 확인</strong><span class="step-flow-desc">API·ILSAC·ACEA</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>앞숫자·저온 성능</strong><span class="step-flow-desc">0W: 영하 35℃ 부근</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>뒷숫자·고온 점도</strong><span class="step-flow-desc">30·40은 고온 보호</span></li>
+  </ol>
+</div>
 
 ## 0W-20 vs 5W-30 — 앞숫자와 뒷숫자
 

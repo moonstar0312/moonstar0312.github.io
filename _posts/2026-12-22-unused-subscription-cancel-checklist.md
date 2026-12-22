@@ -19,7 +19,15 @@ description: "카드 명세서·계좌 자동이체·Apple/Google Play 구독 �
 | 서비스 직접결제 | 각 앱·사이트 마이페이지의 결제수단·멤버십 |
 | 분쟁·상담 | 한국소비자원 **1372**, [소비자상담 절차 안내](https://www.kca.go.kr/odr/pg/ma/cnsutInfo.do) |
 
-![구독·정기결제 정리 4단계 흐름도](/assets/img/savings-flow-subscription.svg)
+<div class="step-flow" role="region" aria-label="구독·정기결제 정리 흐름">
+  <div class="step-flow-title">구독·정기결제 정리 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>결제 내역 모으기</strong><span class="step-flow-desc">카드·계좌·앱마켓</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>중복·미사용 찾기</strong><span class="step-flow-desc">3개월 미사용부터</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>해지 신청</strong><span class="step-flow-desc">완료 화면 보관</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>정기 점검</strong><span class="step-flow-desc">다음 달 명세서 확인</span></li>
+  </ol>
+</div>
 
 ## 준비물 3가지
 

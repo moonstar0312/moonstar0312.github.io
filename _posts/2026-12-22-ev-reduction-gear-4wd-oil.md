@@ -18,7 +18,15 @@ description: "전기차는 변속기 대신 감속기가 있어 6만 km마다 �
 | 직접 점검 | 레벨 게이지 없음 | 제조사 서비스센터에서 점검 |
 | 정비 예약 | [현대자동차 정비 예약](https://www.hyundai.com/kr/ko/service-membership/service-network/service-reservation-search.html) · [기아 Auto Q](https://members.kia.com/kr/view/qnet/asn_prct/qnet_asn_prct_index.do) | [자동차365 정비 주기](https://www.car365.go.kr/ccpt/carlife/operate/carImprmnView.do) |
 
-![감속기·4WD 오일 점검 4단계 흐름도](/assets/img/car-flow-ev-gear-4wd-oil.svg)
+<div class="step-flow" role="region" aria-label="감속기·4WD 오일 점검 흐름">
+  <div class="step-flow-title">감속기·4WD 오일 점검 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>차종 구분</strong><span class="step-flow-desc">전기차·4WD</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>전기차 감속기</strong><span class="step-flow-desc">6만km 점검 후 교체</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>4WD 오일</strong><span class="step-flow-desc">6만km·48개월 점검</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>침수 시 즉시</strong><span class="step-flow-desc">물에 잠기면 교체</span></li>
+  </ol>
+</div>
 
 ## 전기차 감속기 오일
 

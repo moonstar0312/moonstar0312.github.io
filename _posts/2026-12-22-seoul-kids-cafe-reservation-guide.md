@@ -10,7 +10,15 @@ description: "서울형 키즈카페 시립·구립·민간 인증 시설의 차
 
 ## 한눈에 보기
 
-![서울형 키즈카페 예약 4단계 흐름도](/assets/img/kids-flow-kids-cafe.svg)
+<div class="step-flow" role="region" aria-label="서울형 키즈카페 예약 흐름">
+  <div class="step-flow-title">서울형 키즈카페 예약 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>시설·연령 확인</strong><span class="step-flow-desc">시립·구립·민간 인증</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>화요일 예약 오픈</strong><span class="step-flow-desc">권역별 09·11·13·15시</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>준비물</strong><span class="step-flow-desc">미끄럼 방지 양말·텀블러</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>30분 초과 노쇼</strong><span class="step-flow-desc">30일 이용 불가</span></li>
+  </ol>
+</div>
 
 | 항목 | 내용 |
 | --- | --- |

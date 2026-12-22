@@ -10,7 +10,15 @@ description: "서울식물원 온실·주제정원의 동절기(11~2월) 09:30~1
 
 ## 한눈에 보기
 
-![서울식물원 온실 이용 4단계 흐름도](/assets/img/kids-flow-botanic-park.svg)
+<div class="step-flow" role="region" aria-label="서울식물원 온실 이용 흐름">
+  <div class="step-flow-title">서울식물원 온실 이용 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>동절기 시간</strong><span class="step-flow-desc">09:30~17:00 · 16:00 마감</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>요금·무료 확인</strong><span class="step-flow-desc">성인 5,000원·6세 미만 무료</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>다둥이 카드</strong><span class="step-flow-desc">입장·주차 50% 할인</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>야외공원 무료</strong><span class="step-flow-desc">월요일은 온실만 휴관</span></li>
+  </ol>
+</div>
 
 | 항목 | 내용 |
 | --- | --- |

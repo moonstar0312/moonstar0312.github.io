@@ -17,7 +17,15 @@ description: "현대·기아·제네시스 자동변속기(AT·IVT) 오일은 �
 | DCT(더블 클러치) | 차종별 다름 | 매 10만~12만 km 교체 | 쏘나타·쏘렌토·투싼·셀토스 하이브리드 |
 | 전기차 감속기·4WD | 별도 글 참고 | 매 12만 km 교체 | [감속기·4WD 오일](/2026/12/22/ev-reduction-gear-4wd-oil/) |
 
-![미션오일 교체 판단 4단계 흐름도](/assets/img/car-flow-transmission-oil.svg)
+<div class="step-flow" role="region" aria-label="미션오일 교체 판단 흐름">
+  <div class="step-flow-title">미션오일 교체 판단 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>변속기 종류</strong><span class="step-flow-desc">AT·IVT·DCT</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>통상 조건</strong><span class="step-flow-desc">무점검·무교체</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>가혹 조건</strong><span class="step-flow-desc">10만~12만km 교체</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>증상 점검</strong><span class="step-flow-desc">충격·울컥·지연</span></li>
+  </ol>
+</div>
 
 ## 변속기 종류별 기준
 

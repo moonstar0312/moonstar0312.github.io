@@ -20,13 +20,15 @@ description: "K-가스캐시백 회원가입만으로 신청이 끝나는 도시
 | 대상 | 주택난방용 개별난방 가구(중앙난방은 단체회원) |
 | 문의 | K-가스캐시백 콜센터 **1522-2011** |
 
-![도시가스 절약 캐시백 신청 4단계 흐름도](/assets/img/savings-flow-city-gas.svg)
-
-## 준비물 3가지
-
-1. **최근 도시가스 고지서** — 도시가스사명과 고객식별번호(사용계약번호·납부자번호 등) 확인.
-2. **본인 명의 계좌** — 캐시백 입금용. 가입자와 계약자 명의가 다르면 계약자 정보제공동의서 필요.
-3. **본인인증 수단** — K-가스캐시백 회원가입용.
+<div class="step-flow" role="region" aria-label="도시가스 절약 캐시백 흐름">
+  <div class="step-flow-title">도시가스 절약 캐시백 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>K-가스캐시백 가입</strong><span class="step-flow-desc">회원가입=신청</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>고지서·계좌 등록</strong><span class="step-flow-desc">고객식별번호 확인</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>승인 상태 확인</strong><span class="step-flow-desc">마이페이지</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>절감량 따라 입금</strong><span class="step-flow-desc">최대 200원/㎥</span></li>
+  </ol>
+</div>
 
 ## 절감 기준과 지급 단가
 
@@ -43,6 +45,12 @@ description: "K-가스캐시백 회원가입만으로 신청이 끝나는 도시
 **계산 예시**: 비교기간 400㎥, 절감기간 340㎥를 쓰면 절감량 60㎥(15%) × 100원 = **6,000원**입니다. 기온이 전년보다 따뜻하면 저절로 사용량이 줄기 때문에 **지역별 온도 보정계수**를 반영합니다. 공개된 지역별 표(2026년 기준)에서는 서울 8.5%p(지급기준 11.5%), 경기 6.8%p(9.8%), 전국 6.8%p(9.8%)처럼 최저 기준이 올라갑니다. 실제 적용값은 사업 종료 후 확정되므로 목표는 여유 있게 잡으세요.
 
 **산정·지급**: 12월~3월 사용량에 대해 1월~4월 고지서로 절감량을 계산하고, 구간별 단가를 곱한 캐시백을 신청자 계좌로 현금 입금합니다(일정은 사업별 공지).
+
+## 준비물 3가지
+
+1. **최근 도시가스 고지서** — 도시가스사명과 고객식별번호(사용계약번호·납부자번호 등) 확인.
+2. **본인 명의 계좌** — 캐시백 입금용. 가입자와 계약자 명의가 다르면 계약자 정보제공동의서 필요.
+3. **본인인증 수단** — K-가스캐시백 회원가입용.
 
 ## 1단계. K-가스캐시백 회원가입
 

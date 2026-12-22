@@ -21,7 +21,15 @@ description: "적정 공기압은 운전석 도어 안쪽 라벨에서 확인하
 | 타이어 옆면 숫자 | '최대 공기압' — 적정값 아님 |
 | 검사 예약 | [한국교통안전공단 자동차검사 예약(사이버검사소)](https://www.cyberts.kr/portal/main.do) |
 
-![타이어 공기압 점검 4단계 흐름도](/assets/img/car-flow-tire-pressure.svg)
+<div class="step-flow" role="region" aria-label="타이어 공기압 점검 흐름">
+  <div class="step-flow-title">타이어 공기압 점검 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>도어 라벨 확인</strong><span class="step-flow-desc">적정 공기압 기준</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>냉간 상태 측정</strong><span class="step-flow-desc">출발 전 또는 3시간 후</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>라벨 수치 조정</strong><span class="step-flow-desc">최대 공기압 아님</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>겨울철 10% 보충</strong><span class="step-flow-desc">월 1회 재점검</span></li>
+  </ol>
+</div>
 
 ## 공기압 — 어디에 적힌 숫자가 기준일까
 

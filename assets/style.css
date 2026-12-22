@@ -1001,3 +1001,131 @@ html[data-theme="dark"] .post-content img[src*="/assets/img/muscle/"] {
   .video-caption { font-size: .84rem; }
   .video-caption a { display: inline-block; margin-top: 4px; }
 }
+
+/* 반응형 스텝 카드 흐름도 (가로 4칸 SVG 흐름도 대체 · 모바일 2×2 · 다크 고대비) */
+.step-flow {
+  color-scheme: light;
+  --sf-panel: #eef2f7;
+  --sf-panel-line: #d3dce8;
+  --sf-card-bg: #ffffff;
+  --sf-card-line: #cbd5e1;
+  --sf-text: #0f172a;
+  --sf-desc: #334155;
+  --sf-accent: #2563eb;
+  --sf-title: #1e3a5f;
+  --sf-badge-bg: #2563eb;
+  --sf-badge-fg: #ffffff;
+  --sf-arrow: #2563eb;
+  margin: 18px 0 22px;
+  padding: 13px;
+  max-width: 100%;
+  border: 1.5px solid var(--sf-panel-line);
+  border-radius: 14px;
+  background: var(--sf-panel);
+  overflow: hidden;
+}
+.step-flow .step-flow-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 11px;
+  padding: 0;
+  color: var(--sf-title);
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: -.01em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.step-flow .step-flow-title::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 4px;
+  height: 1.05em;
+  border-radius: 2px;
+  background: var(--sf-accent);
+}
+.step-flow .step-flow-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.step-flow .step-flow-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  min-width: 0;
+  margin: 0;
+  padding: 11px 11px 12px;
+  border: 1.5px solid var(--sf-card-line);
+  border-radius: 12px;
+  background: var(--sf-card-bg);
+  color: var(--sf-text);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.step-flow .step-flow-badge {
+  display: inline-block;
+  padding: 2px 9px 3px;
+  border-radius: 999px;
+  background: var(--sf-badge-bg);
+  color: var(--sf-badge-fg);
+  font-size: .8125rem;
+  font-weight: 800;
+  line-height: 1.45;
+  letter-spacing: .04em;
+  white-space: nowrap;
+}
+.step-flow .step-flow-card strong {
+  display: block;
+  color: var(--sf-text);
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.38;
+  letter-spacing: -.01em;
+}
+.step-flow .step-flow-desc {
+  display: block;
+  color: var(--sf-desc);
+  font-size: .875rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+@media (min-width: 720px) {
+  .step-flow { padding: 16px; }
+  .step-flow .step-flow-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+  .step-flow .step-flow-card { padding: 13px 14px 15px; gap: 6px; }
+  .step-flow .step-flow-card strong { font-size: 1.02rem; }
+  .step-flow .step-flow-desc { font-size: .9rem; }
+  .step-flow .step-flow-card:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: -14px;
+    width: 8px;
+    height: 8px;
+    border-top: 2.5px solid var(--sf-arrow);
+    border-right: 2.5px solid var(--sf-arrow);
+    transform: translateY(-50%) rotate(45deg);
+  }
+}
+html[data-theme="dark"] .step-flow {
+  color-scheme: dark;
+  --sf-panel: #0f1a2c;
+  --sf-panel-line: #25344b;
+  --sf-card-bg: #172236;
+  --sf-card-line: #334155;
+  --sf-text: #f1f5f9;
+  --sf-desc: #cbd5e1;
+  --sf-accent: #38bdf8;
+  --sf-title: #7dd3fc;
+  --sf-badge-bg: #38bdf8;
+  --sf-badge-fg: #0b1220;
+  --sf-arrow: #38bdf8;
+}

@@ -20,7 +20,15 @@ description: "휠 얼라인먼트는 2만 km 또는 연 1회 점검을 권장하
 | 먼저 할 일 | 도어 라벨 기준 공기압 맞추기 → 그래도 남으면 얼라인먼트 |
 | 검사 예약 | [한국교통안전공단 자동차검사 예약(사이버검사소)](https://www.cyberts.kr/portal/main.do) |
 
-![휠 얼라인먼트 점검 4단계 흐름도](/assets/img/car-flow-wheel-alignment.svg)
+<div class="step-flow" role="region" aria-label="휠 얼라인먼트 점검 흐름">
+  <div class="step-flow-title">휠 얼라인먼트 점검 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>공기압 맞추기</strong><span class="step-flow-desc">도어 라벨 기준</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>증상 확인</strong><span class="step-flow-desc">쏠림·핸들·편마모</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>각도 측정</strong><span class="step-flow-desc">토우·캠버·캐스터</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>조정·출력지</strong><span class="step-flow-desc">전후 수치 확인</span></li>
+  </ol>
+</div>
 
 ## 언제 점검해야 할까
 

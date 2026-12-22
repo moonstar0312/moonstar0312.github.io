@@ -20,7 +20,15 @@ description: "2026년 귀속 연말정산에 반영되는 연금저축·IRP 세�
 | 마감 | **2026년 12월 31일 정상입금 처리분까지** |
 | 문의 | 국세상담센터 **126**, 가입 금융회사 고객센터 |
 
-![연금저축·IRP 세액공제 4단계 흐름도](/assets/img/savings-flow-pension-irp.svg)
+<div class="step-flow" role="region" aria-label="연금저축·IRP 세액공제 흐름">
+  <div class="step-flow-title">연금저축·IRP 세액공제 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>납입액 확인</strong><span class="step-flow-desc">연금저축 600·IRP 300</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>12월 31일 납입</strong><span class="step-flow-desc">정상입금 처리 기준</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>간소화 자료 확인</strong><span class="step-flow-desc">2027년 1월 조회</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>세액공제 반영</strong><span class="step-flow-desc">최대 148만 5천 원</span></li>
+  </ol>
+</div>
 
 ## 준비물 3가지
 

@@ -20,7 +20,15 @@ description: "겨울철 긴급출동 1순위는 배터리 방전입니다. 배�
 | 가격 참고 | MF 7만~18만 원대 · EFB 12만~24만 원대 · AGM 15만~32만 원대 |
 | 정비 예약 | [현대자동차 정비 예약](https://www.hyundai.com/kr/ko/service-membership/service-network/service-reservation-search.html) · [기아 Auto Q](https://members.kia.com/kr/view/qnet/asn_prct/qnet_asn_prct_index.do) |
 
-![겨울철 배터리 점검 4단계 흐름도](/assets/img/car-flow-battery-winter.svg)
+<div class="step-flow" role="region" aria-label="겨울철 배터리 점검 흐름">
+  <div class="step-flow-title">겨울철 배터리 점검 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>교체 시기 확인</strong><span class="step-flow-desc">수명 3~5년·시동 소리</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>전압 측정</strong><span class="step-flow-desc">12.6V 완충·12.0V↓</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>방전 예방</strong><span class="step-flow-desc">블랙박스 차단 전압</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>규격 맞춰 교체</strong><span class="step-flow-desc">MF·EFB·AGM·CCA</span></li>
+  </ol>
+</div>
 
 ## 교체 시기와 교체 신호
 

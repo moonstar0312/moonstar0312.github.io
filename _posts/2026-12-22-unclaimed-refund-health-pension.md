@@ -19,7 +19,15 @@ description: "정부24에서 건강보험 미환급금과 국민연금 과오납
 | 소멸시효 | **3년**(국민건강보험법 제91조) | **5년**(국민연금법 제115조) |
 | 문의 | 국민건강보험공단 1577-1000(평일 09~18시) | 국민연금공단 1355(평일 09~18시), 국민건강보험공단 1577-1000 |
 
-![건강보험·국민연금 미환급금 신청 4단계 흐름도](/assets/img/refund-flow-health-pension.svg)
+<div class="step-flow" role="region" aria-label="건강보험·국민연금 미환급금 신청 흐름">
+  <div class="step-flow-title">건강보험·국민연금 미환급금 신청 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>정부24·공단 조회</strong><span class="step-flow-desc">건강보험·국민연금 함께</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>환급 항목 확인</strong><span class="step-flow-desc">4종 미환급금 · 과오납금</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>본인 명의 계좌 신청</strong><span class="step-flow-desc">온라인은 본인 계좌만</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>공단 지급</strong><span class="step-flow-desc">건강보험 3년 · 국민연금 5년</span></li>
+  </ol>
+</div>
 
 ## 준비물 3가지
 

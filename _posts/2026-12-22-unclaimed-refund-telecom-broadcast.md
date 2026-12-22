@@ -21,7 +21,15 @@ description: "스마트초이스 통신 미환급액 조회와 한국정보통�
 | 신청 방법 | 회원가입 후 본인 명의 계좌로 환급 신청 | 본인확인(간편인증)·회원가입 후 본인 명의 계좌로 환급 신청 |
 | 입금 기간 | 사업자 최종 확인 후 지급(통신사별) | 최대 7일(금융기관 영업일 기준) |
 
-![통신·유료방송 미환급금 신청 4단계 흐름도](/assets/img/refund-flow-telecom-broadcast.svg)
+<div class="step-flow" role="region" aria-label="통신·유료방송 미환급금 신청 흐름">
+  <div class="step-flow-title">통신·유료방송 미환급금 신청 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>스마트초이스·KAIT</strong><span class="step-flow-desc">통신·유료방송 각각 조회</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>통신사·방송사 선택</strong><span class="step-flow-desc">알뜰폰은 망 통신사 선택</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>정보 입력·동의</strong><span class="step-flow-desc">이름·주민번호·지역 선택</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>계좌 환급</strong><span class="step-flow-desc">최대 7영업일(영업일 기준)</span></li>
+  </ol>
+</div>
 
 ## 준비물 3가지
 

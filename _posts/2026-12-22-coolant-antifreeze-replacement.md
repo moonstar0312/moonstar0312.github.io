@@ -21,7 +21,15 @@ description: "현대·기아·제네시스는 최초 20만 km 또는 10년, 이�
 | 확인 시점 | 엔진이 완전히 식었을 때 보조 탱크 MIN~MAX |
 | 정비 예약 | [현대자동차 정비 예약](https://www.hyundai.com/kr/ko/service-membership/service-network/service-reservation-search.html) · [기아 Auto Q](https://members.kia.com/kr/view/qnet/asn_prct/qnet_asn_prct_index.do) |
 
-![냉각수 점검·교체 4단계 흐름도](/assets/img/car-flow-coolant.svg)
+<div class="step-flow" role="region" aria-label="냉각수 점검·교체 흐름">
+  <div class="step-flow-title">냉각수 점검·교체 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>설명서 주기</strong><span class="step-flow-desc">최초 20만km·10년</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>식은 상태 확인</strong><span class="step-flow-desc">보조 탱크 MIN~MAX</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>같은 규격 보충</strong><span class="step-flow-desc">혼합 35~60%</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>누수·재확인</strong><span class="step-flow-desc">며칠 뒤 다시 점검</span></li>
+  </ol>
+</div>
 
 ## 회사별 교체주기
 

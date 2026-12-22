@@ -10,7 +10,15 @@ description: "목동아이스링크의 일반 개방 시간(평일 14:10~18:00, 
 
 ## 한눈에 보기
 
-![목동아이스링크 이용 4단계 흐름도](/assets/img/kids-flow-mokdong-ice.svg)
+<div class="step-flow" role="region" aria-label="목동아이스링크 이용 흐름">
+  <div class="step-flow-title">목동아이스링크 이용 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>개장 시간 확인</strong><span class="step-flow-desc">평일 14:10·주말 12:10</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>요금·대여</strong><span class="step-flow-desc">3,000원~ · 2시간 4,000원</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>보증금·관람권</strong><span class="step-flow-desc">보증금 2,000원 반납</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>감면·주차</strong><span class="step-flow-desc">다둥이 50%·10분 300원</span></li>
+  </ol>
+</div>
 
 | 항목 | 내용 |
 | --- | --- |

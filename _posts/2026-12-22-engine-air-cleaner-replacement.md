@@ -20,7 +20,15 @@ description: "엔진 에어클리너는 10,000km마다 점검하고 40,000km마�
 | 구분 | 에어컨 필터는 실내 공기, 에어클리너는 엔진 공기 |
 | 정비 예약 | [현대자동차 정비 예약](https://www.hyundai.com/kr/ko/service-membership/service-network/service-reservation-search.html) · [기아 Auto Q](https://members.kia.com/kr/view/qnet/asn_prct/qnet_asn_prct_index.do) |
 
-![엔진 에어클리너 점검 4단계 흐름도](/assets/img/car-flow-engine-air-cleaner.svg)
+<div class="step-flow" role="region" aria-label="엔진 에어클리너 점검 흐름">
+  <div class="step-flow-title">엔진 에어클리너 점검 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>위치 확인</strong><span class="step-flow-desc">엔진룸 에어클리너 통</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>커버 열고 상태</strong><span class="step-flow-desc">오염·먼지·막힘 확인</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>40,000km 교체</strong><span class="step-flow-desc">10,000km마다 점검</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>재조립·점검</strong><span class="step-flow-desc">분리 주행·재사용 금지</span></li>
+  </ol>
+</div>
 
 ## 교체 주기
 

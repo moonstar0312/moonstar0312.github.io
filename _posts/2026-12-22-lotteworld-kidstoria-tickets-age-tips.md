@@ -10,7 +10,15 @@ description: "롯데월드 어드벤처 1층 키즈토리아의 이용 연령(�
 
 ## 한눈에 보기
 
-![롯데월드 키즈토리아 이용 4단계 흐름도](/assets/img/kids-flow-kidstoria.svg)
+<div class="step-flow" role="region" aria-label="키즈토리아 이용 흐름">
+  <div class="step-flow-title">키즈토리아 이용 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>키 125cm 확인</strong><span class="step-flow-desc">미만 어린이 + 보호자</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>입장 직후 예약</strong><span class="step-flow-desc">1부 11시·2부 16시</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>일행 전원 대기</strong><span class="step-flow-desc">보호자 양말 필수</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>50분 정시 입장</strong><span class="step-flow-desc">탑승권 시간에 맞춰</span></li>
+  </ol>
+</div>
 
 | 항목 | 내용 |
 | --- | --- |

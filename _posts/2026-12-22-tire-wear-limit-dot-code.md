@@ -19,7 +19,15 @@ description: "타이어 트레드 홈 깊이 법정 한계 1.6mm와 업계 권�
 | 제조일 기준 교체 | 현대 설명서 6년 이상 사용하지 않아도 교체, 미쉐린 5년 이후 매년 점검·10년 이상 교체 |
 | 검사 예약 | [한국교통안전공단 자동차검사 예약(사이버검사소)](https://www.cyberts.kr/portal/main.do) |
 
-![타이어 마모·제조일 확인 4단계 흐름도](/assets/img/car-flow-tire-wear-dot.svg)
+<div class="step-flow" role="region" aria-label="타이어 마모·제조일 확인 흐름">
+  <div class="step-flow-title">타이어 마모·제조일 확인 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>홈 깊이 측정</strong><span class="step-flow-desc">웨어 인디케이터</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>1.6mm 이하</strong><span class="step-flow-desc">법정 한계·즉시 교체</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>편마모·손상 확인</strong><span class="step-flow-desc">한쪽 마모·혹·균열</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>DOT 4자리</strong><span class="step-flow-desc">주 2자리+연 2자리</span></li>
+  </ol>
+</div>
 
 ## 마모 한계 — 1.6mm
 

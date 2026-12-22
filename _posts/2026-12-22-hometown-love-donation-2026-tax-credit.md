@@ -19,13 +19,15 @@ description: "2026년 기부분부터 10만 원 초과~20만 원 이하 구간 �
 | 마감 | **2026년 12월 31일 자정 전 결제 완료** |
 | 문의 | 고향사랑e음 콜센터 **1522-2431** |
 
-![고향사랑기부제 신청 4단계 흐름도](/assets/img/savings-flow-hometown-donation.svg)
-
-## 준비물 3가지
-
-1. **본인확인 수단** — 본인 명의 휴대전화·간편인증 등.
-2. **주민등록상 주소지 확인** — 주소지의 광역·기초 지자체는 기부 대상에서 빠집니다.
-3. **결제 수단** — 카드·계좌이체 등. 고향사랑e음 누리집·앱, 민간 기부 플랫폼, 농협은행 창구를 이용할 수 있습니다.
+<div class="step-flow" role="region" aria-label="고향사랑기부제 신청 흐름">
+  <div class="step-flow-title">고향사랑기부제 신청 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>주소지 확인</strong><span class="step-flow-desc">고를 수 없는 지자체</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>지자체·금액 선택</strong><span class="step-flow-desc">10만~20만 원 44%</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>12월 31일 전 결제</strong><span class="step-flow-desc">2026년 귀속 반영</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>답례품·공제 확인</strong><span class="step-flow-desc">30% 답례품·간소화</span></li>
+  </ol>
+</div>
 
 ## 2026년 세액공제 구간
 
@@ -46,6 +48,12 @@ description: "2026년 기부분부터 10만 원 초과~20만 원 이하 구간 �
 | 100만 원 | 27만 6,000원 | 30만 원 | 57만 6,000원 |
 
 표는 일반 지자체 기준입니다. 공제율은 한 해 동안 기부한 금액을 **모두 합산**해 적용하므로, 여러 지자체에 나눠 기부해도 각각 10만 원씩 전액 공제되는 것은 아닙니다.
+
+## 준비물 3가지
+
+1. **본인확인 수단** — 본인 명의 휴대전화·간편인증 등.
+2. **주민등록상 주소지 확인** — 주소지의 광역·기초 지자체는 기부 대상에서 빠집니다.
+3. **결제 수단** — 카드·계좌이체 등. 고향사랑e음 누리집·앱, 민간 기부 플랫폼, 농협은행 창구를 이용할 수 있습니다.
 
 ## 1단계. 고향사랑e음 접속과 주소지 확인
 

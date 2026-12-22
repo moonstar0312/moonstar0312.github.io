@@ -20,7 +20,15 @@ description: "현대·기아는 50,000km마다 브레이크액을 교체하고 �
 | 제설제 대처 | 안전한 곳에서 브레이크를 몇 번 밟아 털어내기 |
 | 정비 예약 | [현대자동차 정비 예약](https://www.hyundai.com/kr/ko/service-membership/service-network/service-reservation-search.html) · [기아 Auto Q](https://members.kia.com/kr/view/qnet/asn_prct/qnet_asn_prct_index.do) |
 
-![브레이크액 점검 4단계 흐름도](/assets/img/car-flow-brake-fluid.svg)
+<div class="step-flow" role="region" aria-label="브레이크액 점검 흐름">
+  <div class="step-flow-title">브레이크액 점검 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>교체 이력 확인</strong><span class="step-flow-desc">현대·기아 50,000km</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>액량·색 확인</strong><span class="step-flow-desc">MIN 아래면 누유 점검</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>수분·끓는점</strong><span class="step-flow-desc">DOT 4 지정 규격</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>제설제 털기</strong><span class="step-flow-desc">안전한 곳에서 제동</span></li>
+  </ol>
+</div>
 
 ## 브레이크액 교체 주기
 

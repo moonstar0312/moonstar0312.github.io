@@ -20,7 +20,15 @@ description: "서울시 에코마일리지의 가입 방법, 건물·승용차·
 | 사용처 | 서울시 지방세(ETAX), 상품권, 도시가스 요금, 아파트 관리비, 기부 |
 | 문의 | 서울시 다산콜 **02-120** |
 
-![서울시 에코마일리지 4단계 흐름도](/assets/img/savings-flow-eco-mileage.svg)
+<div class="step-flow" role="region" aria-label="서울시 에코마일리지 흐름">
+  <div class="step-flow-title">서울시 에코마일리지 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>회원가입</strong><span class="step-flow-desc">ecomileage.seoul.go.kr</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>고객번호·차량 등록</strong><span class="step-flow-desc">전기·수도·가스</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>참여신청</strong><span class="step-flow-desc">평가기간 내 1회</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>절감 확인·포인트 사용</strong><span class="step-flow-desc">최대 20만 원 상당</span></li>
+  </ol>
+</div>
 
 ## 준비물 3가지
 

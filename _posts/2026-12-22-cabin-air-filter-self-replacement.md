@@ -20,7 +20,15 @@ description: "에어컨 필터(공조필터)는 12개월 또는 15,000km가 기�
 | 냄새 예방 | 목적지 도착 몇 분 전 A/C 끄고 송풍 5분 |
 | 정비 예약 | [현대자동차 정비 예약](https://www.hyundai.com/kr/ko/service-membership/service-network/service-reservation-search.html) · [기아 Auto Q](https://members.kia.com/kr/view/qnet/asn_prct/qnet_asn_prct_index.do) |
 
-![에어컨 필터 셀프 교체 4단계 흐름도](/assets/img/car-flow-cabin-air-filter.svg)
+<div class="step-flow" role="region" aria-label="에어컨 필터 셀프 교체 흐름">
+  <div class="step-flow-title">에어컨 필터 셀프 교체 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>글로브박스 열기</strong><span class="step-flow-desc">물건 빼고 지지대 분리</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>글로브박스 탈거</strong><span class="step-flow-desc">양옆 누르며 아래로</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>커버·필터 분리</strong><span class="step-flow-desc">오른쪽 눌러 잡아당김</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>새 필터 장착</strong><span class="step-flow-desc">화살표 ↓ 방향 확인</span></li>
+  </ol>
+</div>
 
 ## 교체 주기
 

@@ -20,7 +20,15 @@ description: "비 온 뒤 잠깐 나는 끽 소리와 페달을 밟을 때마다
 | ABS 소리 | 빙판·젖은 길에서 세게 밟을 때 '드르륵' 떨림은 정상 |
 | 정비 예약 | [현대자동차 정비 예약](https://www.hyundai.com/kr/ko/service-membership/service-network/service-reservation-search.html) · [기아 Auto Q](https://members.kia.com/kr/view/qnet/asn_prct/qnet_asn_prct_index.do) |
 
-![브레이크 소음 판단 4단계 흐름도](/assets/img/car-flow-brake-pad-disc.svg)
+<div class="step-flow" role="region" aria-label="브레이크 소음 판단 흐름">
+  <div class="step-flow-title">브레이크 소음 판단 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>소리 구분</strong><span class="step-flow-desc">간헐·반복·거친 소리</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>패드 두께</strong><span class="step-flow-desc">3mm 이하 교체 시기</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>디스크 확인</strong><span class="step-flow-desc">떨림·턱·균열</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>즉시 정비</strong><span class="step-flow-desc">제동력 저하·금속음</span></li>
+  </ol>
+</div>
 
 ## 증상별 판단표
 

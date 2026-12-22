@@ -19,7 +19,15 @@ description: "제설제를 뿌린 도로 주행 후에는 하부 고압 세차�
 | 주의 | 주행 중 급제동 금지, 소음이 계속되면 정비소 점검 |
 | 관련 글 | [겨울 워셔액·와이퍼](/2026/12/22/winter-washer-fluid-wiper/) · [브레이크 패드·디스크](/2026/12/22/brake-pad-disc-wear-noise/) |
 
-![겨울 하부세차 4단계 흐름도](/assets/img/car-flow-underbody-wash.svg)
+<div class="step-flow" role="region" aria-label="겨울 하부세차 흐름">
+  <div class="step-flow-title">겨울 하부세차 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>제설제 도로 후</strong><span class="step-flow-desc">주행 뒤 바로 세차</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>하부 고압 세차</strong><span class="step-flow-desc">바닥·휠하우스 염분</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>브레이크 털기</strong><span class="step-flow-desc">안전한 곳에서 몇 번 제동</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>배수·고무 패킹</strong><span class="step-flow-desc">물기 닦고 문 여닫기</span></li>
+  </ol>
+</div>
 
 ## 제설제가 남기는 영향
 

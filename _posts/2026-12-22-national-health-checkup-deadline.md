@@ -19,7 +19,15 @@ description: "2026년 국가건강검진은 짝수년도 출생자가 대상이�
 | 신규 | 2026년 56세·66세(1970·1960년생) 폐기능검사 |
 | 문의 | 국민건강보험공단 **1577-1000** |
 
-![국가건강검진 수검 4단계 흐름도](/assets/img/savings-flow-health-checkup.svg)
+<div class="step-flow" role="region" aria-label="국가건강검진 수검 흐름">
+  <div class="step-flow-title">국가건강검진 수검 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>대상자 조회</strong><span class="step-flow-desc">공단·건강보험25시</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>검진기관 예약</strong><span class="step-flow-desc">12월 31일 수검</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>금식·신분증 지참</strong><span class="step-flow-desc">전날 저녁 9시부터</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>연내 수검 완료</strong><span class="step-flow-desc">연장·자동 이월 없음</span></li>
+  </ol>
+</div>
 
 ## 준비물 3가지
 

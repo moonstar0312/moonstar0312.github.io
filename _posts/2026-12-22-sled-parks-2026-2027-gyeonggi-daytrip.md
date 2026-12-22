@@ -10,7 +10,15 @@ description: "2026~2027 겨울 경기권 눈썰매장 5곳(시흥 거북섬, 용
 
 ## 한눈에 보기
 
-![경기권 눈썰매장 고르기 4단계 흐름도](/assets/img/kids-flow-sled-gyeonggi.svg)
+<div class="step-flow" role="region" aria-label="경기권 눈썰매장 고르기 흐름">
+  <div class="step-flow-title">경기권 눈썰매장 고르기 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>시흥 거북섬</strong><span class="step-flow-desc">회차제 1시간 · 월 휴무</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>용인 청소년수련원</strong><span class="step-flow-desc">사계절 매트 · 무료 주차</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>곤지암 아이들나라</strong><span class="step-flow-desc">사전 예약 · 1인 1튜브</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>파주 초리골·양주</strong><span class="step-flow-desc">온라인 예매 할인 확인</span></li>
+  </ol>
+</div>
 
 ## 경기권 눈썰매장 5곳 비교
 

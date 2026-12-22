@@ -20,13 +20,15 @@ description: "2026년 에너지바우처는 12월 31일 마감입니다. 소득�
 | 사용 기한 | 2027년 5월 31일까지 |
 | 문의 | 에너지바우처 통합상담센터 **1600-3190** |
 
-![에너지바우처 신청 4단계 흐름도](/assets/img/savings-flow-energy-voucher.svg)
-
-## 준비물 3가지
-
-1. **신분증** — 대상자 본인 또는 대리인(대리 시 위임장과 대리인 신분증).
-2. **최근 요금고지서** — 요금차감 선택 시 전기·도시가스·지역난방 고지서(아파트는 관리비 고지서).
-3. **세대원 특성 확인 서류** — 임산부·질환자 진단서, 다자녀 가족관계증명서 등 해당 시.
+<div class="step-flow" role="region" aria-label="2026 에너지바우처 신청 흐름">
+  <div class="step-flow-title">2026 에너지바우처 신청 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>대상 여부 확인</strong><span class="step-flow-desc">소득+세대원 특성</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>행정복지센터·복지로</strong><span class="step-flow-desc">12월 31일까지 신청</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>사용 방식 선택</strong><span class="step-flow-desc">요금차감·국민행복카드</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>사용기한 내 사용</strong><span class="step-flow-desc">2027년 5월 31일까지</span></li>
+  </ol>
+</div>
 
 ## 지원 대상 — 두 조건 모두 충족
 
@@ -35,6 +37,12 @@ description: "2026년 에너지바우처는 12월 31일 마감입니다. 소득�
 | 소득 기준 | 생계·의료·주거·교육급여 중 하나 이상 수급 |
 | 세대원 특성 | 본인 또는 세대원이 아래 중 하나에 해당 |
 | 해당 대상 | 노인(1961.12.31 이전 출생), 영유아(2019.1.1 이후 출생 미취학), 장애인, 임산부(분만 후 6개월 미만), 중증·희귀·중증난치질환자, 한부모가족, 소년소녀가정, 다자녀 세대(19세 미만 자녀 2명 이상) |
+
+## 준비물 3가지
+
+1. **신분증** — 대상자 본인 또는 대리인(대리 시 위임장과 대리인 신분증).
+2. **최근 요금고지서** — 요금차감 선택 시 전기·도시가스·지역난방 고지서(아파트는 관리비 고지서).
+3. **세대원 특성 확인 서류** — 임산부·질환자 진단서, 다자녀 가족관계증명서 등 해당 시.
 
 ## 1단계. 대상 여부 확인
 

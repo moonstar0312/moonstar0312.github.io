@@ -20,13 +20,15 @@ description: "한전 주택용 에너지캐시백의 2026년 7~12월 검침분 �
 | 신청 | 온라인(에너지마켓플레이스·한전ON), 고객센터 **123**, 한전 사업소 |
 | 문의 | 한전 고객센터 **123** |
 
-![주택용 에너지캐시백 신청 4단계 흐름도](/assets/img/savings-flow-kepco-cashback.svg)
-
-## 준비물 3가지
-
-1. **한전 고객번호·전기요금 고지서** — 신청 주소지 확인.
-2. **검침일 확인** — 고지서나 한전ON에서 내 검침일 확인.
-3. **본인인증 수단** — 온라인 신청 로그인.
+<div class="step-flow" role="region" aria-label="주택용 에너지캐시백 신청 흐름">
+  <div class="step-flow-title">주택용 에너지캐시백 신청 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>검침일 확인</strong><span class="step-flow-desc">직전 2개년 평균 비교</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>신청 경로 확인</strong><span class="step-flow-desc">한전ON·123·사업소</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>신청·주소지 등록</strong><span class="step-flow-desc">주민등록 구성원 가능</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>다음 달 고지서 차감</strong><span class="step-flow-desc">절감률 30%까지</span></li>
+  </ol>
+</div>
 
 ## 절감 기준과 구간별 단가
 
@@ -40,6 +42,12 @@ description: "한전 주택용 에너지캐시백의 2026년 7~12월 검침분 �
 
 - 확대 기준은 **2026년 12월 검침분까지**입니다. 2026년 12월 21일 기준 2027년 1월 검침분의 연장·변경 공고는 없어, 별도 발표가 없으면 기본 기준(3% 이상·30~100원/kWh)으로 돌아갑니다.
 - "12월 검침분"은 달력상 12월이 아니라 집마다 정해진 검침일 기준입니다(예: 검침일 15일이면 11월 15일~12월 14일).
+
+## 준비물 3가지
+
+1. **한전 고객번호·전기요금 고지서** — 신청 주소지 확인.
+2. **검침일 확인** — 고지서나 한전ON에서 내 검침일 확인.
+3. **본인인증 수단** — 온라인 신청 로그인.
 
 ## 1단계. 검침일과 직전 사용량 확인
 

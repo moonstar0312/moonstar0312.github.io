@@ -10,7 +10,15 @@ description: "잠실 롯데월드 아이스링크의 운영시간(일~목 11:00~
 
 ## 한눈에 보기
 
-![롯데월드 아이스링크 이용 4단계 흐름도](/assets/img/kids-flow-lotteworld-ice.svg)
+<div class="step-flow" role="region" aria-label="롯데월드 아이스링크 이용 흐름">
+  <div class="step-flow-title">롯데월드 아이스링크 이용 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>나이·키 확인</strong><span class="step-flow-desc">2021년생 이후 입장 불가</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>장갑·안전모</strong><span class="step-flow-desc">반장갑 불가·안전모 무료</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>기본 3시간 활주</strong><span class="step-flow-desc">정빙 시간 확인</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>주차 사전 정산</strong><span class="step-flow-desc">1시간 1,000원·3시간 우대</span></li>
+  </ol>
+</div>
 
 | 항목 | 내용 |
 | --- | --- |

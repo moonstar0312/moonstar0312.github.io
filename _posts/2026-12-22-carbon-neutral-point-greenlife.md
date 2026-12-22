@@ -21,7 +21,15 @@ description: "기후에너지환경부 탄소중립포인트 녹색생활 실천
 | 유효기간 | 5년 |
 | 문의 | 탄소중립포인트 **1660-2030** |
 
-![탄소중립포인트 녹색생활 4단계 흐름도](/assets/img/savings-flow-carbon-point.svg)
+<div class="step-flow" role="region" aria-label="탄소중립포인트 녹색생활 흐름">
+  <div class="step-flow-title">탄소중립포인트 녹색생활 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>회원가입</strong><span class="step-flow-desc">cpoint.or.kr/netzero</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>참여기업 앱 인증</strong><span class="step-flow-desc">본인인증 필수</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>녹색생활 실천</strong><span class="step-flow-desc">전자영수증·텀블러</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>다음 달 말 지급</strong><span class="step-flow-desc">현금·포인트·지역화폐</span></li>
+  </ol>
+</div>
 
 ## 준비물 3가지
 

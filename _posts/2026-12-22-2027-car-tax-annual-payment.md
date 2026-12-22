@@ -20,13 +20,15 @@ description: "2027년 1월 자동차세 연납 기간(1월 16일~2월 1일), 공
 | 신청·납부 | 서울 외 [위택스](https://www.wetax.go.kr/main.do), 서울 [이택스](https://etax.seoul.go.kr/)·STAX |
 | 문의 | 정부민원안내콜센터 **110**, 관할 시·군·구청 세무과 |
 
-![2027년 자동차세 연납 4단계 흐름도](/assets/img/savings-flow-car-tax.svg)
-
-## 준비물 3가지
-
-1. **본인 명의 로그인 수단** — 위택스·이택스 회원 또는 간편인증. 온라인 신청은 차량 소유자 본인만 가능합니다.
-2. **내 명의 차량 확인** — 가족 명의 차량은 관할 세무과에 전화·방문해 신청합니다.
-3. **납부 수단** — 계좌이체·신용카드·간편결제·은행 ATM. **자동이체는 연납분에 적용되지 않습니다.**
+<div class="step-flow" role="region" aria-label="2027년 자동차세 연납 흐름">
+  <div class="step-flow-title">2027년 자동차세 연납 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>등록지 확인</strong><span class="step-flow-desc">위택스·서울 이택스</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>신청 기간 확인</strong><span class="step-flow-desc">1월 16일~2월 1일</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>연세액납부 신청</strong><span class="step-flow-desc">명의 차량 선택</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>공제액 확인·직접 납부</strong><span class="step-flow-desc">약 4.58% 절감</span></li>
+  </ol>
+</div>
 
 ## 2027년 1월 연납 핵심
 
@@ -49,6 +51,12 @@ description: "2027년 1월 자동차세 연납 기간(1월 16일~2월 1일), 공
 | 9월 | 9월 16일~30일 | 제2기분 세액 × 92/184 × 5% | 약 1.25% |
 
 "2027년부터 공제율이 3%로 인하된다"는 이야기는 옛 개정 계획을 기준으로 한 것입니다. 2024년 12월 31일 시행령 개정으로 현행 5%가 유지되고 있으며 적용 시한도 없습니다. 다만 시행령은 연말에 바뀔 수 있으니 1월 신청 전 위택스·지자체 공지와 신청 화면에 계산된 공제액을 최종 기준으로 확인하세요.
+
+## 준비물 3가지
+
+1. **본인 명의 로그인 수단** — 위택스·이택스 회원 또는 간편인증. 온라인 신청은 차량 소유자 본인만 가능합니다.
+2. **내 명의 차량 확인** — 가족 명의 차량은 관할 세무과에 전화·방문해 신청합니다.
+3. **납부 수단** — 계좌이체·신용카드·간편결제·은행 ATM. **자동이체는 연납분에 적용되지 않습니다.**
 
 ## 1단계. 내 차 등록지 확인
 

@@ -10,7 +10,15 @@ description: "2026~2027 겨울 서울에서 지하철로 갈 수 있는 눈썰�
 
 ## 한눈에 보기
 
-![서울권 대중교통 눈썰매장 고르기 4단계 흐름도](/assets/img/kids-flow-sled-seoul.svg)
+<div class="step-flow" role="region" aria-label="서울권 눈썰매장 고르기 흐름">
+  <div class="step-flow-title">서울권 눈썰매장 고르기 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>한강 뚝섬·여의도</strong><span class="step-flow-desc">6,000원 · 12.31 개장</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>SLP 어린이회관</strong><span class="step-flow-desc">15,000원 · 12.19 개장</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>아이 나이 확인</strong><span class="step-flow-desc">36개월 미만 슬로프 제한</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>출발 전 공지 확인</strong><span class="step-flow-desc">날씨·미세먼지 변동</span></li>
+  </ol>
+</div>
 
 ## 서울권 눈썰매장 3곳 비교
 

@@ -10,7 +10,15 @@ description: "겨울 실내 나들이로 인기 있는 대형 수족관 3곳(롯
 
 ## 한눈에 보기
 
-![대형 수족관·아쿠아 카페 이용 4단계 흐름도](/assets/img/kids-flow-large-aquarium.svg)
+<div class="step-flow" role="region" aria-label="대형 수족관·아쿠아 카페 이용 흐름">
+  <div class="step-flow-title">대형 수족관·아쿠아 카페 이용 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>온라인 예매</strong><span class="step-flow-desc">현장가보다 저렴</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>36개월 미만 무료</strong><span class="step-flow-desc">증빙서류 지참</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>주차 등록·정산</strong><span class="step-flow-desc">할인 기기·정산기 필수</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>중간에 카페 쉬기</strong><span class="step-flow-desc">수조 옆 카페·식음 공간</span></li>
+  </ol>
+</div>
 
 ## 3곳 한눈에 비교
 

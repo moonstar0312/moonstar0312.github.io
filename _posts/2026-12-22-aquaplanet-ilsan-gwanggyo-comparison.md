@@ -10,7 +10,15 @@ description: "아쿠아플라넷 일산과 광교의 운영시간(일산 10:00~1
 
 ## 한눈에 보기
 
-![아쿠아플라넷 일산·광교 비교 4단계 흐름도](/assets/img/kids-flow-aquaplanet.svg)
+<div class="step-flow" role="region" aria-label="아쿠아플라넷 일산·광교 비교 흐름">
+  <div class="step-flow-title">아쿠아플라넷 일산·광교 비교 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>일산</strong><span class="step-flow-desc">10~18시 · 35,000원</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>광교</strong><span class="step-flow-desc">10:30~19:30 · 30,000원</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>온라인 예매</strong><span class="step-flow-desc">구매 1시간 뒤 사용</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>주차 사전 정산</strong><span class="step-flow-desc">일산 3시간·광교 2시간</span></li>
+  </ol>
+</div>
 
 ## 일산 vs 광교 한눈에 비교
 

@@ -10,7 +10,15 @@ description: "영하권 추위와 미세먼지 걱정 없이 아이와 갈 수 �
 
 ## 한눈에 보기
 
-![수도권 실내 나들이 고르기 4단계 흐름도](/assets/img/kids-flow-indoor-top10.svg)
+<div class="step-flow" role="region" aria-label="실내 나들이 고르기 흐름">
+  <div class="step-flow-title">실내 나들이 고르기 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>무료·저렴 과학관</strong><span class="step-flow-desc">어린이박물관·과학관</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>아쿠아리움</strong><span class="step-flow-desc">일산·잠실·코엑스·부천</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>직업체험·놀이</strong><span class="step-flow-desc">키자니아·키즈토리아</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>스케이트장</strong><span class="step-flow-desc">태릉·목동·고양·롯데월드</span></li>
+  </ol>
+</div>
 
 ## TOP 10 한눈에 보기
 

@@ -10,7 +10,15 @@ description: "아이와 눈썰매장·스케이트장에 갈 때 꼭 챙겨야 �
 
 ## 한눈에 보기
 
-![겨울 방한 준비물 챙기기 4단계 흐름도](/assets/img/kids-flow-winter-gear.svg)
+<div class="step-flow" role="region" aria-label="겨울 방한 준비물 챙기기 흐름">
+  <div class="step-flow-title">겨울 방한 준비물 챙기기 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>3겹 겹쳐 입기</strong><span class="step-flow-desc">내의→중간→방수 겉옷</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>방수 장갑·부츠</strong><span class="step-flow-desc">여분 장갑·양말</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>여벌 옷·비닐봉지</strong><span class="step-flow-desc">젖은 옷 따로 담기</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>할인 증빙 챙기기</strong><span class="step-flow-desc">실물 증빙 · 캡처 불가</span></li>
+  </ol>
+</div>
 
 ## 준비물 체크리스트
 

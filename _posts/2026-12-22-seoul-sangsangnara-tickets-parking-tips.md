@@ -10,7 +10,15 @@ description: "어린이대공원 안 서울상상나라의 운영시간·휴관�
 
 ## 한눈에 보기
 
-![서울상상나라 이용 4단계 흐름도](/assets/img/kids-flow-sangsangnara.svg)
+<div class="step-flow" role="region" aria-label="서울상상나라 이용 흐름">
+  <div class="step-flow-title">서울상상나라 이용 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>2주 전 0시 예약</strong><span class="step-flow-desc">최대 14명 · 온라인</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>요금·무료 증빙</strong><span class="step-flow-desc">36개월 이상 4,000원</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>여벌 옷 준비</strong><span class="step-flow-desc">물놀이 · 가운 미제공</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>3층 가족쉼터</strong><span class="step-flow-desc">도시락은 여기서만</span></li>
+  </ol>
+</div>
 
 | 항목 | 내용 |
 | --- | --- |

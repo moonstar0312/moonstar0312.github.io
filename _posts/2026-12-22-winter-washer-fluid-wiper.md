@@ -20,7 +20,15 @@ description: "동계 워셔액은 내 지역 겨울 최저기온보다 낮은 �
 | 최저기온 확인 | [기상청 날씨누리](https://www.weather.go.kr/w/index.do) |
 | 함께 챙기기 | [겨울철 긴급출동·월동용품 체크리스트](/2026/12/22/winter-emergency-roadside-checklist/) |
 
-![겨울 워셔액·와이퍼 4단계 흐름도](/assets/img/car-flow-winter-washer-wiper.svg)
+<div class="step-flow" role="region" aria-label="겨울 워셔액·와이퍼 준비 흐름">
+  <div class="step-flow-title">겨울 워셔액·와이퍼 준비 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>동계 워셔액</strong><span class="step-flow-desc">보호 온도 확인</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>기존 액 교체</strong><span class="step-flow-desc">일반 워셔액 비우기</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>와이퍼 점검</strong><span class="step-flow-desc">수명 1년·줄·떨림</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>성에 제거</strong><span class="step-flow-desc">뜨거운 물 금지</span></li>
+  </ol>
+</div>
 
 ## 동계 워셔액 고르는 법
 

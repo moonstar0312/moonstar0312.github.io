@@ -20,7 +20,15 @@ description: "정부24에서 보관금·송달료를 확인하고, 대한민국 
 | 준비물 | 신분증, 본인 명의 예금계좌(통장 사본), 사건번호·법원명, 환급통지서·납부서 |
 | 문의 | 사건 담당 법원, [대한민국 법원](https://www.scourt.go.kr) 대표전화 02-3480-1100, 홈페이지 이용 문의 02-3480-1715(평일 09~18시) |
 
-![법원 보관금·송달료 잔액 환급 4단계 흐름도](/assets/img/refund-flow-court.svg)
+<div class="step-flow" role="region" aria-label="법원 보관금·송달료 잔액 환급 흐름">
+  <div class="step-flow-title">법원 보관금·송달료 잔액 환급 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>나의 사건검색</strong><span class="step-flow-desc">잔액·환급 예정 금액 확인</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>은행별 내역 조회</strong><span class="step-flow-desc">계좌입금 · 출금내역 확인</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>계좌입금 신청</strong><span class="step-flow-desc">송달료 · 법원보관금 구분</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>환급 (시효 10년)</strong><span class="step-flow-desc">법원·수납은행에서 확인</span></li>
+  </ol>
+</div>
 
 ## 준비물 3가지
 

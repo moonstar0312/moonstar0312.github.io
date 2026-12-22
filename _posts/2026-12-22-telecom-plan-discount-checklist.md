@@ -19,7 +19,15 @@ description: "최근 3개월 데이터 사용량으로 요금제를 점검하고
 | 할인카드 | 순혜택 = 할인 + 평소 혜택 − 연회비 − 추가 소비 − 포기 혜택 |
 | 문의 | 통신사 고객센터, 한국소비자원 **1372** |
 
-![통신비 요금제·할인 점검 4단계 흐름도](/assets/img/savings-flow-telecom-plan.svg)
+<div class="step-flow" role="region" aria-label="통신비 요금제·할인 점검 흐름">
+  <div class="step-flow-title">통신비 요금제·할인 점검 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>3개월 사용량 확인</strong><span class="step-flow-desc">통신사 앱 이용량</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>요금제 비교</strong><span class="step-flow-desc">스마트초이스</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>약정·결합 점검</strong><span class="step-flow-desc">선택약정 25%</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>위약금 손익 계산</strong><span class="step-flow-desc">반환금÷월 절감액</span></li>
+  </ol>
+</div>
 
 ## 준비물 3가지
 

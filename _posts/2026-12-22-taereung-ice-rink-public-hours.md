@@ -10,7 +10,15 @@ description: "태릉국제스케이트장의 일반 개방 시간(매일 10:00~1
 
 ## 한눈에 보기
 
-![태릉국제스케이트장 이용 4단계 흐름도](/assets/img/kids-flow-taereung-ice.svg)
+<div class="step-flow" role="region" aria-label="태릉국제스케이트장 이용 흐름">
+  <div class="step-flow-title">태릉국제스케이트장 이용 흐름</div>
+  <ol class="step-flow-grid">
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 1</span><strong>매일 10~18시</strong><span class="step-flow-desc">요일 관계없이 동일 요금</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 2</span><strong>입장료 3,000~4,000원</strong><span class="step-flow-desc">대여 4,000원·안전모 800원</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 3</span><strong>장갑 본인 지참</strong><span class="step-flow-desc">안전모 필수</span></li>
+    <li class="step-flow-card"><span class="step-flow-badge">STEP 4</span><strong>훈련 시간 확인</strong><span class="step-flow-desc">15~18시 보조 링크</span></li>
+  </ol>
+</div>
 
 | 항목 | 내용 |
 | --- | --- |
