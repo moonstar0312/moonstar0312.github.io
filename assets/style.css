@@ -15,6 +15,8 @@
   --kids-soft: #e0f2fe;
   --food: #c2410c;
   --food-soft: #ffedd5;
+  --health: #15803d;
+  --health-soft: #dcfce7;
   --prio-bg: #fff4e0;
   --prio-text: #9a5b00;
   --radius: 14px;
@@ -203,6 +205,7 @@ main { padding: 22px 18px 48px; }
 .post-card-icon-car { background: #e8f0fe; }
 .post-card-icon-kids { background: #e0f2fe; }
 .post-card-icon-food { background: #ffedd5; }
+.post-card-icon-health { background: #dcfce7; }
 .post-card[hidden] { display: none; }
 .post-card-body { flex: 1 1 auto; min-width: 0; }
 .post-card-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
@@ -219,6 +222,7 @@ main { padding: 22px 18px 48px; }
 .badge-car { background: var(--car-soft); color: var(--car); }
 .badge-kids { background: var(--kids-soft); color: #0369a1; }
 .badge-food { background: var(--food-soft); color: var(--food); }
+.badge-health { background: var(--health-soft); color: var(--health); }
 .post-region {
   display: inline-block; font-size: .72rem; font-weight: 700; line-height: 1.5;
   padding: 1px 7px; border-radius: 6px; background: #fff7ed; color: #9a3412;

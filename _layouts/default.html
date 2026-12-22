@@ -45,6 +45,7 @@
         <a href="{{ '/car/' | relative_url }}">차량관리</a>
         <a href="{{ '/kids/' | relative_url }}">육아정보</a>
         <a href="{{ '/food/' | relative_url }}">맛집</a>
+        <a href="{{ '/health/' | relative_url }}">운동·건강</a>
         <a href="{{ '/price/' | relative_url }}">최저가 검색</a>
         <a href="{{ '/about/' | relative_url }}">소개</a>
         <a href="{{ '/privacy/' | relative_url }}">개인정보처리방침</a>
@@ -64,6 +65,7 @@
   {% elsif page.group == "car" %}{% assign back_fallback = '/car/' %}
   {% elsif page.group == "kids" %}{% assign back_fallback = '/kids/' %}
   {% elsif page.group == "food" %}{% assign back_fallback = '/food/' %}
+  {% elsif page.group == "health" %}{% assign back_fallback = '/health/' %}
   {% endif %}
   <button type="button" class="floating-back-btn" id="floating-back-btn" data-fallback-url="{{ back_fallback | relative_url }}" aria-label="이전 페이지로 돌아가기">
     <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">

@@ -13,6 +13,9 @@ layout: default
 {% elsif page.group == "food" %}
   {% assign group_url = '/food/' %}
   {% assign group_label = '맛집' %}
+{% elsif page.group == "health" %}
+  {% assign group_url = '/health/' %}
+  {% assign group_label = '운동·건강' %}
 {% else %}
   {% assign group_url = '/' %}
   {% assign group_label = '전체 글' %}
@@ -52,6 +55,8 @@ layout: default
     <p><strong>확인 기준</strong> · 이 글은 2026년 12월 22일 공개된 공식 안내를 바탕으로 정리한 일반 정보입니다. 운영 일정·요금은 날씨와 현장 사정에 따라 바뀔 수 있으니 방문 전 공식 누리집의 최신 공지를 꼭 확인하세요.</p>
     {% elsif page.group == "food" %}
     <p><strong>확인 기준</strong> · 이 글은 2026년 12월 22일 기준 공개된 메뉴·지도 정보를 바탕으로 정리한 일반 정보입니다. 영업시간·가격·휴무일은 매장 사정과 계절에 따라 바뀔 수 있으니 방문 전 지도 앱(네이버 지도·카카오맵)의 최신 정보를 꼭 확인하세요.</p>
+    {% elsif page.group == "health" %}
+    <p><strong>확인 기준</strong> · 이 글은 질병관리청 국가건강정보포털·세계보건기구(WHO) 등 공개된 건강·운동 안내를 바탕으로 정리한 일반 정보입니다. 개인의 건강 상태에 따라 알맞은 운동 강도와 방법이 다르므로, 통증이나 기저질환이 있다면 의사·운동 전문가와 상담하세요.</p>
     {% else %}
     <p><strong>확인 기준</strong> · 이 글은 2026년 12월 22일 공개된 공식 안내를 바탕으로 정리한 일반 정보입니다. 제도·금액·일정은 바뀔 수 있으니 실제 신청·납부 전에 공식 누리집의 최신 공지를 꼭 확인하세요.</p>
     {% endif %}
