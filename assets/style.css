@@ -962,6 +962,9 @@ html[data-theme="dark"] .post-content table td,
 html[data-theme="dark"] .post-content table th {
   border-color: var(--line);
 }
+html[data-theme="dark"] .post-content table tr:nth-child(even) td {
+  background: #1a2942;
+}
 html[data-theme="dark"] .floating-back-btn {
   background: #2563eb;
   border-color: #3b82f6;
