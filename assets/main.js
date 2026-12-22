@@ -464,4 +464,25 @@
       applyTheme(cur === 'dark' ? 'light' : 'dark', true);
     });
   }
+
+  // 모바일 카테고리 가로 스크롤 힌트 (› 화살표 + 페이드)
+  var fbWrap = document.getElementById('filter-bar-wrap');
+  var fb = document.getElementById('filter-bar');
+  var fbHint = document.getElementById('filter-scroll-hint');
+  if (fbWrap && fb && fbHint) {
+    var syncFbHint = function () {
+      var canScroll = fb.scrollWidth > fb.clientWidth + 4;
+      var atEnd = fb.scrollLeft + fb.clientWidth >= fb.scrollWidth - 4;
+      var show = canScroll && !atEnd;
+      fbHint.hidden = !show;
+      fbWrap.classList.toggle('has-more-right', show);
+    };
+    fbHint.addEventListener('click', function () {
+      fb.scrollBy({ left: Math.max(160, Math.round(fb.clientWidth * 0.65)), behavior: 'smooth' });
+    });
+    fb.addEventListener('scroll', syncFbHint, { passive: true });
+    window.addEventListener('resize', syncFbHint, { passive: true });
+    setTimeout(syncFbHint, 60);
+    setTimeout(syncFbHint, 350);
+  }
 })();

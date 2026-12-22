@@ -30,13 +30,18 @@ layout: default
   <div id="blog-search-results" class="blog-search-results" hidden aria-live="polite"></div>
 </section>
 
-<div class="filter-bar" role="group" aria-label="카테고리 필터">
-  <button type="button" class="filter-btn is-active" data-filter="all"><span class="filter-name">전체</span><span class="filter-count">{{ site.posts.size }}</span></button>
-  <button type="button" class="filter-btn" data-filter="savings"><span class="filter-name">절약·지원금</span><span class="filter-count">{{ savings_posts.size }}</span></button>
-  <button type="button" class="filter-btn" data-filter="car"><span class="filter-name">차량관리</span><span class="filter-count">{{ car_posts.size }}</span></button>
-  <button type="button" class="filter-btn" data-filter="kids"><span class="filter-name">육아정보</span><span class="filter-count">{{ kids_posts.size }}</span></button>
-  <button type="button" class="filter-btn" data-filter="food"><span class="filter-name">맛집</span><span class="filter-count">{{ food_posts.size }}</span></button>
-  <button type="button" class="filter-btn" data-filter="health"><span class="filter-name">운동·건강</span><span class="filter-count">{{ health_posts.size }}</span></button>
+<div class="filter-bar-wrap" id="filter-bar-wrap">
+  <div class="filter-bar" id="filter-bar" role="group" aria-label="카테고리 필터">
+    <button type="button" class="filter-btn is-active" data-filter="all"><span class="filter-name">전체</span><span class="filter-count">{{ site.posts.size }}</span></button>
+    <button type="button" class="filter-btn" data-filter="savings"><span class="filter-name">절약·지원금</span><span class="filter-count">{{ savings_posts.size }}</span></button>
+    <button type="button" class="filter-btn" data-filter="car"><span class="filter-name">차량관리</span><span class="filter-count">{{ car_posts.size }}</span></button>
+    <button type="button" class="filter-btn" data-filter="kids"><span class="filter-name">육아정보</span><span class="filter-count">{{ kids_posts.size }}</span></button>
+    <button type="button" class="filter-btn" data-filter="food"><span class="filter-name">맛집</span><span class="filter-count">{{ food_posts.size }}</span></button>
+    <button type="button" class="filter-btn" data-filter="health"><span class="filter-name">운동·건강</span><span class="filter-count">{{ health_posts.size }}</span></button>
+  </div>
+  <button type="button" class="filter-scroll-hint" id="filter-scroll-hint" aria-label="더 많은 카테고리 보기" hidden>
+    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+  </button>
 </div>
 
 <section class="post-section" data-group="savings" id="savings">

@@ -136,7 +136,22 @@ main { padding: 22px 18px 48px; }
 .filter-btn.is-active { background: var(--brand); border-color: var(--brand); color: #fff; }
 .filter-btn.is-active .filter-count { opacity: .9; }
 
+.filter-bar-wrap { position: relative; }
+.filter-scroll-hint { display: none; }
 @media (max-width: 640px) {
+  .filter-bar-wrap {
+    margin: 0 -18px 20px;
+  }
+  .filter-bar-wrap.has-more-right::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 64px;
+    pointer-events: none;
+    background: linear-gradient(to right, rgba(247, 248, 250, 0) 0%, var(--bg) 72%);
+  }
   .filter-bar {
     display: flex;
     flex-wrap: nowrap;
@@ -144,22 +159,50 @@ main { padding: 22px 18px 48px; }
     -webkit-overflow-scrolling: touch;
     scrollbar-width: none;
     gap: 7px;
-    margin: 0 -18px 20px;
-    padding: 2px 18px;
+    margin: 0;
+    padding: 2px 44px 2px 18px;
   }
   .filter-bar::-webkit-scrollbar { display: none; }
   .filter-btn {
     flex: 0 0 auto;
     height: 38px;
-    padding: 0 13px;
+    padding: 0 12px;
     border-radius: 999px;
-    font-size: .86rem;
-    gap: 5px;
+    font-size: .84rem;
+    gap: 4px;
   }
   .filter-count {
     font-size: .78em;
     font-weight: 700;
   }
+  .filter-scroll-hint:not([hidden]) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    z-index: 3;
+    width: 28px;
+    height: 28px;
+    border-radius: 999px;
+    border: 1px solid var(--brand-line);
+    background: var(--surface);
+    color: var(--brand);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .14);
+    cursor: pointer;
+    padding: 0;
+  }
+}
+html[data-theme="dark"] .filter-bar-wrap.has-more-right::after {
+  background: linear-gradient(to right, rgba(11, 18, 32, 0) 0%, var(--bg) 72%);
+}
+html[data-theme="dark"] .filter-scroll-hint {
+  background: #1e293b;
+  border-color: #38bdf8;
+  color: #38bdf8;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, .45);
 }
 
 /* 맛집 3단계 지역 필터 (시·도 → 군·구) */
