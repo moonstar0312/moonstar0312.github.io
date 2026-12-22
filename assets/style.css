@@ -120,36 +120,6 @@ main { padding: 22px 18px 48px; }
 .group-card-kids { border-top: 4px solid var(--kids); }
 .group-card-kids .group-card-count { background: var(--kids-soft); color: #0369a1; }
 
-/* Home price search box */
-.home-price-box {
-  margin: 4px 0 18px;
-  padding: 16px 16px 17px;
-  border-radius: var(--radius);
-  background: linear-gradient(135deg, #ffffff 0%, #eef3f9 100%);
-  border: 1px solid #c7d5e6;
-  box-shadow: var(--shadow);
-}
-.home-price-head { display: flex; flex-direction: column; gap: 4px; margin-bottom: 12px; }
-.home-price-title {
-  display: flex; align-items: center; gap: 7px;
-  margin: 0; font-size: 1.08rem; line-height: 1.3; letter-spacing: -.02em;
-}
-.home-price-title svg { flex: 0 0 auto; }
-.home-price-sub { margin: 0; color: var(--muted); font-size: .86rem; line-height: 1.5; }
-.home-price-form { display: flex; gap: 8px; flex-wrap: wrap; align-items: stretch; }
-.home-price-form .price-input {
-  flex: 1 1 150px; min-width: 0; min-height: 50px; padding: 13px 15px;
-  border: 1.5px solid #c7d5e6; border-radius: 12px;
-  font: inherit; font-size: 1rem; background: #fff; color: var(--text);
-}
-.home-price-form .price-input:focus { outline: none; border-color: var(--brand); box-shadow: 0 0 0 3px var(--brand-soft); }
-.home-price-form .price-submit {
-  flex: 0 0 auto; min-height: 50px; padding: 0 24px;
-  border: 0; border-radius: 12px; background: var(--brand); color: #fff;
-  font: inherit; font-weight: 700; font-size: .98rem; cursor: pointer;
-}
-.home-price-form .price-submit:hover { background: var(--brand-dark); }
-
 /* Filter bar */
 .filter-bar { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 18px; }
 .filter-btn {
@@ -359,84 +329,11 @@ main { padding: 22px 18px 48px; }
 .site-stats-sep { opacity: .6; }
 .post-view { color: var(--muted); }
 
-/* Price comparison tool */
+/* 화면 낭독기 전용 */
 .sr-only {
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
   overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
 }
-.price-tool { display: flex; flex-direction: column; gap: 20px; }
-.price-form { display: flex; gap: 10px; flex-wrap: wrap; }
-.price-input {
-  flex: 1 1 240px; min-width: 0;
-  padding: 14px 16px; border: 1.5px solid var(--line); border-radius: 12px;
-  font: inherit; font-size: 1rem; background: var(--surface); color: var(--text);
-}
-.price-input:focus { outline: none; border-color: var(--brand); box-shadow: 0 0 0 3px var(--brand-soft); }
-.price-submit {
-  flex: 0 0 auto; padding: 14px 22px; border: 0; border-radius: 12px;
-  background: var(--brand); color: #fff; font: inherit; font-weight: 700; font-size: .98rem; cursor: pointer;
-}
-.price-submit:hover { background: var(--brand-dark); }
-.price-chips, .price-recent { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-.price-recent-list { display: flex; gap: 6px; flex-wrap: wrap; }
-.price-chips-label { font-size: .82rem; font-weight: 700; color: var(--muted); margin-right: 2px; }
-.price-chip {
-  padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px;
-  background: var(--surface); color: var(--text); font: inherit; font-size: .82rem; cursor: pointer;
-}
-.price-chip:hover { border-color: var(--brand); color: var(--brand-dark); }
-.price-recent-clear {
-  border: 0; background: transparent; color: var(--muted); font: inherit; font-size: .78rem;
-  cursor: pointer; text-decoration: underline; padding: 2px 4px;
-}
-.price-results {
-  padding: 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface);
-}
-.price-results-head h2 { margin: 0 0 4px; font-size: 1.12rem; }
-.price-results-head p { margin: 0 0 14px; font-size: .88rem; color: var(--muted); }
-.mall-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-@media (min-width: 720px) { .mall-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; } }
-.mall-card {
-  display: flex; flex-direction: column; gap: 4px;
-  padding: 14px 16px; border: 1px solid var(--line); border-left: 4px solid var(--mall-accent, var(--brand));
-  border-radius: 12px; background: #fff; color: var(--text);
-  transition: transform .14s ease, box-shadow .14s ease;
-}
-.mall-card:hover { text-decoration: none; transform: translateY(-2px); box-shadow: 0 6px 18px rgba(16, 24, 22, .08); }
-.mall-card-top { display: flex; align-items: center; gap: 6px; font-size: .98rem; }
-.mall-badge {
-  font-size: .7rem; font-weight: 700; padding: 2px 6px; border-radius: 6px;
-  background: var(--brand-soft); color: var(--brand-dark);
-}
-.mall-card-tag { font-size: .82rem; color: var(--muted); }
-.price-calc {
-  padding: 20px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface);
-}
-.price-calc h2 { margin: 0 0 4px; font-size: 1.12rem; }
-.price-calc-sub { margin: 0 0 14px; font-size: .86rem; color: var(--muted); }
-.calc-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
-@media (min-width: 640px) { .calc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-.calc-field { display: flex; flex-direction: column; gap: 5px; font-size: .84rem; color: var(--muted); font-weight: 600; }
-.calc-field input {
-  padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px;
-  font: inherit; font-size: .96rem; color: var(--text); background: #fff;
-}
-.calc-summary {
-  margin-top: 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
-}
-.calc-summary > div {
-  padding: 14px; border-radius: 12px; background: var(--bg); border: 1px solid var(--line);
-  display: flex; flex-direction: column; gap: 4px;
-}
-.calc-final-box { background: var(--brand-soft) !important; border-color: #c7d5e6 !important; }
-.calc-label { font-size: .78rem; color: var(--muted); font-weight: 600; }
-.calc-summary strong { font-size: 1.2rem; color: var(--text); }
-.calc-final-box strong { color: var(--brand-dark); }
-.price-roadmap {
-  padding: 14px 16px; border-radius: 12px; background: #f8fafc; border: 1px solid var(--line);
-  font-size: .84rem; color: var(--muted); line-height: 1.6;
-}
-.price-roadmap p { margin: 0; }
 .footer-note { margin: 0 0 10px; line-height: 1.65; }
 .copyright { margin: 0; color: #8b9895; }
 
@@ -480,13 +377,6 @@ main { padding: 22px 18px 48px; }
   .group-card h2 { font-size: 1.32rem; margin-bottom: 8px; }
   .group-card p { font-size: .96rem; }
   .group-card-count { right: 22px; top: 22px; font-size: .84rem; padding: 4px 12px; }
-
-  .home-price-box { margin: 6px 0 22px; padding: 22px 26px 24px; border-radius: 18px; }
-  .home-price-head { margin-bottom: 14px; }
-  .home-price-title { font-size: 1.22rem; }
-  .home-price-sub { font-size: .95rem; }
-  .home-price-form .price-input { min-height: 54px; padding: 14px 18px; font-size: 1.04rem; }
-  .home-price-form .price-submit { min-height: 54px; padding: 0 32px; font-size: 1rem; }
 
   .filter-bar { margin-bottom: 26px; gap: 10px; }
   .filter-btn { padding: 10px 18px; font-size: .94rem; }
@@ -669,77 +559,6 @@ main { padding: 22px 18px 48px; }
     text-align: center;
   }
 }
-
-/* Stage 2 live price API results (/price/) */
-.price-live { margin-top: 22px; }
-.live-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  gap: 14px;
-  margin-top: 12px;
-}
-.live-card {
-  display: flex;
-  gap: 12px;
-  padding: 12px;
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  background: var(--surface);
-  box-shadow: var(--shadow);
-}
-.live-thumb {
-  flex: 0 0 84px;
-  width: 84px;
-  height: 84px;
-  border-radius: 10px;
-  overflow: hidden;
-  background: #f4f6f8;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.live-thumb img { width: 100%; height: 100%; object-fit: cover; }
-.live-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
-.live-title {
-  font-size: .9rem;
-  font-weight: 700;
-  color: var(--text);
-  line-height: 1.35;
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-  text-decoration: none;
-}
-.live-title:hover { color: var(--brand); text-decoration: underline; }
-.live-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
-.live-mall { font-size: .76rem; color: var(--muted); background: var(--brand-soft); padding: 2px 7px; border-radius: 999px; font-weight: 600; }
-.live-price { font-size: 1rem; color: var(--brand-dark); font-weight: 800; }
-.live-actions { display: flex; gap: 6px; margin-top: auto; flex-wrap: wrap; }
-.live-calc-btn {
-  min-height: 30px;
-  padding: 0 10px;
-  border-radius: 8px;
-  border: 1px solid var(--brand-line);
-  background: var(--brand-soft);
-  color: var(--brand);
-  font-size: .76rem;
-  font-weight: 700;
-  cursor: pointer;
-}
-.live-go-btn {
-  display: inline-flex;
-  align-items: center;
-  min-height: 30px;
-  padding: 0 10px;
-  border-radius: 8px;
-  background: var(--brand);
-  color: #fff;
-  font-size: .76rem;
-  font-weight: 700;
-  text-decoration: none;
-}
-.live-go-btn:hover { background: var(--brand-dark); text-decoration: none; }
 
 /* 블로그 전체 글 검색 (제목·본문) */
 .blog-search-box {
