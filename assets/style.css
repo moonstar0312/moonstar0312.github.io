@@ -774,7 +774,8 @@ html[data-theme="dark"] .filter-scroll-hint {
 /* 절약·지원금 글: SVG 단계 흐름도 · 접이식 FAQ */
 .flow-diagram,
 .post-content img[src*="/assets/img/refund-flow-"],
-.post-content img[src*="/assets/img/savings-flow-"] {
+.post-content img[src*="/assets/img/savings-flow-"],
+.post-content img[src*="/assets/img/car-flow-"] {
   width: 100%;
   max-width: 100%;
   height: auto;
@@ -969,6 +970,7 @@ html[data-theme="dark"] .floating-back-btn {
 html[data-theme="dark"] .flow-diagram,
 html[data-theme="dark"] .post-content img[src*="/assets/img/refund-flow-"],
 html[data-theme="dark"] .post-content img[src*="/assets/img/savings-flow-"],
+html[data-theme="dark"] .post-content img[src*="/assets/img/car-flow-"],
 html[data-theme="dark"] .post-content img[src*="/assets/img/muscle/"] {
   background: #f8fafc;
   border-color: #334155;
