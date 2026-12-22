@@ -878,7 +878,8 @@ main { padding: 22px 18px 48px; }
 }
 
 /* 미환급금 글: SVG 단계 흐름도 · 접이식 FAQ */
-.flow-diagram {
+.flow-diagram,
+.post-content img[src*="/assets/img/refund-flow-"] {
   width: 100%;
   max-width: 100%;
   height: auto;
