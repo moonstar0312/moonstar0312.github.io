@@ -434,16 +434,16 @@ main { padding: 22px 18px 48px; }
 
 @media (min-width: 1024px) {
   :root {
-    --wrap: 1180px;
     --post-w: min(calc(100vw - 144px), calc(50vw + 410px), 1280px);
+    --wrap: var(--post-w);
   }
-  .wrap { padding: 0 28px; }
-  body.is-post main, body.is-page main { max-width: none; padding-left: 0; padding-right: 0; }
+  .wrap { padding: 0; }
+  body.is-post main, body.is-page main { max-width: var(--post-w); padding-left: 0; padding-right: 0; }
   .header-inner { min-height: 66px; }
   .brand { font-size: 1.18rem; }
   .site-nav { gap: 8px; }
   .site-nav a { font-size: .95rem; padding: 8px 14px; }
-  main { padding: 32px 28px 68px; }
+  main { padding: 32px 0 68px; }
 
   .hero {
     padding: 36px 40px;
