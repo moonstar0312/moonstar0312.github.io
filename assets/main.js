@@ -439,4 +439,29 @@
       }
     });
   }
+
+  // 라이트/다크 테마 전환 버튼
+  var themeBtn = document.getElementById('theme-toggle');
+  var applyTheme = function (theme, persist) {
+    var t = theme === 'dark' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+    var metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (metaTheme) metaTheme.setAttribute('content', t === 'dark' ? '#0b1220' : '#ffffff');
+    if (themeBtn) {
+      var ico = themeBtn.querySelector('.theme-toggle-icon');
+      if (ico) ico.textContent = t === 'dark' ? '☀️' : '🌙';
+      themeBtn.setAttribute('aria-label', t === 'dark' ? '라이트 모드로 전환' : '다크 모드로 전환');
+      themeBtn.setAttribute('title', t === 'dark' ? '라이트 모드로 전환' : '다크 모드로 전환');
+    }
+    if (persist) {
+      try { localStorage.setItem('soda-theme', t); } catch (e) {}
+    }
+  };
+  if (themeBtn) {
+    applyTheme(document.documentElement.getAttribute('data-theme') || 'light', false);
+    themeBtn.addEventListener('click', function () {
+      var cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+      applyTheme(cur === 'dark' ? 'light' : 'dark', true);
+    });
+  }
 })();

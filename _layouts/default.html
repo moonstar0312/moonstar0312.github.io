@@ -3,7 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
   <meta name="referrer" content="strict-origin-when-cross-origin">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('soda-theme');
+        var theme = (saved === 'dark' || saved === 'light')
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
   {% seo %}
   <meta name="naver-site-verification" content="87a5a91c2c4fad362ec4b02cd882b4aaf2afba92" />
   <meta name="google-site-verification" content="H2WXs0st670ZaC_BCpM7ScBk3bDpvEyshKdEWndj8V4" />
@@ -33,6 +47,9 @@
         <a href="{{ '/privacy/' | relative_url }}">개인정보처리방침</a>
         <a href="{{ '/contact/' | relative_url }}">문의</a>
       </nav>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="다크 모드로 전환" title="라이트/다크 전환">
+        <span class="theme-toggle-icon" aria-hidden="true">🌙</span>
+      </button>
     </div>
   </header>
   <main id="main" class="wrap">
