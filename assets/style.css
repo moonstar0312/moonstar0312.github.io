@@ -123,12 +123,44 @@ main { padding: 22px 18px 48px; }
 /* Filter bar */
 .filter-bar { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 18px; }
 .filter-btn {
-  display: inline-block; border: 1px solid var(--line); background: var(--surface);
+  display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  border: 1px solid var(--line); background: var(--surface);
   color: var(--muted); font: inherit; font-size: .9rem; font-weight: 700;
   padding: 8px 14px; border-radius: 999px; cursor: pointer;
+  white-space: nowrap;
+}
+.filter-count {
+  font-size: .78em; font-weight: 700; opacity: .72;
 }
 .filter-btn:hover { text-decoration: none; border-color: var(--brand); color: var(--brand-dark); }
 .filter-btn.is-active { background: var(--brand); border-color: var(--brand); color: #fff; }
+.filter-btn.is-active .filter-count { opacity: .9; }
+
+@media (max-width: 640px) {
+  .filter-bar {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 7px;
+    margin: 0 -18px 20px;
+    padding: 2px 18px;
+  }
+  .filter-bar::-webkit-scrollbar { display: none; }
+  .filter-btn {
+    flex: 0 0 auto;
+    height: 38px;
+    padding: 0 13px;
+    border-radius: 999px;
+    font-size: .86rem;
+    gap: 5px;
+  }
+  .filter-count {
+    font-size: .78em;
+    font-weight: 700;
+  }
+}
 
 /* 맛집 3단계 지역 필터 (시·도 → 군·구) */
 .sub-filter-bar { display: flex; gap: 7px; flex-wrap: wrap; margin: -4px 0 12px; }
