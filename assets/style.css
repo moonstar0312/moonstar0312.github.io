@@ -775,7 +775,8 @@ html[data-theme="dark"] .filter-scroll-hint {
 .flow-diagram,
 .post-content img[src*="/assets/img/refund-flow-"],
 .post-content img[src*="/assets/img/savings-flow-"],
-.post-content img[src*="/assets/img/car-flow-"] {
+.post-content img[src*="/assets/img/car-flow-"],
+.post-content img[src*="/assets/img/kids-flow-"] {
   width: 100%;
   max-width: 100%;
   height: auto;
@@ -971,6 +972,7 @@ html[data-theme="dark"] .flow-diagram,
 html[data-theme="dark"] .post-content img[src*="/assets/img/refund-flow-"],
 html[data-theme="dark"] .post-content img[src*="/assets/img/savings-flow-"],
 html[data-theme="dark"] .post-content img[src*="/assets/img/car-flow-"],
+html[data-theme="dark"] .post-content img[src*="/assets/img/kids-flow-"],
 html[data-theme="dark"] .post-content img[src*="/assets/img/muscle/"] {
   background: #f8fafc;
   border-color: #334155;
