@@ -302,4 +302,136 @@
       if (val !== null) el.textContent = '조회 ' + val;
     });
   });
+
+  // 블로그 전체 검색 (제목 + 본문 search.json)
+  var bsForm = document.getElementById('blog-search-form');
+  var bsInput = document.getElementById('blog-search-input');
+  var bsClear = document.getElementById('blog-search-clear');
+  var bsResults = document.getElementById('blog-search-results');
+  if (bsForm && bsInput && bsResults) {
+    var searchIndexPromise = null;
+    var escapeHtml = function (str) {
+      return String(str).replace(/[&<>"']/g, function (c) {
+        return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c];
+      });
+    };
+    var highlightText = function (text, terms) {
+      var safe = escapeHtml(text);
+      terms.forEach(function (term) {
+        if (!term) return;
+        var escTerm = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        var re = new RegExp('(' + escTerm + ')', 'gi');
+        safe = safe.replace(re, '<mark class="bs-mark">$1</mark>');
+      });
+      return safe;
+    };
+    var makeSnippet = function (content, terms) {
+      var src = String(content || '');
+      var lower = src.toLowerCase();
+      var firstPos = -1;
+      for (var i = 0; i < terms.length; i++) {
+        var p = lower.indexOf(terms[i]);
+        if (p !== -1 && (firstPos === -1 || p < firstPos)) firstPos = p;
+      }
+      if (firstPos === -1) return src.slice(0, 120) + (src.length > 120 ? '…' : '');
+      var start = Math.max(0, firstPos - 42);
+      var end = Math.min(src.length, firstPos + 98);
+      return (start > 0 ? '…' : '') + src.slice(start, end) + (end < src.length ? '…' : '');
+    };
+    var loadIndex = function () {
+      if (!searchIndexPromise) {
+        searchIndexPromise = fetch('/search.json?v=' + Date.now())
+          .then(function (r) { return r.ok ? r.json() : []; })
+          .catch(function () { return []; });
+      }
+      return searchIndexPromise;
+    };
+    var toggleDefaultSections = function (hide) {
+      var fb = document.querySelector('.filter-bar');
+      if (fb) fb.hidden = hide;
+      document.querySelectorAll('.post-section[data-group]').forEach(function (sec) {
+        if (hide) {
+          sec.hidden = true;
+        } else {
+          var activeBtn = document.querySelector('.filter-btn.is-active');
+          var flt = activeBtn ? activeBtn.getAttribute('data-filter') : 'all';
+          sec.hidden = !(flt === 'all' || sec.getAttribute('data-group') === flt);
+        }
+      });
+    };
+    var runSearch = function (rawQuery) {
+      var q = String(rawQuery || '').trim();
+      if (!q) {
+        bsResults.hidden = true;
+        bsResults.innerHTML = '';
+        if (bsClear) bsClear.hidden = true;
+        toggleDefaultSections(false);
+        return;
+      }
+      if (bsClear) bsClear.hidden = false;
+      toggleDefaultSections(true);
+      bsResults.hidden = false;
+      bsResults.innerHTML = '<p class="bs-status">검색 중…</p>';
+      var terms = q.toLowerCase().split(/\s+/).filter(Boolean);
+      loadIndex().then(function (items) {
+        var hits = [];
+        items.forEach(function (item) {
+          var titleLower = String(item.title || '').toLowerCase();
+          var bodyLower = String(item.content || '').toLowerCase();
+          var allMatch = terms.every(function (t) {
+            return titleLower.indexOf(t) !== -1 || bodyLower.indexOf(t) !== -1;
+          });
+          if (!allMatch) return;
+          var score = 0;
+          terms.forEach(function (t) {
+            if (titleLower.indexOf(t) !== -1) score += 10;
+            if (bodyLower.indexOf(t) !== -1) score += 1;
+          });
+          hits.push({ item: item, score: score });
+        });
+        hits.sort(function (a, b) { return b.score - a.score; });
+
+        if (!hits.length) {
+          bsResults.innerHTML = '<p class="bs-status"><strong>' + escapeHtml(q) + '</strong>에 대한 검색 결과가 없습니다.</p>';
+          return;
+        }
+        var html = '<div class="bs-head"><strong>' + escapeHtml(q) + '</strong> 검색 결과 <span>' + hits.length + '건</span></div><div class="bs-list">';
+        hits.forEach(function (h) {
+          var it = h.item;
+          var snippet = makeSnippet(it.content, terms);
+          html += '<a class="bs-card" href="' + escapeHtml(it.url) + '">' +
+            '<div class="bs-card-meta"><span class="bs-cat">' + escapeHtml(it.groupLabel || '정보') + '</span><span>' + escapeHtml(it.date || '') + '</span></div>' +
+            '<div class="bs-card-title">' + highlightText(it.title || '', terms) + '</div>' +
+            '<div class="bs-card-snippet">' + highlightText(snippet, terms) + '</div>' +
+          '</a>';
+        });
+        html += '</div>';
+        bsResults.innerHTML = html;
+      });
+    };
+
+    var timer = null;
+    bsForm.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      if (timer) clearTimeout(timer);
+      runSearch(bsInput.value);
+    });
+    bsInput.addEventListener('input', function () {
+      if (timer) clearTimeout(timer);
+      timer = setTimeout(function () { runSearch(bsInput.value); }, 180);
+    });
+    if (bsClear) {
+      bsClear.addEventListener('click', function () {
+        bsInput.value = '';
+        runSearch('');
+        bsInput.focus();
+      });
+    }
+    bsInput.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape' && bsInput.value) {
+        bsInput.value = '';
+        runSearch('');
+      }
+    });
+  }
 })();

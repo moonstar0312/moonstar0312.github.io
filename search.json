@@ -1,0 +1,16 @@
+---
+layout: null
+permalink: /search.json
+---
+[
+{%- for post in site.posts -%}
+  {
+    "title": {{ post.title | jsonify }},
+    "url": {{ post.url | relative_url | jsonify }},
+    "group": {{ post.group | default: "" | jsonify }},
+    "groupLabel": {% if post.group == "savings" %}"생활 절약·지원금"{% elsif post.group == "car" %}"차량관리"{% elsif post.group == "kids" %}"육아정보"{% elsif post.group == "food" %}"맛집"{% else %}"정보"{% endif %},
+    "date": {{ post.date | date: "%Y.%m.%d" | jsonify }},
+    "content": {{ post.content | strip_html | replace: "&#39;", "'" | replace: "&amp;", "&" | replace: "&nbsp;", " " | normalize_whitespace | jsonify }}
+  }{%- unless forloop.last -%},{%- endunless -%}
+{%- endfor -%}
+]
