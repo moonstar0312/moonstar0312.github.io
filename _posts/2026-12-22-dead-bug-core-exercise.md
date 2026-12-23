@@ -108,7 +108,7 @@ description: "누워서 반대 팔과 다리를 뻗는 데드버그의 정확한
 - [일반 플랭크: 허리 안 아프게 코어 잡는 정석 자세](/2026/12/22/forearm-plank-form-guide/) — 코어 고정 기본
 - [맥길 컬업: 허리 디스크 걱정 적은 복근 운동](/2026/12/22/mcgill-curl-up-back-safe-abs/) — 허리 보호 복근 운동
 - [사이드 플랭크: 허리 안 아프게 옆구리 코어 잡기](/2026/12/22/side-plank-oblique-core-guide/) — 옆구리 코어
-- [기구 없는 등 맨손운동 5가지](/2026/12/22/bodyweight-back-exercises-5/) — 버드독 등 등·허리 운동
+- [기구 없는 등 맨손운동 5가지](/2026/12/22/bodyweight-back-exercises-5/) — 버드독 등 코어·허리 운동
 
 ### 공식 확인처
 

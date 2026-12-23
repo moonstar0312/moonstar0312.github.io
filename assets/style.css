@@ -22,6 +22,7 @@
   --radius: 14px;
   --shadow: 0 1px 2px rgba(16, 24, 22, .05), 0 6px 18px rgba(16, 24, 22, .05);
   --wrap: 860px;
+  --header-h: 84px; /* JS가 .site-header 실제 높이로 갱신 */
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -84,6 +85,15 @@ a:hover { text-decoration: underline; }
 }
 .site-nav a:hover { background: var(--brand-soft); color: var(--brand-dark); text-decoration: none; }
 
+/* 모바일: 1행 브랜드+테마 토글, 2행 내비게이션 (헤더 2줄 고정) */
+@media (max-width: 719px) {
+  .header-inner { gap: 3px 12px; padding-top: 6px; padding-bottom: 5px; }
+  .brand { order: 1; }
+  .theme-toggle { order: 2; margin-left: auto; }
+  .site-nav { order: 3; flex: 0 0 100%; width: 100%; padding-bottom: 0; }
+  .site-nav a { line-height: 1.35; padding: 5px 10px; }
+}
+
 @media (min-width: 720px) {
   .header-inner { flex-wrap: nowrap; }
   .site-nav { width: auto; margin-left: auto; overflow: visible; }
@@ -122,6 +132,7 @@ main { padding: 22px 18px 48px; }
 
 /* Filter bar */
 .filter-bar { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 18px; }
+.filter-bar[hidden], .filter-bar-wrap[hidden] { display: none; }
 .filter-btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 5px;
   border: 1px solid var(--line); background: var(--surface);
@@ -220,7 +231,7 @@ html[data-theme="dark"] .filter-scroll-hint {
   white-space: nowrap; flex: 0 0 auto;
 }
 .sub-filter-btn:hover { border-color: #f97316; color: #c2410c; }
-.sub-filter-btn.is-active { background: #f97316; border-color: #f97316; color: #fff; }
+.sub-filter-btn.is-active { background: #c2410c; border-color: #c2410c; color: #fff; }
 .sub-filter-bar-nested .sub-filter-btn { background: #fff; border-color: var(--line); color: var(--muted); }
 .sub-filter-bar-nested .sub-filter-btn:hover { border-color: var(--brand); color: var(--brand-dark); }
 .sub-filter-bar-nested .sub-filter-btn.is-active { background: var(--brand); border-color: var(--brand); color: #fff; }
@@ -250,7 +261,7 @@ html[data-theme="dark"] .sub-filter-bar-wrap.has-more-right::after {
 }
 html[data-theme="dark"] .sub-filter-bar-nested-wrap { border-left-color: #334155; }
 html[data-theme="dark"] .sub-filter-btn { background: #1e293b; border-color: #475569; color: #fdba74; }
-html[data-theme="dark"] .sub-filter-btn.is-active { background: #ea580c; border-color: #ea580c; color: #fff; }
+html[data-theme="dark"] .sub-filter-btn.is-active { background: #c2410c; border-color: #c2410c; color: #fff; }
 html[data-theme="dark"] .sub-filter-bar-nested .sub-filter-btn { background: #141e30; border-color: #334155; color: #cbd5e1; }
 html[data-theme="dark"] .sub-filter-bar-nested .sub-filter-btn.is-active { background: #2563eb; border-color: #2563eb; color: #fff; }
 
@@ -290,7 +301,7 @@ html[data-theme="dark"] .sub-filter-bar-nested .sub-filter-btn.is-active { backg
 .post-card-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
 .post-card-title { margin: 0 0 5px; font-size: 1.03rem; line-height: 1.42; letter-spacing: -.02em; color: var(--text); font-weight: 700; }
 .post-card-desc { margin: 0; color: var(--muted); font-size: .88rem; line-height: 1.55; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
-.post-card-meta { margin: 0; padding: 0; color: #7c8a87; font-size: .8rem; }
+.post-card-meta { margin: 0; padding: 0; color: #596876; font-size: .8rem; }
 
 .badge {
   display: inline-block; font-size: .74rem; font-weight: 700;
@@ -313,7 +324,7 @@ html[data-theme="dark"] .sub-filter-bar-nested .sub-filter-btn.is-active { backg
 .group-header h1, .page-header h1 { margin: 6px 0 8px; font-size: 1.6rem; line-height: 1.35; letter-spacing: -.03em; }
 .breadcrumb { display: flex; flex-wrap: wrap; gap: 6px; color: var(--muted); font-size: .82rem; margin-bottom: 6px; }
 .breadcrumb a { color: var(--muted); }
-.breadcrumb span[aria-current] { color: #889693; }
+.breadcrumb span[aria-current] { color: #536270; }
 .group-back { margin-top: 22px; font-size: .9rem; }
 
 /* Post */
@@ -356,9 +367,9 @@ html[data-theme="dark"] .sub-filter-bar-nested .sub-filter-btn.is-active { backg
 .post-content h2 {
   margin: 30px 0 12px; padding-top: 4px; font-size: 1.22rem; line-height: 1.4; letter-spacing: -.02em;
   border-bottom: 2px solid var(--brand-soft); padding-bottom: 6px;
-  scroll-margin-top: 80px;
+  scroll-margin-top: max(80px, calc(var(--header-h) + 12px));
 }
-.post-content h3 { margin: 22px 0 8px; font-size: 1.05rem; line-height: 1.45; scroll-margin-top: 80px; }
+.post-content h3 { margin: 22px 0 8px; font-size: 1.05rem; line-height: 1.45; scroll-margin-top: max(80px, calc(var(--header-h) + 12px)); }
 .post-content p { margin: 10px 0; }
 
 /* Food post summary table hint + store detail head */
@@ -376,10 +387,10 @@ html[data-theme="dark"] .sub-filter-bar-nested .sub-filter-btn.is-active { backg
   flex-wrap: wrap;
   align-items: center;
   gap: 6px 8px;
-  scroll-margin-top: 84px;
+  scroll-margin-top: max(84px, calc(var(--header-h) + 12px));
 }
 .post-content .place-head .map-btn { font-size: .78em; }
-.post-content [id^="store-"] { scroll-margin-top: 84px; }
+.post-content [id^="store-"] { scroll-margin-top: max(84px, calc(var(--header-h) + 12px)); }
 .post-content ul, .post-content ol { padding-left: 22px; margin: 10px 0; }
 .post-content li { margin: 5px 0; }
 .post-content strong { font-weight: 700; }
@@ -444,7 +455,7 @@ html[data-theme="dark"] .sub-filter-bar-nested .sub-filter-btn.is-active { backg
   overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
 }
 .footer-note { margin: 0 0 10px; line-height: 1.65; }
-.copyright { margin: 0; color: #8b9895; }
+.copyright { margin: 0; color: #5f6f7e; }
 
 /* Page content */
 .page .post-content h2 { font-size: 1.15rem; }
@@ -637,12 +648,19 @@ html[data-theme="dark"] .sub-filter-bar-nested .sub-filter-btn.is-active { backg
 }
 @media (max-width: 719px) {
   .floating-back-btn {
-    right: 14px;
-    bottom: max(18px, env(safe-area-inset-bottom));
-    min-height: 44px;
-    padding: 0 14px 0 10px;
-    font-size: .88rem;
+    right: 12px;
+    bottom: max(14px, env(safe-area-inset-bottom));
+    min-height: 38px;
+    padding: 0 12px 0 8px;
+    font-size: .82rem;
+    background: rgba(30, 58, 95, .84);
+    -webkit-backdrop-filter: saturate(1.3) blur(6px);
+    backdrop-filter: saturate(1.3) blur(6px);
+    box-shadow: 0 4px 14px rgba(30, 58, 95, .22), 0 1px 4px rgba(15, 23, 42, .12);
   }
+  .floating-back-btn svg { width: 16px; height: 16px; }
+  /* 페이지 끝까지 스크롤했을 때 푸터 글자가 떠 있는 버튼 아래에 가리지 않도록 여유 */
+  .site-footer { padding-bottom: max(68px, calc(env(safe-area-inset-bottom) + 58px)); }
 }
 @media (min-width: 1024px) {
   .floating-back-btn {
@@ -1003,6 +1021,50 @@ html[data-theme="dark"] .floating-back-btn {
   background: #2563eb;
   border-color: #3b82f6;
   color: #fff;
+}
+@media (max-width: 719px) {
+  html[data-theme="dark"] .floating-back-btn {
+    background: rgba(37, 99, 235, .86);
+    -webkit-backdrop-filter: saturate(1.3) blur(6px);
+    backdrop-filter: saturate(1.3) blur(6px);
+  }
+}
+/* 다크 모드 하드코딩 라이트 색 보정 */
+html[data-theme="dark"] .lead { color: #cbd5e1; }
+html[data-theme="dark"] .post-note { background: #141e30; color: #9fb0c7; }
+html[data-theme="dark"] .site-footer { background: var(--surface); color: var(--muted); }
+html[data-theme="dark"] .copyright,
+html[data-theme="dark"] .breadcrumb span[aria-current],
+html[data-theme="dark"] .post-card-meta { color: var(--muted); }
+html[data-theme="dark"] .siblings-num { background: #1b2940; color: #cbd5e1; }
+html[data-theme="dark"] .siblings-list li { border-top-color: var(--line); }
+html[data-theme="dark"] .badge-kids { color: #7dd3fc; }
+html[data-theme="dark"] .post-region { background: #431407; color: #fdba74; border-color: #7c2d12; }
+html[data-theme="dark"] .post-content a.map-btn {
+  background: #19253a;
+  color: #7dd3fc;
+  border-color: #2c3e5a;
+  box-shadow: none;
+}
+html[data-theme="dark"] .post-content a.map-btn:hover {
+  background: #1e3150;
+  border-color: #38bdf8;
+  color: #e0f2fe;
+}
+html[data-theme="dark"] .post-content blockquote {
+  background: #102a43;
+  color: #cbd5e1;
+  border-left-color: var(--brand);
+}
+html[data-theme="dark"] .bs-card { background: var(--surface); border-color: var(--line); }
+html[data-theme="dark"] .bs-card-title { color: var(--text); }
+html[data-theme="dark"] .bs-card-meta { color: var(--muted); }
+html[data-theme="dark"] .bs-card-snippet { color: #cbd5e1; }
+html[data-theme="dark"] .bs-status { background: var(--surface); color: var(--muted); }
+html[data-theme="dark"] .blog-search-clear {
+  background: #19253a;
+  border-color: #2c3e5a;
+  color: #cbd5e1;
 }
 /* 흰 배경 기반 도식·해부도는 다크 모드에서도 선명하게 읽기 위해 밝은 패널 유지 */
 html[data-theme="dark"] .flow-diagram,

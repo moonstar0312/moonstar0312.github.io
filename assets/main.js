@@ -403,6 +403,9 @@
     var toggleDefaultSections = function (hide) {
       var fb = document.querySelector('.filter-bar');
       if (fb) fb.hidden = hide;
+      var fbWrap = document.getElementById('filter-bar-wrap');
+      if (fbWrap) fbWrap.hidden = hide;
+      if (!hide && typeof syncFbHint === 'function') syncFbHint();
       document.querySelectorAll('.post-section[data-group]').forEach(function (sec) {
         if (hide) {
           sec.hidden = true;
@@ -533,5 +536,19 @@
     window.addEventListener('resize', syncFbHint, { passive: true });
     setTimeout(syncFbHint, 60);
     setTimeout(syncFbHint, 350);
+  }
+
+  // 스티키 헤더 실제 높이를 --header-h에 반영 (앵커·목차 스크롤 여백)
+  var siteHeader = document.querySelector('.site-header');
+  if (siteHeader) {
+    var syncHeaderH = function () {
+      document.documentElement.style.setProperty('--header-h', siteHeader.offsetHeight + 'px');
+    };
+    syncHeaderH();
+    window.addEventListener('resize', syncHeaderH, { passive: true });
+    window.addEventListener('load', syncHeaderH);
+    if (window.ResizeObserver) {
+      new ResizeObserver(syncHeaderH).observe(siteHeader);
+    }
   }
 })();
