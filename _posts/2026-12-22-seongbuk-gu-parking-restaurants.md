@@ -6,83 +6,34 @@ group: food
 priority: 10
 region_sido: 서울
 region_sigungu: 성북구
-description: "성북구에서 차로 가기 편한 주차 가능 맛집을 모았습니다. 쌍다리돼지불백·성북동면옥집·성북동빵공장·갈비명가이상·현대백화점 미아점·금왕돈까스의 주차 방식과 요금을 표로 비교했습니다."
+description: "성북구에서 차로 가기 편한 주차 가능 맛집 10곳을 성북동 드라이브용과 길음·미아·성신여대·안암 주차 대안 2편(각 5곳)으로 나눠 비교했습니다."
 ---
-성북구는 골목이 좁고 주택가가 많아 차로 방문할 때 주차가 가장 큰 고민입니다. 이 글에서는 **자체 주차장**, **발렛**, **공영주차장**, **백화점 주차**를 기준으로 주차가 가능한 성북구 맛집을 정리했습니다. 가족 모임이나 북악스카이웨이 드라이브와 함께 짜기 좋은 코스도 함께 담았습니다.
+성북구는 골목이 좁고 주택가가 많아 차로 방문할 때 주차가 가장 큰 고민입니다. **자체 주차장**, **발렛**, **공영주차장**, **백화점 주차**를 기준으로 주차가 가능한 성북구 맛집 10곳을 **동네별 5곳 소규모 글 2편**으로 나눠 정리했습니다. 아래 표에서 가게 이름을 누르면 해당 소개글로 바로 이동합니다.
 
-## 성북구 주차 가능 맛집 비교표 <span class="table-hint">(가게 이름 클릭하면 소개글로 내려갑니다)</span>
+## 성북구 주차 가능 맛집 비교표 <span class="table-hint">(가게 이름 클릭하면 소개글로 이동)</span>
 
 | 식당 | 위치 | 대표 메뉴(가격) | 주차 방식·요금 | 영업시간·휴무 |
 | --- | --- | --- | --- | --- |
-| [쌍다리돼지불백 본점](#store-1) | 성북로23길 4 (성북동) | 돼지불백 13,000원 | 가게 앞·뒤편 자체 주차장·발렛. 식사 중 무료, 이후 30분당 1만 원 안내 | 매일 09:30~20:50 · 월 휴무 |
-| [성북동누룽지백숙](#store-2) | 성북로31길 9 (성북동) | 누룽지백숙 59,000원 | 우정의 공원 위쪽 전용 주차장(주차요원 안내) | 화~일 11:30~21:00 · 월 휴무 |
-| [성북동면옥집](#store-3) | 대사관로 40 (성북동) | 왕갈비찜 미 59,000원 · 왕갈비탕 18,000원 | 건물·인근 주차장, 발렛 3,000원 | 매일 11:00~22:00 |
-| [성북동 빵공장](#store-4) | 대사관로 40 B동 (성북동) | 성북동식빵 6,300원 | 전용 주차장, 발렛 4시간 3,000원 | 매일 10:00~21:40 |
-| [금왕돈까스 본점](#store-5) | 성북로 138 (성북동) | 등심 14,000원 · 금왕정식 16,000원 | 가게 앞·옆·건너편 성북구 공영주차장(10분 300원) | 화~일 10:30~21:00 · 월 휴무 |
-| [갈비명가이상 길음신관](#store-6) | 정릉로 395 (길음역 10번 출구 60m) | 갈비탕 20,000원 · 눈꽃양념갈비 2대 52,000원 | 1층 주차장·무료 발렛 | 매일 11:00~22:00 · 연중무휴 |
-| [현대백화점 미아점](#store-7) | 동소문로 315 | 9층 식당가·B1 푸드코트 | 최초 30분 무료, 이후 10분당 1,000원. 1만·3만·5만 원 이상 구매 시 1·2·3시간 무료 | 식당가 10:30~21:00 |
-| [동우설렁탕 본점](#store-8) | 개운사길 45 (안암동) | 설렁탕 12,000원 | 매장 앞 주차 가능 | 10:00~21:00 · 일 휴무 |
-| [밀탄 성신여대 본점](#store-9) | 보문로34길 60 1층 | 우대갈비 31,000원 | 무료 주차(콜키지도 무료) | 매일 17:00~02:00 |
-| [포썸](#store-10) | 동소문로 125 1층 | 소고기 쌀국수 10,000원 | 주차 가능 표시 | 평일 11:30~21:00 · 주말 11:00~21:00 |
+| [쌍다리돼지불백 본점](https://moonstar0312.github.io/2026/12/28/seongbuk-dong-parking-restaurants-best5/#store-1) | 성북로23길 4 (성북동) | 돼지불백 13,000원 | 가게 앞·뒤편 자체 주차장·발렛. 식사 중 무료, 이후 30분당 1만 원 안내 | 매일 09:30~20:50 · 월 휴무 |
+| [성북동누룽지백숙](https://moonstar0312.github.io/2026/12/28/seongbuk-dong-parking-restaurants-best5/#store-2) | 성북로31길 9 (성북동) | 누룽지백숙 59,000원 | 우정의 공원 위쪽 전용 주차장(주차요원 안내) | 화~일 11:30~21:00 · 월 휴무 |
+| [성북동면옥집](https://moonstar0312.github.io/2026/12/28/seongbuk-dong-parking-restaurants-best5/#store-3) | 대사관로 40 (성북동) | 왕갈비찜 미 59,000원 · 왕갈비탕 18,000원 | 건물·인근 주차장, 발렛 3,000원 | 매일 11:00~22:00 |
+| [성북동 빵공장](https://moonstar0312.github.io/2026/12/28/seongbuk-dong-parking-restaurants-best5/#store-4) | 대사관로 40 B동 (성북동) | 성북동식빵 6,300원 | 전용 주차장, 발렛 4시간 3,000원 | 매일 10:00~21:40 |
+| [금왕돈까스 본점](https://moonstar0312.github.io/2026/12/28/seongbuk-dong-parking-restaurants-best5/#store-5) | 성북로 138 (성북동) | 등심 14,000원 · 금왕정식 16,000원 | 가게 앞·옆·건너편 성북구 공영주차장(10분 300원) | 화~일 10:30~21:00 · 월 휴무 |
+| [갈비명가이상 길음신관](https://moonstar0312.github.io/2026/12/28/seongbuk-gireum-anam-parking-best5/#store-6) | 정릉로 395 (길음역 10번 출구 60m) | 갈비탕 20,000원 · 눈꽃양념갈비 2대 52,000원 | 1층 주차장·무료 발렛 | 매일 11:00~22:00 · 연중무휴 |
+| [현대백화점 미아점](https://moonstar0312.github.io/2026/12/28/seongbuk-gireum-anam-parking-best5/#store-7) | 동소문로 315 | 9층 식당가·B1 푸드코트 | 최초 30분 무료, 이후 10분당 1,000원. 1만·3만·5만 원 이상 구매 시 1·2·3시간 무료 | 식당가 10:30~21:00 |
+| [동우설렁탕 본점](https://moonstar0312.github.io/2026/12/28/seongbuk-gireum-anam-parking-best5/#store-8) | 개운사길 45 (안암동) | 설렁탕 12,000원 | 매장 앞 주차 가능 | 10:00~21:00 · 일 휴무 |
+| [밀탄 성신여대 본점](https://moonstar0312.github.io/2026/12/28/seongbuk-gireum-anam-parking-best5/#store-9) | 보문로34길 60 1층 | 우대갈비 31,000원 | 무료 주차(콜키지도 무료) | 매일 17:00~02:00 |
+| [포썸](https://moonstar0312.github.io/2026/12/28/seongbuk-gireum-anam-parking-best5/#store-10) | 동소문로 125 1층 | 소고기 쌀국수 10,000원 | 주차 가능 표시 | 평일 11:30~21:00 · 주말 11:00~21:00 |
 
-## 성북동 드라이브 코스: 북악스카이웨이 → 대사관로
+## 권역별 소규모 글 바로가기
 
-성북동은 북악스카이웨이 드라이브 코스와 이어집니다. 차로 갔다면 대사관로 일대([성북동면옥집](https://map.naver.com/p/entry/place/37101627) [📷 사진·메뉴](https://map.naver.com/p/entry/place/37101627)·[성북동 빵공장](https://map.naver.com/p/entry/place/63234658) [📷 사진·메뉴](https://map.naver.com/p/entry/place/63234658))에 주차를 하고, 발렛을 이용하거나 성북로 쪽 공영주차장([금왕돈까스](https://map.naver.com/p/entry/place/11591181) [📷 사진·메뉴](https://map.naver.com/p/entry/place/11591181))으로 이동하면 동선이 깔끔합니다.
+### 1) [성북동 주차 가능 맛집 5곳 (북악스카이웨이 드라이브 코스)](https://moonstar0312.github.io/2026/12/28/seongbuk-dong-parking-restaurants-best5/)
 
-1. **북악스카이웨이·팔각정**에서 드라이브와 전망
-2. **성북동면옥집** 또는 **[성북동누룽지백숙](https://map.naver.com/p/entry/place/11727585)**에서 점심 (발렛 3,000원 / 전용 주차장) [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/entry/place/11727585)
-3. **성북동 빵공장**에서 커피와 식빵 (발렛 4시간 3,000원)
-4. **[쌍다리돼지불백](https://map.naver.com/p/entry/place/11707538)**에서 이른 저녁 (자체 주차장·발렛) [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/entry/place/11707538)
+북악스카이웨이 드라이브와 이어 가기 좋은 **쌍다리돼지불백 본점**, **성북동누룽지백숙**, **성북동면옥집**, **성북동 빵공장**, **금왕돈까스 본점** 5곳과 드라이브 코스를 정리했습니다.
 
-## 성북동: 발렛·전용 주차장이 있는 곳
+### 2) [길음·미아·성신여대·안암 주차 가능 맛집 5곳 (무료 발렛·백화점·주차 대안)](https://moonstar0312.github.io/2026/12/28/seongbuk-gireum-anam-parking-best5/)
 
-<p id="store-1" class="place-head"><strong>쌍다리돼지불백 본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/11707538">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/11707538?p=12p2zWNnNyWI7-rJr1VM9Q,-98.09,0.64,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/11707538/menu/list">🍽 메뉴</a></p>
-
-가게 앞과 뒤편에 자체 주차장이 있고 발렛도 가능합니다. 다만 식사가 끝난 뒤 계속 주차하면 30분당 요금이 붙는다는 안내가 있으니, 다른 가게를 함께 볼 때는 차를 빼는 것이 좋습니다
-
-<p id="store-3" class="place-head"><strong>성북동면옥집</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/37101627">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/37101627?p=2KG3bpvAXS4KSvAxRnJ6-w,152.33,10.78,100,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/37101627/menu/list">🍽 메뉴</a></p>
-
-어렵지 않게 발렛(3,000원)을 이용할 수 있습니다. 6인 이상은 네이버 예약을 받습니다
-
-<p id="store-4" class="place-head"><strong>성북동 빵공장</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/63234658">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/63234658?p=JDqVWX4pRAXvJjA8iAyPUw,178.38,10.00,100,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/63234658/menu/list">🍽 메뉴</a></p>
-
-면옥집과 같은 주차장을 씁니다. 발렛 4시간 3,000원
-
-<p id="store-2" class="place-head"><strong>성북동누룽지백숙</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/11727585">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/11727585?p=CYrbx4HswrlrxnQo_OM6xQ,-175.23,10.00,100,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/11727585/menu/list">🍽 메뉴</a></p>
-
-음식점 주변 약 15대, 북쪽 우정의 공원 위쪽 별도 주차장 약 20대 규모입니다. 오르막이라 주차요원 안내를 따라야 합니다
-
-<p id="store-5" class="place-head"><strong>금왕돈까스 본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/11591181">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/11591181?p=DT22qFwkU53D0pVtSgaVCg,-48.82,8.75,80,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/11591181/menu/list">🍽 메뉴</a></p>
-
-전용 주차장은 없지만 가게 앞·옆·길 건너 성북구 공영주차장(10분당 300원)이 있어 편합니다
-
-## 길음·미아사거리: 발렛과 백화점 주차
-
-<p id="store-6" class="place-head"><strong>갈비명가이상 길음신관</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/11852057">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/11852057?p=TE9SWfuWCMn79PYpvvzrfg,86.00,9.38,90,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/11852057/menu/list">🍽 메뉴</a></p>
-
-건물 1층 전체가 주차장이고 무료 발렛을 해 줍니다. 길음역 10번 출구 도보 1분 거리라 대중교통도 편합니다. 룸(4~20인)과 유아의자가 있습니다
-
-<p id="store-7" class="place-head"><strong>현대백화점 미아점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/12133946">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/12133946?p=mQGbs2kTXNkH6IhxpBreRg,-101.52,4.34,120,Float">🚶 로드뷰</a></p>
-
-지하 2~5층 광폭 주차장. 최초 30분 무료, 이후 10분당 1,000원이고 1만 원 이상 1시간·3만 원 이상 2시간·5만 원 이상 3시간 무료입니다. 9층 식당가와 B1 푸드코트, 8층 [빕스](https://map.naver.com/p/entry/place/2097679810) [📷 사진·메뉴](https://map.naver.com/p/entry/place/2097679810)가 있어 가족 모임 장소로 무난합니다
-
-<p id="store-9" class="place-head"><strong>밀탄 성신여대 본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1284516279">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1284516279?p=XP5id7NrEStMeeTBe5k_Iw,107.85,7.49,57,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1284516279/menu/list">🍽 메뉴</a></p>
-
-주차가 무료이고 콜키지도 무료입니다. 성신여대입구역 1번 출구 도보 5분
-
-## 안암·성신여대: 주차 가능한 대안
-
-<p id="store-8" class="place-head"><strong>동우설렁탕 본점</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/19873792">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/19873792?p=fIg5ukTS52s7_wuAruFVFA,15.75,-7.30,100,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/19873792/menu/list">🍽 메뉴</a></p>
-
-매장 앞 주차가 가능합니다(설렁탕 12,000원, 일요일 휴무)
-
-<p id="store-10" class="place-head"><strong>포썸</strong> <a class="map-btn" href="https://map.naver.com/p/entry/place/1083590283">📍 지도</a> <a class="map-btn" href="https://map.naver.com/p/entry/place/1083590283?p=NdpDa9CmhzGZ34T0wQ60BQ,-54.98,10.00,120,Float">🚶 로드뷰</a> <a class="map-btn" href="https://m.place.naver.com/restaurant/1083590283/menu/list">🍽 메뉴</a></p>
-
-주차 가능으로 안내되어 있습니다(소고기 쌀국수 10,000원)
-
-- **[이공김밥](https://map.naver.com/p/entry/place/1662373934) 안암본점**: 주차 가능 표시가 있습니다(이공김밥 3,500원) [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/entry/place/1662373934)
-- **[이자카야우츠로](https://map.naver.com/p/entry/place/1446972126) 성신여대점**: 주차·예약이 가능합니다 [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/entry/place/1446972126)
-- **[수연산방](https://map.naver.com/p/entry/place/11569524)**: 소형 주차가 가능하지만 공간이 좁아 성북동 공영주차장을 함께 고려하세요 [📷 네이버 지도 · 사진/메뉴 보기](https://map.naver.com/p/entry/place/11569524)
+무료 발렛과 광폭 주차장이 있는 **갈비명가이상 길음신관**, **현대백화점 미아점**과 **동우설렁탕 본점**, **밀탄 성신여대 본점**, **포썸** 5곳 및 추가 주차 가능 대안을 모았습니다.
 
 ## 주차가 어려운 곳(대중교통 추천)
 
