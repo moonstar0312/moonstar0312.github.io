@@ -5,7 +5,7 @@
     <div class="rail-body">
       <ol class="top5" id="top5">
         {% for u in rail_urls %}{% assign tp = site.posts | where: "url", u | first %}{% if tp %}
-        <li><span class="rn">{{ forloop.index }}</span><div><a href="{{ tp.url | relative_url }}">{{ tp.title }}</a><div class="tm">{{ tp.category }} · {{ tp.date | date: "%Y.%m.%d" }}</div></div></li>
+        <li><span class="rn">{{ forloop.index }}</span><div><a href="{{ tp.url | relative_url }}">{{ tp.title }}</a><div class="tm">{{ tp.category | replace: "맛집", "맛집공유" }} · {{ tp.date | date: "%Y.%m.%d" }}</div></div></li>
         {% endif %}{% endfor %}
       </ol>
     </div>

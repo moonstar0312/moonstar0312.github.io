@@ -42,7 +42,7 @@ layout: default
           <button type="button" class="filter-btn cat-tab" data-filter="savings">생활 절약·지원금<span class="n">{{ savings_posts }}</span></button>
           <button type="button" class="filter-btn cat-tab" data-filter="car">차량관리<span class="n">{{ car_posts }}</span></button>
           <button type="button" class="filter-btn cat-tab" data-filter="kids">육아정보<span class="n">{{ kids_posts }}</span></button>
-          <button type="button" class="filter-btn cat-tab" data-filter="food">맛집<span class="n">{{ food_posts }}</span></button>
+          <button type="button" class="filter-btn cat-tab" data-filter="food">맛집공유<span class="n">{{ food_posts }}</span></button>
           <button type="button" class="filter-btn cat-tab" data-filter="health">운동·건강<span class="n">{{ health_posts }}</span></button>
         </div>
         <button type="button" class="filter-scroll-hint" id="filter-scroll-hint" aria-label="더 많은 카테고리 보기" hidden>
@@ -85,6 +85,6 @@ layout: default
 
 <script type="application/json" id="post-index">[
 {%- for post in all_posts -%}
-{"url":{{ post.url | relative_url | jsonify }},"title":{{ post.title | jsonify }},"places":{{ post.places | jsonify }},"group":{{ post.group | jsonify }},"category":{{ post.category | jsonify }},"date":{{ post.date | date: "%Y.%m.%d" | jsonify }}}{% unless forloop.last %},{% endunless %}
+{"url":{{ post.url | relative_url | jsonify }},"title":{{ post.title | jsonify }},"places":{{ post.places | jsonify }},"group":{{ post.group | jsonify }},"category":{{ post.category | replace: "맛집", "맛집공유" | jsonify }},"date":{{ post.date | date: "%Y.%m.%d" | jsonify }}}{% unless forloop.last %},{% endunless %}
 {%- endfor -%}
 ]</script>

@@ -95,7 +95,7 @@
   var isGroup = document.body.classList.contains('is-group');
   var isFoodGroup = document.body.classList.contains('is-group-food');
   var groupScopeEl = $('[data-group-scope]');
-  var CAT_NAMES = { savings: '생활 절약·지원금', car: '차량관리', kids: '육아정보', food: '맛집', health: '운동·건강' };
+  var CAT_NAMES = { savings: '생활 절약·지원금', car: '차량관리', kids: '육아정보', food: '맛집공유', health: '운동·건강' };
   var PER = 15;
   var state = {
     cat: isHome ? 'all' : (groupScopeEl ? groupScopeEl.getAttribute('data-group-scope') : 'all'),

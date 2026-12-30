@@ -68,7 +68,7 @@
     </div>
     <div class="post-card-body">
       <div class="post-card-top">
-        <span class="badge badge-cat badge-{{ p.group }}">{{ p.category }}</span>
+        <span class="badge badge-cat badge-{{ p.group }}">{{ p.category | replace: "맛집", "맛집공유" }}</span>
         {% if p.region_sido %}<span class="post-region">{{ p.region_sido }}{% if p.region_sigungu %} · {{ p.region_sigungu }}{% endif %}</span>{% endif %}
         <span class="post-card-meta">
           <time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: "%Y.%m.%d" }}</time>

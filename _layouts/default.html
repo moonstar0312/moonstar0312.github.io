@@ -86,8 +86,8 @@
         <li><a href="{{ '/kids/' | relative_url }}" data-side="kids" class="{% if cur_group == 'kids' %}on{% endif %}"><span class="chev">›</span><span class="ico">육</span>육아정보<span class="n">{{ kids_n }}</span></a></li>
         <li class="has-sub" id="food-nav">
           <div class="side-row">
-            <button type="button" class="side-chev" id="food-acc" aria-expanded="{% if cur_group == 'food' %}true{% else %}false{% endif %}" aria-controls="food-sub" aria-label="맛집 세부 지역 펼치기">{% if cur_group == 'food' %}∨{% else %}›{% endif %}</button>
-            <a href="{{ '/food/' | relative_url }}" data-side="food" class="{% if cur_group == 'food' %}on{% endif %}"><span class="ico">맛</span>맛집<span class="n">{{ food_n }}</span></a>
+            <button type="button" class="side-chev" id="food-acc" aria-expanded="{% if cur_group == 'food' %}true{% else %}false{% endif %}" aria-controls="food-sub" aria-label="맛집공유 세부 지역 펼치기">{% if cur_group == 'food' %}∨{% else %}›{% endif %}</button>
+            <a href="{{ '/food/' | relative_url }}" data-side="food" class="{% if cur_group == 'food' %}on{% endif %}"><span class="ico">맛</span>맛집공유<span class="n">{{ food_n }}</span></a>
           </div>
           <ul class="side-sub" id="food-sub"{% unless cur_group == 'food' %} hidden{% endunless %}>
             <li><a href="{{ '/food/' | relative_url }}?sido=서울&sigungu=성북구" data-region-link data-sido="서울" data-sigungu="성북구"><span>서울 성북구</span><span class="n">{{ seongbuk_n }}</span></a></li>
@@ -130,7 +130,7 @@
             <a href="{{ '/savings/' | relative_url }}">생활 절약·지원금</a>
             <a href="{{ '/car/' | relative_url }}">차량관리</a>
             <a href="{{ '/kids/' | relative_url }}">육아정보</a>
-            <a href="{{ '/food/' | relative_url }}">맛집</a>
+            <a href="{{ '/food/' | relative_url }}">맛집공유</a>
             <a href="{{ '/health/' | relative_url }}">운동·건강</a>
             <a href="{{ '/about/' | relative_url }}">소개</a>
             <a href="{{ '/privacy/' | relative_url }}">개인정보처리방침</a>

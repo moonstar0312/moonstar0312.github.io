@@ -18,7 +18,7 @@ layout: null
       <pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
       <link>{{ post.url | absolute_url }}</link>
       <guid isPermaLink="true">{{ post.url | absolute_url }}</guid>
-      {% if post.category %}<category>{{ post.category | xml_escape }}</category>{% endif %}
+      {% if post.category %}<category>{{ post.category | replace: "맛집", "맛집공유" | xml_escape }}</category>{% endif %}
     </item>
     {% endfor %}
   </channel>
