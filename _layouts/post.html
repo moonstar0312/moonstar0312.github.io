@@ -87,7 +87,7 @@ layout: default
       {% for p in siblings %}{% if forloop.index0 >= sib_start and forloop.index0 < sib_end %}
       <li{% if p.url == page.url %} class="is-current" aria-current="page"{% endif %}>
         <span class="siblings-num">{{ p.priority }}</span>
-        <a href="{{ p.url | relative_url }}">{{ p.title }}{% if p.places and p.places.size > 0 %} <span class="list-places">({{ p.places | join: ", " | escape }})</span>{% endif %}</a>
+        <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
       </li>
       {% endif %}{% endfor %}
     </ol>

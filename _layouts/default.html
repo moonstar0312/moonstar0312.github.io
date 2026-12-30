@@ -18,7 +18,23 @@
       }
     })();
   </script>
-  {% seo %}
+  {% assign seo_meta_desc = page.description %}
+  {% assign has_places_meta = false %}
+  {% if page.places and page.places.size > 0 and page.description %}{% assign has_places_meta = true %}{% endif %}
+  {% if has_places_meta %}
+    {% assign seo_places_count = page.places.size %}
+    {% assign seo_places_show = page.places | slice: 0, 10 | join: ", " %}
+    {% assign seo_places_extra = seo_places_count | minus: 10 %}
+    {% capture seo_places_part %} — 소개 매장: {{ seo_places_show }}{% if seo_places_extra > 0 %} 외 {{ seo_places_extra }}곳{% endif %}{% endcapture %}
+    {% assign seo_meta_desc = page.description | append: seo_places_part %}
+  {% endif %}
+  {% capture seo_html %}{% seo %}{% endcapture %}
+  {% if has_places_meta %}
+    {% assign seo_desc_old = page.description | escape %}
+    {% assign seo_desc_new = seo_meta_desc | escape %}
+    {% assign seo_html = seo_html | replace: seo_desc_old, seo_desc_new %}
+  {% endif %}
+  {{ seo_html }}
   <meta name="naver-site-verification" content="87a5a91c2c4fad362ec4b02cd882b4aaf2afba92" />
   <meta name="google-site-verification" content="H2WXs0st670ZaC_BCpM7ScBk3bDpvEyshKdEWndj8V4" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>

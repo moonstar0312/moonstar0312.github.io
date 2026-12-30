@@ -475,8 +475,7 @@
       return a.date < b.date ? 1 : (a.date > b.date ? -1 : 0);
     }).slice(0, 5);
     el.innerHTML = sorted.map(function (p, i) {
-      var placesText = (p.places && p.places.length) ? ' <span class="rail-places">(' + escapeHtml(p.places.join(', ')) + ')</span>' : '';
-      return '<li><span class="rn">' + (i + 1) + '</span><div><a href="' + escapeHtml(p.url) + '">' + escapeHtml(p.title) + placesText +
+      return '<li><span class="rn">' + (i + 1) + '</span><div><a href="' + escapeHtml(p.url) + '">' + escapeHtml(p.title) +
         '</a><div class="tm">' + escapeHtml(p.category || '') + ' · 조회 ' + (p._count || 0) + '</div></div></li>';
     }).join('');
   };
@@ -727,7 +726,10 @@
             return placesLower.indexOf(t) !== -1 && contentLower.indexOf(t) === -1;
           });
           var snippet = makeSnippet(placesOnlyHit ? ('(' + placesJoined + ') ' + String(it.content || '')) : it.content, terms);
-          var placesHtml = placesArr.length ? '<div class="bs-card-places">(' + highlightText(placesJoined, terms) + ')</div>' : '';
+          var placesMatched = placesArr.length && terms.some(function (t) {
+            return placesLower.indexOf(t) !== -1;
+          });
+          var placesHtml = placesMatched ? '<div class="bs-card-places">(' + highlightText(placesJoined, terms) + ')</div>' : '';
           html += '<a class="bs-card" href="' + escapeHtml(it.url) + '">' +
             '<div class="bs-card-meta"><span class="bs-cat">' + escapeHtml(it.groupLabel || '정보') + '</span><span>' + escapeHtml(it.date || '') + '</span></div>' +
             '<div class="bs-card-title">' + highlightText(it.title || '', terms) + '</div>' +

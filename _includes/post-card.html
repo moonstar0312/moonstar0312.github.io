@@ -76,7 +76,7 @@
           <span aria-hidden="true">·</span> <span class="post-view" data-view-path="{{ p.url }}">조회 -</span>
         </span>
       </div>
-      <h3 class="post-card-title">{{ p.title }}{% if p.places and p.places.size > 0 %} <span class="post-card-places">({{ p.places | join: ", " | escape }})</span>{% endif %}</h3>
+      <h3 class="post-card-title">{{ p.title }}</h3>
       <p class="post-card-desc">{{ p.description | default: p.excerpt | strip_html | truncate: 130 }}</p>
     </div>
   </a>
