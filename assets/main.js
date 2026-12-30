@@ -90,6 +90,18 @@
     });
   }
 
+  /* ── Sidebar: food province (시·도) accordion ── */
+  $$('.side-prov-acc').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var list = document.getElementById(btn.getAttribute('aria-controls'));
+      if (!list) return;
+      var open = list.hidden;
+      list.hidden = !open;
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '∨' : '›';
+    });
+  });
+
   /* ── Index list: filters + pagination ─── */
   var isHome = document.body.classList.contains('is-home');
   var isGroup = document.body.classList.contains('is-group');
@@ -301,6 +313,16 @@
     $$('.side-sub a[data-region-link]').forEach(function (a) {
       var on = state.cat === 'food' && a.getAttribute('data-sido') === state.sido && a.getAttribute('data-sigungu') === state.sigungu;
       a.classList.toggle('is-current', on);
+    });
+    $$('.side-prov').forEach(function (li) {
+      var cur = li.querySelector('a[data-region-link].is-current');
+      if (!cur) return;
+      var list = li.querySelector('.side-sub-nested');
+      var btn = li.querySelector('.side-prov-acc');
+      if (list && list.hidden) {
+        list.hidden = false;
+        if (btn) { btn.setAttribute('aria-expanded', 'true'); btn.textContent = '∨'; }
+      }
     });
   };
 

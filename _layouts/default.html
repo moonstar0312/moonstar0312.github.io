@@ -58,6 +58,8 @@
   {% assign gangbuk_n = food_seoul | where: "region_sigungu", "강북구" | size %}
   {% assign dobong_n = food_seoul | where: "region_sigungu", "도봉구" | size %}
   {% assign yeonsu_n = food_incheon | where: "region_sigungu", "연수구" | size %}
+  {% assign active_sido = page.region_sido %}
+  {% assign active_sigungu = page.region_sigungu %}
 </head>
 <body class="{% if page.url == '/' %}is-home{% elsif page.layout == 'post' %}is-post{% elsif page.layout == 'group' %}is-group is-group-{{ page.group_key }}{% elsif page.layout == 'page' %}is-page{% endif %}">
   <a class="skip-link" href="#main">본문 바로가기</a>
@@ -89,12 +91,28 @@
             <button type="button" class="side-chev" id="food-acc" aria-expanded="{% if cur_group == 'food' %}true{% else %}false{% endif %}" aria-controls="food-sub" aria-label="맛집공유 세부 지역 펼치기">{% if cur_group == 'food' %}∨{% else %}›{% endif %}</button>
             <a href="{{ '/food/' | relative_url }}" data-side="food" class="{% if cur_group == 'food' %}on{% endif %}"><span class="ico">맛</span>맛집공유<span class="n">{{ food_n }}</span></a>
           </div>
-          <ul class="side-sub" id="food-sub"{% unless cur_group == 'food' %} hidden{% endunless %}>
-            <li><a href="{{ '/food/' | relative_url }}?sido=서울&sigungu=성북구" data-region-link data-sido="서울" data-sigungu="성북구"><span>서울 성북구</span><span class="n">{{ seongbuk_n }}</span></a></li>
-            <li><a href="{{ '/food/' | relative_url }}?sido=서울&sigungu=노원구" data-region-link data-sido="서울" data-sigungu="노원구"><span>서울 노원구</span><span class="n">{{ nowon_n }}</span></a></li>
-            <li><a href="{{ '/food/' | relative_url }}?sido=서울&sigungu=강북구" data-region-link data-sido="서울" data-sigungu="강북구"><span>서울 강북구</span><span class="n">{{ gangbuk_n }}</span></a></li>
-            <li><a href="{{ '/food/' | relative_url }}?sido=서울&sigungu=도봉구" data-region-link data-sido="서울" data-sigungu="도봉구"><span>서울 도봉구</span><span class="n">{{ dobong_n }}</span></a></li>
-            <li><a href="{{ '/food/' | relative_url }}?sido=인천&sigungu=연수구" data-region-link data-sido="인천" data-sigungu="연수구"><span>인천 연수구</span><span class="n">{{ yeonsu_n }}</span></a></li>
+          <ul class="side-sub side-prov-list" id="food-sub"{% unless cur_group == 'food' %} hidden{% endunless %}>
+            <li class="side-prov" data-prov="서울">
+              <div class="side-row side-prov-row">
+                <button type="button" class="side-chev side-prov-acc" aria-expanded="{% if active_sido == '서울' %}true{% else %}false{% endif %}" aria-controls="food-sub-seoul" aria-label="서울 군·구 펼치기">{% if active_sido == '서울' %}∨{% else %}›{% endif %}</button>
+                <a href="{{ '/food/' | relative_url }}?sido=서울" data-region-link data-sido="서울" class="{% if active_sido == '서울' and active_sigungu == nil %}is-current{% endif %}"><span>서울</span><span class="n">{{ food_seoul | size }}</span></a>
+              </div>
+              <ul class="side-sub side-sub-nested" id="food-sub-seoul"{% unless active_sido == '서울' %} hidden{% endunless %}>
+                <li><a href="{{ '/food/' | relative_url }}?sido=서울&sigungu=강북구" data-region-link data-sido="서울" data-sigungu="강북구" class="{% if active_sido == '서울' and active_sigungu == '강북구' %}is-current{% endif %}"><span>강북구</span><span class="n">{{ gangbuk_n }}</span></a></li>
+                <li><a href="{{ '/food/' | relative_url }}?sido=서울&sigungu=노원구" data-region-link data-sido="서울" data-sigungu="노원구" class="{% if active_sido == '서울' and active_sigungu == '노원구' %}is-current{% endif %}"><span>노원구</span><span class="n">{{ nowon_n }}</span></a></li>
+                <li><a href="{{ '/food/' | relative_url }}?sido=서울&sigungu=도봉구" data-region-link data-sido="서울" data-sigungu="도봉구" class="{% if active_sido == '서울' and active_sigungu == '도봉구' %}is-current{% endif %}"><span>도봉구</span><span class="n">{{ dobong_n }}</span></a></li>
+                <li><a href="{{ '/food/' | relative_url }}?sido=서울&sigungu=성북구" data-region-link data-sido="서울" data-sigungu="성북구" class="{% if active_sido == '서울' and active_sigungu == '성북구' %}is-current{% endif %}"><span>성북구</span><span class="n">{{ seongbuk_n }}</span></a></li>
+              </ul>
+            </li>
+            <li class="side-prov" data-prov="인천">
+              <div class="side-row side-prov-row">
+                <button type="button" class="side-chev side-prov-acc" aria-expanded="{% if active_sido == '인천' %}true{% else %}false{% endif %}" aria-controls="food-sub-incheon" aria-label="인천 군·구 펼치기">{% if active_sido == '인천' %}∨{% else %}›{% endif %}</button>
+                <a href="{{ '/food/' | relative_url }}?sido=인천" data-region-link data-sido="인천" class="{% if active_sido == '인천' and active_sigungu == nil %}is-current{% endif %}"><span>인천</span><span class="n">{{ food_incheon | size }}</span></a>
+              </div>
+              <ul class="side-sub side-sub-nested" id="food-sub-incheon"{% unless active_sido == '인천' %} hidden{% endunless %}>
+                <li><a href="{{ '/food/' | relative_url }}?sido=인천&sigungu=연수구" data-region-link data-sido="인천" data-sigungu="연수구" class="{% if active_sido == '인천' and active_sigungu == '연수구' %}is-current{% endif %}"><span>연수구</span><span class="n">{{ yeonsu_n }}</span></a></li>
+              </ul>
+            </li>
           </ul>
         </li>
         <li><a href="{{ '/health/' | relative_url }}" data-side="health" class="{% if cur_group == 'health' %}on{% endif %}"><span class="chev">›</span><span class="ico">운</span>운동·건강<span class="n">{{ health_n }}</span></a></li>

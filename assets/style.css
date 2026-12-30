@@ -173,6 +173,11 @@ html[data-theme="dark"] .side-nav a.on { background: #16233d; color: #93c5fd; }
 .side-sub a:hover .n { color: #93c5fd; }
 .side-sub a.is-current { color: #93c5fd; font-weight: 700; }
 .side-sub a.is-current .n { color: #93c5fd; }
+/* 시·도 → 군·구 2단 사이드바 */
+.side-prov-row .side-chev { width: 14px; height: 24px; font-size: .58rem; }
+.side-sub-nested { margin: 0 0 4px 12px; padding: 0 0 0 8px; border-left: 1px solid #2a3038; }
+.side-sub-nested a { padding: 4px 8px; font-size: .76rem; }
+.side-prov-list > .side-prov:last-child > .side-sub-nested { margin-bottom: 0; }
 .side-foot { margin-top: auto; border-top: 1px solid var(--side-line); padding: 12px 6px 0; }
 .side-foot .links { display: flex; align-items: center; gap: 10px; font-size: .72rem; color: var(--side-muted); }
 .side-foot .links a:hover { color: #fff; }
@@ -301,7 +306,7 @@ html[data-theme="dark"] .bs-mark { background: #4d3b12; color: #fde68a; }
 }
 .sub-filter-btn:hover { border-color: var(--accent); color: var(--accent); }
 .sub-filter-btn.is-active { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 700; }
-.sub-filter-bar-nested .sub-filter-btn { border-radius: 6px; }
+
 
 /* 1-line index table */
 .idx { margin-top: 8px; }
