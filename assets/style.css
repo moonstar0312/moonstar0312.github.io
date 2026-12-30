@@ -216,7 +216,7 @@ html[data-theme="dark"] .side-nav a.on { background: #16233d; color: #93c5fd; }
 .search-row { display: flex; align-items: center; gap: 16px; padding: 14px 0 12px; margin: 0; }
 .blog-search-box { margin: 0; }
 .box-search {
-  display: flex; align-items: center; flex: 1; max-width: 620px; height: 44px;
+  display: flex; align-items: center; flex: 1; width: 100%; max-width: none; height: 44px;
   border: 1.5px solid var(--accent); border-radius: 10px; background: var(--bg);
   overflow: hidden; box-shadow: 0 1px 3px rgba(37, 99, 235, .10);
 }
@@ -283,6 +283,10 @@ html[data-theme="dark"] .bs-mark { background: #4d3b12; color: #fde68a; }
 .filter-btn.is-active { color: var(--accent); font-weight: 800; border-bottom-color: var(--accent); }
 .filter-btn.is-active .n { color: var(--accent); }
 .filter-scroll-hint { display: none; }
+/* PC(1024px 이상, 고정 사이드바 표시)에서는 카테고리 탭 줄이 사이드바와 중복되므로 숨김 — 모바일 드로어 폭에서는 유지 */
+@media (min-width: 1024px) {
+  .filter-bar-wrap { display: none; }
+}
 
 /* Food region filters */
 .region-filters { margin-top: 10px; }
