@@ -1,5 +1,5 @@
 ---
-title: "노원구 맛집 BEST 10 총정리 (노원역·공릉·상계·중계·석계)"
+title: "노원구 맛집 BEST 10 총정리"
 date: 2026-12-22 06:00:00 +0900
 category: 맛집
 group: food

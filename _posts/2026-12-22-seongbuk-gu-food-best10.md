@@ -1,5 +1,5 @@
 ---
-title: "성북구 맛집 BEST 10 총정리 (성북동 노포부터 성신여대·안암까지)"
+title: "성북구 맛집 BEST 10 총정리"
 date: 2026-12-22 06:00:00 +0900
 category: 맛집
 group: food

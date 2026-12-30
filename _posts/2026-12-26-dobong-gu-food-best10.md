@@ -1,5 +1,5 @@
 ---
-title: "도봉구 맛집 BEST 10 총정리 (창동·쌍문·방학·도봉역)"
+title: "도봉구 맛집 BEST 10 총정리"
 date: 2026-12-26 11:00:00 +0900
 category: 맛집
 group: food
