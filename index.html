@@ -1,122 +1,90 @@
 ---
 layout: default
 ---
-{% assign savings_posts = site.posts | where: "group", "savings" | sort: "priority" %}
-{% assign car_posts = site.posts | where: "group", "car" | sort: "priority" %}
-{% assign kids_posts = site.posts | where: "group", "kids" | sort: "priority" %}
-{% assign food_posts = site.posts | where: "group", "food" | sort: "priority" %}
-{% assign health_posts = site.posts | where: "group", "health" | sort: "priority" %}
-<div class="home-hero-top">
-  <p class="hero-kicker home-kicker">소다파파가 공유하는 공식자료로 확인한 다양한 생활정보</p>
-  <div class="visit-widget" id="visit-widget" aria-label="방문·읽음 통계">
-    <div class="visit-item"><span class="visit-label">Today</span><strong id="wg-today">-</strong></div>
-    <div class="visit-item"><span class="visit-label">Total</span><strong id="wg-total">-</strong></div>
-    <div class="visit-item"><span class="visit-label">Views</span><strong id="wg-reads">-</strong></div>
+{% assign all_posts = site.posts | sort: "date" | reverse %}
+{% assign savings_posts = site.posts | where: "group", "savings" | size %}
+{% assign car_posts = site.posts | where: "group", "car" | size %}
+{% assign kids_posts = site.posts | where: "group", "kids" | size %}
+{% assign food_posts = site.posts | where: "group", "food" | size %}
+{% assign health_posts = site.posts | where: "group", "health" | size %}
+<main class="home">
+  <div class="canvas-top">
+    <nav class="crumbs" aria-label="위치"><span>홈</span><span class="sep">/</span><span class="here">전체 글</span></nav>
+    <div class="right">
+      <span class="vstats" id="vstats" hidden>
+        <span>Today<strong id="stat-today">-</strong></span><span class="sep">·</span>
+        <span>Total<strong id="stat-total">-</strong></span><span class="sep">·</span>
+        <span>Views<strong id="stat-views">-</strong></span>
+      </span>
+      <span class="total-pill">총 게시물 : {{ site.posts.size }}건</span>
+    </div>
   </div>
-</div>
-<script type="application/json" id="post-paths">{{ site.posts | map: "url" | jsonify }}</script>
 
-<section class="blog-search-box" aria-label="블로그 글 검색">
-  <form id="blog-search-form" class="blog-search-form" autocomplete="off">
-    <svg class="blog-search-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <circle cx="11" cy="11" r="7"/>
-      <path d="M16.5 16.5L21 21"/>
-    </svg>
-    <label class="sr-only" for="blog-search-input">블로그 글 제목·본문 검색</label>
-    <input type="search" id="blog-search-input" class="blog-search-input" placeholder="제목·본문 키워드 검색">
-    <button type="button" id="blog-search-clear" class="blog-search-clear" hidden>초기화</button>
-    <button type="submit" class="blog-search-submit">글 검색</button>
-  </form>
+  <section class="blog-search-box search-row" aria-label="블로그 글 검색">
+    <form id="blog-search-form" class="box-search" role="search" autocomplete="off">
+      <span class="ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>
+      </span>
+      <label class="sr-only" for="blog-search-input">블로그 글 제목·본문 검색</label>
+      <input type="search" id="blog-search-input" class="blog-search-input" placeholder="제목·본문 키워드 검색 — {{ site.posts.size }}건 전체에서 찾기">
+      <button type="button" id="blog-search-clear" class="blog-search-clear" hidden>초기화</button>
+      <button type="submit" class="blog-search-submit">검색</button>
+    </form>
+    <span class="hint">공식자료로 확인한 생활 정보 · 날짜·카테고리·제목 순 1줄 인덱스</span>
+  </section>
   <div id="blog-search-results" class="blog-search-results" hidden aria-live="polite"></div>
-</section>
 
-<div class="filter-bar-wrap" id="filter-bar-wrap">
-  <div class="filter-bar" id="filter-bar" role="group" aria-label="카테고리 필터">
-    <button type="button" class="filter-btn is-active" data-filter="all"><span class="filter-name">전체</span><span class="filter-count">{{ site.posts.size }}</span></button>
-    <button type="button" class="filter-btn" data-filter="savings"><span class="filter-name">절약·지원금</span><span class="filter-count">{{ savings_posts.size }}</span></button>
-    <button type="button" class="filter-btn" data-filter="car"><span class="filter-name">차량관리</span><span class="filter-count">{{ car_posts.size }}</span></button>
-    <button type="button" class="filter-btn" data-filter="kids"><span class="filter-name">육아정보</span><span class="filter-count">{{ kids_posts.size }}</span></button>
-    <button type="button" class="filter-btn" data-filter="food"><span class="filter-name">맛집</span><span class="filter-count">{{ food_posts.size }}</span></button>
-    <button type="button" class="filter-btn" data-filter="health"><span class="filter-name">운동·건강</span><span class="filter-count">{{ health_posts.size }}</span></button>
-  </div>
-  <button type="button" class="filter-scroll-hint" id="filter-scroll-hint" aria-label="더 많은 카테고리 보기" hidden>
-    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
-  </button>
-</div>
+  <div class="canvas-grid">
+    <div class="list-main">
+      <div class="filter-bar-wrap" id="filter-bar-wrap">
+        <div class="filter-bar cat-tabs" id="filter-bar" role="group" aria-label="카테고리 필터">
+          <button type="button" class="filter-btn cat-tab is-active" data-filter="all">전체<span class="n">{{ site.posts.size }}</span></button>
+          <button type="button" class="filter-btn cat-tab" data-filter="savings">생활 절약·지원금<span class="n">{{ savings_posts }}</span></button>
+          <button type="button" class="filter-btn cat-tab" data-filter="car">차량관리<span class="n">{{ car_posts }}</span></button>
+          <button type="button" class="filter-btn cat-tab" data-filter="kids">육아정보<span class="n">{{ kids_posts }}</span></button>
+          <button type="button" class="filter-btn cat-tab" data-filter="food">맛집<span class="n">{{ food_posts }}</span></button>
+          <button type="button" class="filter-btn cat-tab" data-filter="health">운동·건강<span class="n">{{ health_posts }}</span></button>
+        </div>
+        <button type="button" class="filter-scroll-hint" id="filter-scroll-hint" aria-label="더 많은 카테고리 보기" hidden>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
 
-<section class="post-section" data-group="savings" id="savings">
-  <div class="section-header">
-    <h2>생활 절약·지원금</h2>
-    <a class="section-link" href="{{ '/savings/' | relative_url }}">전체 보기 →</a>
-  </div>
-  <div class="post-grid">
-    {% assign savings_posts = site.posts | where: "group", "savings" | sort: "priority" %}
-    {% for post in savings_posts %}
-      {% include post-card.html post=post %}
-    {% endfor %}
-  </div>
-</section>
+      <div class="region-filters" id="region-filters" hidden>
+        <div class="sub-filter-bar-wrap" id="food-sido-wrap" hidden>
+          <div class="sub-filter-bar" id="food-sido-bar" aria-label="시·도 선택"></div>
+          <button type="button" class="filter-scroll-hint" id="food-sido-hint" aria-label="더 많은 시·도 보기" hidden>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+        <div class="sub-filter-bar-wrap sub-filter-bar-nested-wrap" id="food-sigungu-wrap" hidden>
+          <div class="sub-filter-bar sub-filter-bar-nested" id="food-sigungu-bar" aria-label="군·구 선택"></div>
+          <button type="button" class="filter-scroll-hint" id="food-sigungu-hint" aria-label="더 많은 군·구 보기" hidden>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
 
-<section class="post-section" data-group="car" id="car">
-  <div class="section-header">
-    <h2>차량관리</h2>
-    <a class="section-link" href="{{ '/car/' | relative_url }}">전체 보기 →</a>
-  </div>
-  <div class="post-grid">
-    {% assign car_posts = site.posts | where: "group", "car" | sort: "priority" %}
-    {% for post in car_posts %}
-      {% include post-card.html post=post %}
-    {% endfor %}
-  </div>
-</section>
+      <div class="idx" id="idx" role="table" aria-label="전체 글 인덱스">
+        <div class="idx-head" role="row"><span>날짜</span><span>카테고리</span><span>제목</span><span class="ta-r">읽기</span></div>
+        <div id="idx-rows">
+          {% for post in all_posts %}{% assign inc_post = post %}{% include index-row.html %}{% endfor %}
+        </div>
+      </div>
 
-<section class="post-section" data-group="kids" id="kids">
-  <div class="section-header">
-    <h2>육아정보</h2>
-    <a class="section-link" href="{{ '/kids/' | relative_url }}">전체 보기 →</a>
-  </div>
-  <div class="post-grid">
-    {% assign kids_posts = site.posts | where: "group", "kids" | sort: "priority" %}
-    {% for post in kids_posts %}
-      {% include post-card.html post=post %}
-    {% endfor %}
-  </div>
-</section>
+      <div class="idx-foot" id="idx-foot">
+        <span id="idx-count">전체 {{ site.posts.size }}건 중 1–15건 표시 (한 페이지 15건)</span>
+        <nav class="pager" id="pager" aria-label="페이지"></nav>
+      </div>
+      <p class="foot-note">※ Today·Total·Views는 GoatCounter 실측 방문 통계이며, 조회 수치가 없는 항목은 표시하지 않습니다.</p>
+    </div>
 
-<section class="post-section" data-group="food" id="food">
-  <div class="section-header">
-    <h2>맛집</h2>
-    <a class="section-link" href="{{ '/food/' | relative_url }}">전체 보기 →</a>
+    {% include rail.html %}
   </div>
-  <div class="sub-filter-bar-wrap" id="food-sido-wrap" hidden>
-    <div class="sub-filter-bar" id="food-sido-bar" aria-label="시·도 선택"></div>
-    <button type="button" class="filter-scroll-hint" id="food-sido-hint" aria-label="더 많은 시·도 보기" hidden>
-      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
-    </button>
-  </div>
-  <div class="sub-filter-bar-wrap sub-filter-bar-nested-wrap" id="food-sigungu-wrap" hidden>
-    <div class="sub-filter-bar sub-filter-bar-nested" id="food-sigungu-bar" aria-label="군·구 선택"></div>
-    <button type="button" class="filter-scroll-hint" id="food-sigungu-hint" aria-label="더 많은 군·구 보기" hidden>
-      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
-    </button>
-  </div>
-  <div class="post-grid">
-    {% assign food_posts = site.posts | where: "group", "food" | sort: "priority" %}
-    {% for post in food_posts %}
-      {% include post-card.html post=post %}
-    {% endfor %}
-  </div>
-</section>
+</main>
 
-<section class="post-section" data-group="health" id="health">
-  <div class="section-header">
-    <h2>운동·건강</h2>
-    <a class="section-link" href="{{ '/health/' | relative_url }}">전체 보기 →</a>
-  </div>
-  <div class="post-grid">
-    {% assign health_posts = site.posts | where: "group", "health" | sort: "priority" %}
-    {% for post in health_posts %}
-      {% include post-card.html post=post %}
-    {% endfor %}
-  </div>
-</section>
+<script type="application/json" id="post-index">[
+{%- for post in all_posts -%}
+{"url":{{ post.url | relative_url | jsonify }},"title":{{ post.title | jsonify }},"group":{{ post.group | jsonify }},"category":{{ post.category | jsonify }},"date":{{ post.date | date: "%Y.%m.%d" | jsonify }}}{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
+]</script>

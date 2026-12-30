@@ -20,23 +20,29 @@ layout: default
   {% assign group_url = '/' %}
   {% assign group_label = '전체 글' %}
 {% endif %}
+{% assign read_min = page.content | strip_html | remove: " " | size | divided_by: 500 | plus: 1 %}
 <article class="post">
-  <header class="post-header">
-    <nav class="breadcrumb" aria-label="위치">
-      <a href="{{ '/' | relative_url }}">홈</a>
-      <span aria-hidden="true">›</span>
-      <a href="{{ group_url | relative_url }}">{{ group_label }}</a>
-      <span aria-hidden="true">›</span>
-      <span aria-current="page">{{ page.title | truncate: 30 }}</span>
+  <div class="canvas-top">
+    <nav class="crumbs" aria-label="위치">
+      <a href="{{ '/' | relative_url }}">홈</a><span class="sep">/</span>
+      <a href="{{ group_url | relative_url }}">{{ group_label }}</a><span class="sep">/</span>
+      <span class="here">{{ page.title | truncate: 28 }}</span>
     </nav>
-    <div class="badges">
-      <span class="badge badge-cat badge-{{ page.group }}">{{ page.category }}</span>
+    <div class="right">
+      <span class="total-pill">총 게시물 : {{ site.posts.size }}건</span>
     </div>
+  </div>
+
+  <header class="post-header">
+    <p class="eyebrow">
+      <a href="{{ group_url | relative_url }}">{{ group_label }}</a>
+      {% if page.region_sido %}<span class="sep">·</span><span class="region">{{ page.region_sido }} {{ page.region_sigungu }}</span>{% endif %}
+    </p>
     <h1>{{ page.title }}</h1>
     <p class="post-meta">
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y년 %m월 %d일" }}</time>
-      <span aria-hidden="true">·</span> 약 {{ page.content | strip_html | remove: " " | size | divided_by: 500 | plus: 1 }}분 읽기
-      <span aria-hidden="true">·</span> <span class="post-view" data-view-path="{{ page.url }}">조회 -</span>
+      <span class="sep" aria-hidden="true">·</span> 약 {{ read_min }}분 읽기
+      <span class="sep" aria-hidden="true">·</span> <span class="post-view" data-view-path="{{ page.url }}">조회 -</span>
     </p>
     {% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
   </header>
@@ -52,26 +58,38 @@ layout: default
 
   <aside class="post-note">
     {% if page.group == "kids" %}
-    <p><strong>확인 기준</strong> · 이 글은 2026년 12월 22일 공개된 공식 안내를 바탕으로 정리한 일반 정보입니다. 운영 일정·요금은 날씨와 현장 사정에 따라 바뀔 수 있으니 방문 전 공식 누리집의 최신 공지를 꼭 확인하세요.</p>
+    <p><strong class="note-label">확인 기준</strong> 이 글은 {{ page.date | date: "%Y년 %m월 %d일" }} 공개된 공식 안내를 바탕으로 정리한 일반 정보입니다. 운영 일정·요금은 날씨와 현장 사정에 따라 바뀔 수 있으니 방문 전 공식 누리집의 최신 공지를 꼭 확인하세요.</p>
     {% elsif page.group == "food" %}
-    <p><strong>확인 기준</strong> · 이 글은 2026년 12월 22일 기준 공개된 메뉴·지도 정보를 바탕으로 정리한 일반 정보입니다. 영업시간·가격·휴무일은 매장 사정과 계절에 따라 바뀔 수 있으니 방문 전 지도 앱(네이버 지도·카카오맵)의 최신 정보를 꼭 확인하세요.</p>
+    <p><strong class="note-label">확인 기준</strong> 이 글은 {{ page.date | date: "%Y년 %m월 %d일" }} 기준 공개된 메뉴·지도 정보를 바탕으로 정리한 일반 정보입니다. 영업시간·가격·휴무일은 매장 사정과 계절에 따라 바뀔 수 있으니 방문 전 지도 앱(네이버 지도·카카오맵)의 최신 정보를 꼭 확인하세요.</p>
     {% elsif page.group == "health" %}
-    <p><strong>확인 기준</strong> · 이 글은 질병관리청 국가건강정보포털·세계보건기구(WHO) 등 공개된 건강·운동 안내를 바탕으로 정리한 일반 정보입니다. 개인의 건강 상태에 따라 알맞은 운동 강도와 방법이 다르므로, 통증이나 기저질환이 있다면 의사·운동 전문가와 상담하세요.</p>
+    <p><strong class="note-label">확인 기준</strong> 이 글은 질병관리청 국가건강정보포털·세계보건기구(WHO) 등 공개된 건강·운동 안내를 바탕으로 정리한 일반 정보입니다. 개인의 건강 상태에 따라 알맞은 운동 강도와 방법이 다르므로, 통증이나 기저질환이 있다면 의사·운동 전문가와 상담하세요.</p>
     {% else %}
-    <p><strong>확인 기준</strong> · 이 글은 2026년 12월 22일 공개된 공식 안내를 바탕으로 정리한 일반 정보입니다. 제도·금액·일정은 바뀔 수 있으니 실제 신청·납부 전에 공식 누리집의 최신 공지를 꼭 확인하세요.</p>
+    <p><strong class="note-label">확인 기준</strong> 이 글은 {{ page.date | date: "%Y년 %m월 %d일" }} 공개된 공식 안내를 바탕으로 정리한 일반 정보입니다. 제도·금액·일정은 바뀔 수 있으니 실제 신청·납부 전에 공식 누리집의 최신 공지를 꼭 확인하세요.</p>
     {% endif %}
   </aside>
 
+  {% assign siblings = site.posts | where: "group", page.group | sort: "priority" %}
+  {% assign sib_total = siblings.size %}
+  {% assign cur_idx = 0 %}
+  {% for p in siblings %}{% if p.url == page.url %}{% assign cur_idx = forloop.index0 %}{% endif %}{% endfor %}
+  {% assign sib_start = cur_idx | minus: 5 %}
+  {% if sib_start < 0 %}{% assign sib_start = 0 %}{% endif %}
+  {% assign sib_end = sib_start | plus: 12 %}
+  {% assign sib_shown_end = sib_end %}
+  {% if sib_shown_end > sib_total %}{% assign sib_shown_end = sib_total %}{% endif %}
+  {% assign sib_shown = sib_shown_end | minus: sib_start %}
   <nav class="siblings" aria-label="같은 그룹의 다른 글">
-    <h2 class="siblings-title">{{ group_label }} 다른 글</h2>
+    <div class="siblings-head">
+      <h2 class="siblings-title">{{ group_label }} 다른 글</h2>
+      <span class="siblings-count">전체 {{ sib_total }}편 중 {{ sib_shown }}편</span>
+    </div>
     <ol class="siblings-list">
-      {% assign siblings = site.posts | where: "group", page.group | sort: "priority" %}
-      {% for p in siblings %}
+      {% for p in siblings %}{% if forloop.index0 >= sib_start and forloop.index0 < sib_end %}
       <li{% if p.url == page.url %} class="is-current" aria-current="page"{% endif %}>
         <span class="siblings-num">{{ p.priority }}</span>
         <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
       </li>
-      {% endfor %}
+      {% endif %}{% endfor %}
     </ol>
     <p class="siblings-back"><a href="{{ group_url | relative_url }}">{{ group_label }} 전체 목록 보기 →</a></p>
   </nav>

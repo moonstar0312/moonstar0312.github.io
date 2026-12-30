@@ -1,0 +1,45 @@
+{% assign rail_urls = "/2026/12/22/2027-car-tax-annual-payment/|/2026/12/22/indoor-kids-outing-top10-winter/|/2026/12/22/car-consumables-replacement-cycle/|/2026/12/22/free-cheap-childrens-museum-science-guide/|/2026/12/22/cabin-air-filter-self-replacement/" | split: "|" %}
+<aside class="rail" aria-label="우측 메뉴">
+  <section class="rail-box">
+    <h3>인기 TOP 5</h3>
+    <div class="rail-body">
+      <ol class="top5" id="top5">
+        {% for u in rail_urls %}{% assign tp = site.posts | where: "url", u | first %}{% if tp %}
+        <li><span class="rn">{{ forloop.index }}</span><div><a href="{{ tp.url | relative_url }}">{{ tp.title }}</a><div class="tm">{{ tp.category }} · {{ tp.date | date: "%Y.%m.%d" }}</div></div></li>
+        {% endif %}{% endfor %}
+      </ol>
+    </div>
+  </section>
+
+  <section class="rail-box">
+    <h3>인기 검색어</h3>
+    <div class="rail-body">
+      <ol class="search-terms">
+        <li><button type="button" class="term" data-q="자동차세 연납"><span class="rk">1</span><span class="tx">자동차세 연납</span></button></li>
+        <li><button type="button" class="term" data-q="실내 나들이"><span class="rk">2</span><span class="tx">실내 나들이</span></button></li>
+        <li><button type="button" class="term" data-q="미환급금"><span class="rk">3</span><span class="tx">미환급금</span></button></li>
+        <li><button type="button" class="term" data-q="성북구 주차"><span class="rk">4</span><span class="tx">성북구 주차</span></button></li>
+        <li><button type="button" class="term" data-q="소모품 교체주기"><span class="rk">5</span><span class="tx">소모품 교체주기</span></button></li>
+        <li><button type="button" class="term" data-q="연말정산"><span class="rk">6</span><span class="tx">연말정산</span></button></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="rail-box">
+    <h3>자주 찾는 태그</h3>
+    <div class="rail-body">
+      <div class="tag-chips">
+        <button type="button" class="tag-chip" data-q="자동차세">#자동차세</button>
+        <button type="button" class="tag-chip" data-q="연말정산">#연말정산</button>
+        <button type="button" class="tag-chip" data-q="실내 나들이">#실내나들이</button>
+        <button type="button" class="tag-chip" data-q="주차 가능">#주차가능</button>
+        <button type="button" class="tag-chip" data-q="노포">#노포</button>
+        <button type="button" class="tag-chip" data-q="칼국수">#칼국수</button>
+        <button type="button" class="tag-chip" data-q="눈썰매장">#눈썰매장</button>
+        <button type="button" class="tag-chip" data-q="소모품">#소모품</button>
+        <button type="button" class="tag-chip" data-q="홈트">#홈트</button>
+        <button type="button" class="tag-chip" data-q="지원금">#지원금</button>
+      </div>
+    </div>
+  </section>
+</aside>

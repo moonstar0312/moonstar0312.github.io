@@ -24,66 +24,126 @@
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
-  <meta name="theme-color" content="#1e3a5f">
+  <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
   <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
   {% feed_meta %}
+  {% assign cur_group = page.group | default: page.group_key %}
+  {% assign savings_n = site.posts | where: "group", "savings" | size %}
+  {% assign car_n = site.posts | where: "group", "car" | size %}
+  {% assign kids_n = site.posts | where: "group", "kids" | size %}
+  {% assign health_n = site.posts | where: "group", "health" | size %}
+  {% assign food_posts_all = site.posts | where: "group", "food" %}
+  {% assign food_n = food_posts_all | size %}
+  {% assign food_seoul = food_posts_all | where: "region_sido", "서울" %}
+  {% assign food_incheon = food_posts_all | where: "region_sido", "인천" %}
+  {% assign seongbuk_n = food_seoul | where: "region_sigungu", "성북구" | size %}
+  {% assign nowon_n = food_seoul | where: "region_sigungu", "노원구" | size %}
+  {% assign gangbuk_n = food_seoul | where: "region_sigungu", "강북구" | size %}
+  {% assign dobong_n = food_seoul | where: "region_sigungu", "도봉구" | size %}
+  {% assign yeonsu_n = food_incheon | where: "region_sigungu", "연수구" | size %}
 </head>
-<body class="{% if page.layout == 'post' %}is-post{% elsif page.layout == 'page' %}is-page{% endif %}">
+<body class="{% if page.url == '/' %}is-home{% elsif page.layout == 'post' %}is-post{% elsif page.layout == 'group' %}is-group is-group-{{ page.group_key }}{% elsif page.layout == 'page' %}is-page{% endif %}">
   <a class="skip-link" href="#main">본문 바로가기</a>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} 홈">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 64 64" width="20" height="20" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M36.5 16.5a15.5 15.5 0 1 0 11 26.2A12.5 12.5 0 0 1 36.5 16.5Z" fill="#ffffff"/>
-            <path d="M44.5 14l1.5 4.2 4.2 1.5-4.2 1.5-1.5 4.2-1.5-4.2-4.2-1.5 4.2-1.5L44.5 14Z" fill="#fde68a"/>
-          </svg>
-        </span>
-        <span class="brand-text">{{ site.title }}</span>
-      </a>
-      <nav class="site-nav" aria-label="주요 메뉴">
-        <a href="{{ '/' | relative_url }}">홈</a>
-        <a href="{{ '/about/' | relative_url }}">소개</a>
-        <a href="{{ '/privacy/' | relative_url }}">개인정보처리방침</a>
-        <a href="{{ '/contact/' | relative_url }}">문의</a>
-      </nav>
-      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="다크 모드로 전환" title="라이트/다크 전환">
-        <span class="theme-toggle-icon" aria-hidden="true">🌙</span>
-      </button>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="카테고리 내비게이션">
+      <div class="side-head">
+        <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} 홈">
+          <span class="brand-mark" aria-hidden="true">소</span>
+          <span class="brand-text">
+            <span class="brand-name">{{ site.title }}</span>
+            <span class="brand-tag">공식자료로 확인한 생활정보</span>
+          </span>
+        </a>
+        <button type="button" class="side-close" id="side-close" aria-label="메뉴 닫기">✕</button>
+      </div>
+
+      <p class="side-label">문서</p>
+      <ul class="side-nav">
+        <li><a href="{{ '/' | relative_url }}" data-side="all" class="{% if page.url == '/' %}on{% endif %}"><span class="chev">▾</span><span class="ico">全</span>전체 글<span class="n">{{ site.posts.size }}</span></a></li>
+      </ul>
+
+      <p class="side-label">카테고리</p>
+      <ul class="side-nav" id="side-cats">
+        <li><a href="{{ '/savings/' | relative_url }}" data-side="savings" class="{% if cur_group == 'savings' %}on{% endif %}"><span class="chev">›</span><span class="ico">절</span>생활 절약·지원금<span class="n">{{ savings_n }}</span></a></li>
+        <li><a href="{{ '/car/' | relative_url }}" data-side="car" class="{% if cur_group == 'car' %}on{% endif %}"><span class="chev">›</span><span class="ico">차</span>차량관리<span class="n">{{ car_n }}</span></a></li>
+        <li><a href="{{ '/kids/' | relative_url }}" data-side="kids" class="{% if cur_group == 'kids' %}on{% endif %}"><span class="chev">›</span><span class="ico">육</span>육아정보<span class="n">{{ kids_n }}</span></a></li>
+        <li class="has-sub" id="food-nav">
+          <div class="side-row">
+            <button type="button" class="side-chev" id="food-acc" aria-expanded="{% if cur_group == 'food' %}true{% else %}false{% endif %}" aria-controls="food-sub" aria-label="맛집 세부 지역 펼치기">{% if cur_group == 'food' %}∨{% else %}›{% endif %}</button>
+            <a href="{{ '/food/' | relative_url }}" data-side="food" class="{% if cur_group == 'food' %}on{% endif %}"><span class="ico">맛</span>맛집<span class="n">{{ food_n }}</span></a>
+          </div>
+          <ul class="side-sub" id="food-sub"{% unless cur_group == 'food' %} hidden{% endunless %}>
+            <li><a href="{{ '/food/' | relative_url }}?sido=서울&sigungu=성북구" data-region-link data-sido="서울" data-sigungu="성북구"><span>서울 성북구</span><span class="n">{{ seongbuk_n }}</span></a></li>
+            <li><a href="{{ '/food/' | relative_url }}?sido=서울&sigungu=노원구" data-region-link data-sido="서울" data-sigungu="노원구"><span>서울 노원구</span><span class="n">{{ nowon_n }}</span></a></li>
+            <li><a href="{{ '/food/' | relative_url }}?sido=서울&sigungu=강북구" data-region-link data-sido="서울" data-sigungu="강북구"><span>서울 강북구</span><span class="n">{{ gangbuk_n }}</span></a></li>
+            <li><a href="{{ '/food/' | relative_url }}?sido=서울&sigungu=도봉구" data-region-link data-sido="서울" data-sigungu="도봉구"><span>서울 도봉구</span><span class="n">{{ dobong_n }}</span></a></li>
+            <li><a href="{{ '/food/' | relative_url }}?sido=인천&sigungu=연수구" data-region-link data-sido="인천" data-sigungu="연수구"><span>인천 연수구</span><span class="n">{{ yeonsu_n }}</span></a></li>
+          </ul>
+        </li>
+        <li><a href="{{ '/health/' | relative_url }}" data-side="health" class="{% if cur_group == 'health' %}on{% endif %}"><span class="chev">›</span><span class="ico">운</span>운동·건강<span class="n">{{ health_n }}</span></a></li>
+      </ul>
+
+      <div class="side-foot">
+        <div class="links">
+          <a href="{{ '/about/' | relative_url }}">소개</a>
+          <a href="{{ '/privacy/' | relative_url }}">방침</a>
+          <a href="{{ '/contact/' | relative_url }}">문의</a>
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="다크 모드로 전환" title="라이트/다크 전환"><span class="theme-toggle-icon" aria-hidden="true">🌙</span></button>
+        </div>
+      </div>
+    </aside>
+
+    <div class="canvas">
+      <header class="mobile-bar">
+        <button type="button" class="menu-btn" id="menu-btn" aria-label="메뉴 열기" aria-controls="sidebar" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <a class="mb-brand" href="{{ '/' | relative_url }}"><span class="mb-mark" aria-hidden="true">소</span>{{ site.title }}</a>
+        <button type="button" class="theme-toggle theme-toggle-mobile" aria-label="다크 모드로 전환" title="라이트/다크 전환"><span class="theme-toggle-icon" aria-hidden="true">🌙</span></button>
+      </header>
+
+      <div id="main" class="canvas-content">
+        {{ content }}
+      </div>
+
+      <footer class="site-footer">
+        <div class="footer-row">
+          <nav class="footer-nav" aria-label="바닥글 메뉴">
+            <a href="{{ '/' | relative_url }}">홈</a>
+            <a href="{{ '/savings/' | relative_url }}">생활 절약·지원금</a>
+            <a href="{{ '/car/' | relative_url }}">차량관리</a>
+            <a href="{{ '/kids/' | relative_url }}">육아정보</a>
+            <a href="{{ '/food/' | relative_url }}">맛집</a>
+            <a href="{{ '/health/' | relative_url }}">운동·건강</a>
+            <a href="{{ '/about/' | relative_url }}">소개</a>
+            <a href="{{ '/privacy/' | relative_url }}">개인정보처리방침</a>
+            <a href="{{ '/contact/' | relative_url }}">문의</a>
+          </nav>
+          <p class="site-stats" id="site-stats" aria-label="방문자 조회수">
+            <span>오늘 <strong id="views-today">-</strong></span>
+            <span aria-hidden="true">·</span>
+            <span>전체 <strong id="views-total">-</strong></span>
+          </p>
+        </div>
+        <p class="footer-note">이 블로그의 글은 공개된 공식 안내를 바탕으로 정리한 일반 정보입니다. 제도·금액·일정은 변경될 수 있으므로 실제 신청·납부 전에는 반드시 해당 기관의 최신 공지와 본인 조건을 확인하세요.</p>
+        <p class="copyright">© {{ site.time | date: "%Y" }} {{ site.title }}</p>
+      </footer>
     </div>
-  </header>
-  <main id="main" class="wrap">
-    {{ content }}
-  </main>
-  <footer class="site-footer">
-    <div class="wrap">
-      <p class="footer-nav">
-        <a href="{{ '/' | relative_url }}">홈</a>
-        <a href="{{ '/savings/' | relative_url }}">생활 절약·지원금</a>
-        <a href="{{ '/car/' | relative_url }}">차량관리</a>
-        <a href="{{ '/kids/' | relative_url }}">육아정보</a>
-        <a href="{{ '/food/' | relative_url }}">맛집</a>
-        <a href="{{ '/health/' | relative_url }}">운동·건강</a>
-        <a href="{{ '/about/' | relative_url }}">소개</a>
-        <a href="{{ '/privacy/' | relative_url }}">개인정보처리방침</a>
-        <a href="{{ '/contact/' | relative_url }}">문의</a>
-      </p>
-      <p class="site-stats" id="site-stats" aria-label="방문자 조회수">
-        <span>오늘 <strong id="views-today">-</strong></span>
-        <span class="site-stats-sep" aria-hidden="true">·</span>
-        <span>전체 <strong id="views-total">-</strong></span>
-      </p>
-      <p class="footer-note">이 블로그의 글은 공개된 공식 안내를 바탕으로 정리한 일반 정보입니다. 제도·금액·일정은 변경될 수 있으므로 실제 신청·납부 전에는 반드시 해당 기관의 최신 공지와 본인 조건을 확인하세요.</p>
-      <p class="copyright">© {{ site.time | date: "%Y" }} {{ site.title }}</p>
-    </div>
-  </footer>
+  </div>
+
+  <div class="side-overlay" id="side-overlay" hidden></div>
   {% assign back_fallback = '/' %}
   {% if page.group == "savings" %}{% assign back_fallback = '/savings/' %}
   {% elsif page.group == "car" %}{% assign back_fallback = '/car/' %}
   {% elsif page.group == "kids" %}{% assign back_fallback = '/kids/' %}
   {% elsif page.group == "food" %}{% assign back_fallback = '/food/' %}
   {% elsif page.group == "health" %}{% assign back_fallback = '/health/' %}
+  {% elsif page.group_key == "savings" %}{% assign back_fallback = '/savings/' %}
+  {% elsif page.group_key == "car" %}{% assign back_fallback = '/car/' %}
+  {% elsif page.group_key == "kids" %}{% assign back_fallback = '/kids/' %}
+  {% elsif page.group_key == "food" %}{% assign back_fallback = '/food/' %}
+  {% elsif page.group_key == "health" %}{% assign back_fallback = '/health/' %}
   {% endif %}
   {% unless page.url == '/' %}
   <button type="button" class="floating-back-btn" id="floating-back-btn" data-fallback-url="{{ back_fallback | relative_url }}" aria-label="이전 페이지로 돌아가기">
