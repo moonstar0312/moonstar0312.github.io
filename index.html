@@ -20,22 +20,21 @@ layout: default
     </div>
   </div>
 
-  <section class="blog-search-box search-row" aria-label="블로그 글 검색">
-    <form id="blog-search-form" class="box-search" role="search" autocomplete="off">
-      <span class="ico" aria-hidden="true">
-        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>
-      </span>
-      <label class="sr-only" for="blog-search-input">블로그 글 제목·본문 검색</label>
-      <input type="search" id="blog-search-input" class="blog-search-input" placeholder="제목·본문 키워드 검색 — {{ site.posts.size }}건 전체에서 찾기">
-      <button type="button" id="blog-search-clear" class="blog-search-clear" hidden>초기화</button>
-      <button type="submit" class="blog-search-submit">검색</button>
-    </form>
-    <span class="hint">공식자료로 확인한 생활 정보 · 날짜·카테고리·제목 순 1줄 인덱스</span>
-  </section>
-  <div id="blog-search-results" class="blog-search-results" hidden aria-live="polite"></div>
-
   <div class="canvas-grid">
     <div class="list-main">
+      <section class="blog-search-box search-row" aria-label="블로그 글 검색">
+        <form id="blog-search-form" class="box-search" role="search" autocomplete="off">
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>
+          </span>
+          <label class="sr-only" for="blog-search-input">블로그 글 제목·본문 검색</label>
+          <input type="search" id="blog-search-input" class="blog-search-input" placeholder="제목·본문·가게명 검색">
+          <button type="button" id="blog-search-clear" class="blog-search-clear" hidden>초기화</button>
+          <button type="submit" class="blog-search-submit">검색</button>
+        </form>
+      </section>
+      <div id="blog-search-results" class="blog-search-results" hidden aria-live="polite"></div>
+
       <div class="filter-bar-wrap" id="filter-bar-wrap">
         <div class="filter-bar cat-tabs" id="filter-bar" role="group" aria-label="카테고리 필터">
           <button type="button" class="filter-btn cat-tab is-active" data-filter="all">전체<span class="n">{{ site.posts.size }}</span></button>
@@ -66,17 +65,15 @@ layout: default
       </div>
 
       <div class="idx" id="idx" role="table" aria-label="전체 글 인덱스">
-        <div class="idx-head" role="row"><span>날짜</span><span>카테고리</span><span>제목</span><span class="ta-r">읽기</span></div>
+        <div class="idx-head" role="row"><span>카테고리</span><span>제목</span></div>
         <div id="idx-rows">
           {% for post in all_posts %}{% assign inc_post = post %}{% include index-row.html %}{% endfor %}
         </div>
       </div>
 
       <div class="idx-foot" id="idx-foot">
-        <span id="idx-count">전체 {{ site.posts.size }}건 중 1–15건 표시 (한 페이지 15건)</span>
         <nav class="pager" id="pager" aria-label="페이지"></nav>
       </div>
-      <p class="foot-note">※ Today·Total·Views는 GoatCounter 실측 방문 통계이며, 조회 수치가 없는 항목은 표시하지 않습니다.</p>
     </div>
 
     {% include rail.html %}

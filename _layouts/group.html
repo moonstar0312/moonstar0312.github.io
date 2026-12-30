@@ -61,14 +61,13 @@ layout: default
       {% endif %}
 
       <div class="idx" id="idx" role="table" aria-label="{{ page.title }} 글 인덱스">
-        <div class="idx-head" role="row"><span>날짜</span><span>카테고리</span><span>제목</span><span class="ta-r">읽기</span></div>
+        <div class="idx-head" role="row"><span>카테고리</span><span>제목</span></div>
         <div id="idx-rows">
           {% for post in group_posts %}{% assign inc_post = post %}{% include index-row.html %}{% endfor %}
         </div>
       </div>
 
       <div class="idx-foot" id="idx-foot">
-        <span id="idx-count">{{ page.title }} {{ group_posts.size }}건 중 1–15건 표시 (한 페이지 15건)</span>
         <nav class="pager" id="pager" aria-label="페이지"></nav>
       </div>
     </div>

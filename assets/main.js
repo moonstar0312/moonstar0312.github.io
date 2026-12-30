@@ -119,7 +119,6 @@
   var rowsRoot = $('#idx-rows');
   var rows = rowsRoot ? $$('.idx-row', rowsRoot) : [];
   var pagerEl = $('#pager');
-  var countEl = $('#idx-count');
   var filterBtns = $$('.filter-btn[data-filter]');
   var filterBarWrap = $('#filter-bar-wrap');
   var filterBar = $('#filter-bar');
@@ -131,7 +130,6 @@
   var sigunguWrap = $('#food-sigungu-wrap');
   var sigunguBar = $('#food-sigungu-bar');
   var sigunguHint = $('#food-sigungu-hint');
-  var footNote = $('.foot-note');
 
   var syncFbHint = attachScrollHint(filterBarWrap, filterBar, filterHint);
   var syncSidoHint = attachScrollHint(sidoWrap, sidoBar, sidoHint);
@@ -249,23 +247,16 @@
     return true;
   };
 
+  var PAGE_BLOCK = 10;
   var buildPages = function (totalPages, page) {
     var pages = [];
-    if (totalPages <= 6) {
+    if (totalPages <= PAGE_BLOCK) {
       for (var p = 1; p <= totalPages; p++) pages.push(p);
       return pages;
     }
-    var s = Math.max(1, Math.min(page - 1, totalPages - 3));
-    var e = s + 3;
-    if (s > 1) {
-      pages.push(1);
-      if (s > 2) pages.push('…');
-    }
-    for (var q = s; q <= e; q++) pages.push(q);
-    if (e < totalPages) {
-      if (e < totalPages - 1) pages.push('…');
-      pages.push(totalPages);
-    }
+    var blockStart = Math.floor((page - 1) / PAGE_BLOCK) * PAGE_BLOCK + 1;
+    var blockEnd = Math.min(blockStart + PAGE_BLOCK - 1, totalPages);
+    for (var q = blockStart; q <= blockEnd; q++) pages.push(q);
     return pages;
   };
 
@@ -339,13 +330,6 @@
     var to = Math.min(total, from + PER);
     for (var i = from; i < to; i++) list[i].hidden = false;
 
-    if (countEl) {
-      if (!total) {
-        countEl.textContent = filterLabel() + ' 0건';
-      } else {
-        countEl.textContent = filterLabel() + ' ' + total + '건 중 ' + (from + 1) + '–' + to + '건 표시 (한 페이지 ' + PER + '건)';
-      }
-    }
     renderPager(totalPages);
     syncTabs();
     syncSidebar();
@@ -452,22 +436,14 @@
   var statTotal = $('#stat-total');
   var statViews = $('#stat-views');
   var vstats = $('#vstats');
-  var viewsTodayEl = $('#views-today');
-  var viewsTotalEl = $('#views-total');
 
   var totalP = fetchCount('TOTAL', '');
   var todayP = fetchCount('TOTAL', 'start=' + getKstToday());
   totalP.then(function (v) {
-    if (v !== null) {
-      if (statTotal) statTotal.textContent = v;
-      if (viewsTotalEl) viewsTotalEl.textContent = v;
-    }
+    if (v !== null && statTotal) statTotal.textContent = v;
   });
   todayP.then(function (v) {
-    if (v !== null) {
-      if (statToday) statToday.textContent = v;
-      if (viewsTodayEl) viewsTodayEl.textContent = v;
-    }
+    if (v !== null && statToday) statToday.textContent = v;
   });
   Promise.all([totalP, todayP]).then(function (vals) {
     if ((vals[0] !== null || vals[1] !== null) && vstats) vstats.hidden = false;
@@ -559,10 +535,24 @@
         li.appendChild(a);
         tocList.appendChild(li);
       });
-      if (tocCount) tocCount.textContent = '(' + h2Headings.length + '개 항목 · 펼쳐보기)';
+      var syncTocLabel = function () {
+        if (tocCount) tocCount.textContent = '(' + h2Headings.length + '개 항목 · ' + (toc.open ? '접기' : '펼쳐보기') + ')';
+      };
+      toc.addEventListener('toggle', syncTocLabel);
+      syncTocLabel();
       toc.hidden = false;
     }
   }
+
+  /* ── Content tables: mobile-only scroll hint wrapper ── */
+  $$('.post-content table').forEach(function (table) {
+    if (table.parentElement && table.parentElement.classList.contains('table-scroll-wrap')) return;
+    var wrap = document.createElement('div');
+    wrap.className = 'table-scroll-wrap';
+    wrap.setAttribute('data-scroll-hint', '↔ 좌우로 밀어 전체 보기');
+    table.parentNode.insertBefore(wrap, table);
+    wrap.appendChild(table);
+  });
 
   /* ── External links & map buttons ─────── */
   var MAP_ICONS = {
@@ -654,13 +644,11 @@
       hide(regionFilters, true);
       hide($('#idx'), true);
       hide($('#idx-foot'), true);
-      hide(footNote, true);
     } else {
       hide(filterBarWrap, false);
       hide(regionFilters, !(isFoodGroup || state.cat === 'food'));
       hide($('#idx'), false);
       hide($('#idx-foot'), false);
-      hide(footNote, false);
       if (typeof syncFbHint === 'function') setTimeout(syncFbHint, 0);
     }
   };
@@ -778,6 +766,13 @@
       bsClear.addEventListener('click', function () {
         bsInput.value = '';
         runSearch('');
+        try {
+          var cleanUrl = new URL(window.location.href);
+          if (cleanUrl.searchParams.has('q')) {
+            cleanUrl.searchParams.delete('q');
+            window.history.replaceState(null, '', cleanUrl.pathname + (cleanUrl.search ? cleanUrl.search : '') + cleanUrl.hash);
+          }
+        } catch (e) {}
         bsInput.focus();
       });
     }

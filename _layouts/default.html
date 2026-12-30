@@ -67,7 +67,6 @@
     <aside class="sidebar" id="sidebar" aria-label="카테고리 내비게이션">
       <div class="side-head">
         <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} 홈">
-          <span class="brand-mark" aria-hidden="true">소</span>
           <span class="brand-text">
             <span class="brand-name">{{ site.title }}</span>
             <span class="brand-tag">공식자료로 확인한 생활정보</span>
@@ -78,18 +77,18 @@
 
       <p class="side-label">문서</p>
       <ul class="side-nav">
-        <li><a href="{{ '/' | relative_url }}" data-side="all" class="{% if page.url == '/' %}on{% endif %}"><span class="chev">▾</span><span class="ico">全</span>전체 글<span class="n">{{ site.posts.size }}</span></a></li>
+        <li><a href="{{ '/' | relative_url }}" data-side="all" class="{% if page.url == '/' %}on{% endif %}"><span class="chev">▾</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></span>전체 글<span class="n">{{ site.posts.size }}</span></a></li>
       </ul>
 
       <p class="side-label">카테고리</p>
       <ul class="side-nav" id="side-cats">
-        <li><a href="{{ '/savings/' | relative_url }}" data-side="savings" class="{% if cur_group == 'savings' %}on{% endif %}"><span class="chev">›</span><span class="ico">절</span>생활 절약·지원금<span class="n">{{ savings_n }}</span></a></li>
-        <li><a href="{{ '/car/' | relative_url }}" data-side="car" class="{% if cur_group == 'car' %}on{% endif %}"><span class="chev">›</span><span class="ico">차</span>차량관리<span class="n">{{ car_n }}</span></a></li>
-        <li><a href="{{ '/kids/' | relative_url }}" data-side="kids" class="{% if cur_group == 'kids' %}on{% endif %}"><span class="chev">›</span><span class="ico">육</span>육아정보<span class="n">{{ kids_n }}</span></a></li>
+        <li><a href="{{ '/savings/' | relative_url }}" data-side="savings" class="{% if cur_group == 'savings' %}on{% endif %}"><span class="chev">›</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/></svg></span>생활 절약·지원금<span class="n">{{ savings_n }}</span></a></li>
+        <li><a href="{{ '/car/' | relative_url }}" data-side="car" class="{% if cur_group == 'car' %}on{% endif %}"><span class="chev">›</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg></span>차량관리<span class="n">{{ car_n }}</span></a></li>
+        <li><a href="{{ '/kids/' | relative_url }}" data-side="kids" class="{% if cur_group == 'kids' %}on{% endif %}"><span class="chev">›</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0"/><path d="M9 9.5h.01"/><path d="M15 9.5h.01"/></svg></span>육아정보<span class="n">{{ kids_n }}</span></a></li>
         <li class="has-sub" id="food-nav">
           <div class="side-row">
             <button type="button" class="side-chev" id="food-acc" aria-expanded="{% if cur_group == 'food' %}true{% else %}false{% endif %}" aria-controls="food-sub" aria-label="맛집공유 세부 지역 펼치기">{% if cur_group == 'food' %}∨{% else %}›{% endif %}</button>
-            <a href="{{ '/food/' | relative_url }}" data-side="food" class="{% if cur_group == 'food' %}on{% endif %}"><span class="ico">맛</span>맛집공유<span class="n">{{ food_n }}</span></a>
+            <a href="{{ '/food/' | relative_url }}" data-side="food" class="{% if cur_group == 'food' %}on{% endif %}"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h1a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></span>맛집공유<span class="n">{{ food_n }}</span></a>
           </div>
           <ul class="side-sub side-prov-list" id="food-sub"{% unless cur_group == 'food' %} hidden{% endunless %}>
             <li class="side-prov" data-prov="서울">
@@ -115,7 +114,7 @@
             </li>
           </ul>
         </li>
-        <li><a href="{{ '/health/' | relative_url }}" data-side="health" class="{% if cur_group == 'health' %}on{% endif %}"><span class="chev">›</span><span class="ico">운</span>운동·건강<span class="n">{{ health_n }}</span></a></li>
+        <li><a href="{{ '/health/' | relative_url }}" data-side="health" class="{% if cur_group == 'health' %}on{% endif %}"><span class="chev">›</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span>운동·건강<span class="n">{{ health_n }}</span></a></li>
       </ul>
 
       <div class="side-foot">
@@ -133,7 +132,7 @@
         <button type="button" class="menu-btn" id="menu-btn" aria-label="메뉴 열기" aria-controls="sidebar" aria-expanded="false">
           <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
-        <a class="mb-brand" href="{{ '/' | relative_url }}"><span class="mb-mark" aria-hidden="true">소</span>{{ site.title }}</a>
+        <a class="mb-brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
         <button type="button" class="theme-toggle theme-toggle-mobile" aria-label="다크 모드로 전환" title="라이트/다크 전환"><span class="theme-toggle-icon" aria-hidden="true">🌙</span></button>
       </header>
 
@@ -144,24 +143,12 @@
       <footer class="site-footer">
         <div class="footer-row">
           <nav class="footer-nav" aria-label="바닥글 메뉴">
-            <a href="{{ '/' | relative_url }}">홈</a>
-            <a href="{{ '/savings/' | relative_url }}">생활 절약·지원금</a>
-            <a href="{{ '/car/' | relative_url }}">차량관리</a>
-            <a href="{{ '/kids/' | relative_url }}">육아정보</a>
-            <a href="{{ '/food/' | relative_url }}">맛집공유</a>
-            <a href="{{ '/health/' | relative_url }}">운동·건강</a>
             <a href="{{ '/about/' | relative_url }}">소개</a>
-            <a href="{{ '/privacy/' | relative_url }}">개인정보처리방침</a>
+            <a href="{{ '/privacy/' | relative_url }}">방침</a>
             <a href="{{ '/contact/' | relative_url }}">문의</a>
           </nav>
-          <p class="site-stats" id="site-stats" aria-label="방문자 조회수">
-            <span>오늘 <strong id="views-today">-</strong></span>
-            <span aria-hidden="true">·</span>
-            <span>전체 <strong id="views-total">-</strong></span>
-          </p>
+          <p class="copyright">© {{ site.time | date: "%Y" }} {{ site.title }}</p>
         </div>
-        <p class="footer-note">이 블로그의 글은 공개된 공식 안내를 바탕으로 정리한 일반 정보입니다. 제도·금액·일정은 변경될 수 있으므로 실제 신청·납부 전에는 반드시 해당 기관의 최신 공지와 본인 조건을 확인하세요.</p>
-        <p class="copyright">© {{ site.time | date: "%Y" }} {{ site.title }}</p>
       </footer>
     </div>
   </div>
