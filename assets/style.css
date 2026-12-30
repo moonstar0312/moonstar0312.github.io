@@ -655,11 +655,11 @@ html[data-theme="dark"] .post-content img[src*="/assets/img/muscle/"] { backgrou
 .floating-back-btn:active { transform: scale(.96); }
 /* PC(고정 사이드바 표시): 사이드바와 본문 사이 좌측 여백을 띄우고, 뒤로 버튼을 그 여백에 배치 */
 @media (min-width: 1024px) {
-  .canvas { padding-left: 68px; }
+  .canvas { padding-left: 84px; }
   .floating-back-btn {
-    right: auto; bottom: auto; top: 50%; left: calc(var(--nav-w) + 10px); transform: translateY(-50%);
-    flex-direction: column; width: 46px; min-height: 96px; padding: 12px 4px;
-    border-radius: 12px; gap: 5px; font-size: .8rem;
+    right: auto; bottom: auto; top: 50%; left: calc(var(--nav-w) + 6px); transform: translateY(-50%);
+    flex-direction: column; width: 38px; min-height: 84px; padding: 10px 2px;
+    border-radius: 10px; gap: 4px; font-size: .72rem;
   }
   .floating-back-btn:hover { transform: translateY(-50%); }
   .floating-back-btn:active { transform: translateY(-50%) scale(.96); }
