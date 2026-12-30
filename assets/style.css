@@ -30,7 +30,7 @@
 
   --sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Noto Sans CJK KR", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   --nav-w: 220px;
-  --rail-w: 268px;
+  --rail-w: 300px;
 }
 
 html[data-theme="dark"] {
@@ -415,7 +415,8 @@ html[data-theme="dark"] .bs-mark { background: #4d3b12; color: #fde68a; }
 .home-link-btn:hover { background: var(--accent-hover); color: var(--on-accent); }
 
 /* ── Post ──────────────────────────────── */
-.post { max-width: 860px; padding-bottom: 8px; }
+.post { max-width: none; width: 100%; padding-bottom: 8px; }
+.post-main { min-width: 0; }
 .post-header { padding: 18px 0 6px; }
 .post-header h1 { margin: 0 0 10px; font-size: 2rem; font-weight: 800; letter-spacing: -.04em; line-height: 1.28; }
 .post-meta { margin: 0 0 10px; color: var(--muted); font-size: .82rem; font-variant-numeric: tabular-nums; }
@@ -621,7 +622,8 @@ html[data-theme="dark"] .post-content img[src*="/assets/img/muscle/"] { backgrou
 @media (min-width: 760px) { .siblings-list { grid-template-columns: 1fr 1fr; } }
 
 /* Page content */
-.page { max-width: 860px; padding-bottom: 8px; }
+.page { max-width: none; width: 100%; padding-bottom: 8px; }
+.page-main { min-width: 0; }
 .page .post-content h2 { font-size: 1.18rem; }
 
 /* Footer */
@@ -646,17 +648,17 @@ html[data-theme="dark"] .post-content img[src*="/assets/img/muscle/"] { backgrou
 }
 .floating-back-btn:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
 .floating-back-btn:active { transform: scale(.96); }
-@media (min-width: 1200px) {
+/* PC(고정 사이드바 표시): 사이드바와 본문 사이 좌측 여백을 띄우고, 뒤로 버튼을 그 여백에 배치 */
+@media (min-width: 1024px) {
+  .canvas { padding-left: 68px; }
   .floating-back-btn {
-    right: 18px; bottom: auto; top: 50%; transform: translateY(-50%);
+    right: auto; bottom: auto; top: 50%; left: calc(var(--nav-w) + 10px); transform: translateY(-50%);
     flex-direction: column; width: 46px; min-height: 96px; padding: 12px 4px;
     border-radius: 12px; gap: 5px; font-size: .8rem;
   }
   .floating-back-btn:hover { transform: translateY(-50%); }
   .floating-back-btn:active { transform: translateY(-50%) scale(.96); }
   .floating-back-btn span { word-break: break-all; width: 1em; line-height: 1.2; text-align: center; }
-  /* 목록 페이지(카테고리)는 우측 메뉴가 있어 세로 뒤로 버튼이 겹치므로 데스크톱에서는 숨김 */
-  body.is-group .floating-back-btn { display: none; }
 }
 
 /* ── Responsive ────────────────────────── */
