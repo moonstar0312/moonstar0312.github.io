@@ -12,7 +12,7 @@ places:
   - "포썸"
   - "멘야하나비 성신여대점"
 ---
-혼자 가도 눈치 보이지 않고 가격까지 착한 성신여대입구역 한 그릇 맛집 3곳을 모았습니다. 전체 TOP 10 비교는 [성신여대입구역 맛집 추천 TOP 10 (허브)](https://moonstar0312.github.io/2026/12/22/sungshin-womens-univ-food-top10/)에서 볼 수 있습니다.
+혼자 가도 눈치 보이지 않고 가격까지 착한 성신여대입구역 한 그릇 맛집 3곳을 모았습니다. 성신여대입구역 맛집 전체 목록은 [성북구 맛집 모아보기](/food/?sido=서울&sigungu=성북구)에서 볼 수 있습니다.
 
 ## 한눈에 비교 <span class="table-hint">(가게 이름 클릭하면 소개글로 내려갑니다)</span>
 
@@ -38,7 +38,6 @@ places:
 
 ## 함께 보면 좋은 성신여대입구역 맛집 글
 
-- [성신여대입구역 맛집 추천 TOP 10 (허브)](https://moonstar0312.github.io/2026/12/22/sungshin-womens-univ-food-top10/)
 - [성신여대입구역 든든한 한 끼 맛집 3곳 (김밥·짬뽕·감자탕)](https://moonstar0312.github.io/2026/12/28/sungshin-kimbap-jjambbong-gamjatang-best3/)
 - [성신여대입구역 저녁·모임 맛집 4곳 (숯불구이·초밥·이자카야·돼지갈비)](https://moonstar0312.github.io/2026/12/28/sungshin-bbq-sushi-izakaya-best4/)
 

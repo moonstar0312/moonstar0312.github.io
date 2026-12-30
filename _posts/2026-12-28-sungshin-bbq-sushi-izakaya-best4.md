@@ -13,7 +13,7 @@ places:
   - "이자카야우츠로 성신여대점"
   - "강풍돼지갈비"
 ---
-퇴근 후 저녁 식사나 가족 모임·회식으로 찾기 좋은 성신여대입구역 맛집 4곳을 모았습니다. 예약·단체석·무료 주차·콜키지 여부를 한 표로 확인하세요. 전체 TOP 10 비교는 [성신여대입구역 맛집 추천 TOP 10 (허브)](https://moonstar0312.github.io/2026/12/22/sungshin-womens-univ-food-top10/)에서 볼 수 있습니다.
+퇴근 후 저녁 식사나 가족 모임·회식으로 찾기 좋은 성신여대입구역 맛집 4곳을 모았습니다. 예약·단체석·무료 주차·콜키지 여부를 한 표로 확인하세요. 성신여대입구역 맛집 전체 목록은 [성북구 맛집 모아보기](/food/?sido=서울&sigungu=성북구)에서 볼 수 있습니다.
 
 ## 한눈에 비교 <span class="table-hint">(가게 이름 클릭하면 소개글로 내려갑니다)</span>
 
@@ -44,7 +44,6 @@ places:
 
 ## 함께 보면 좋은 성신여대입구역 맛집 글
 
-- [성신여대입구역 맛집 추천 TOP 10 (허브)](https://moonstar0312.github.io/2026/12/22/sungshin-womens-univ-food-top10/)
 - [성신여대입구역 든든한 한 끼 맛집 3곳 (김밥·짬뽕·감자탕)](https://moonstar0312.github.io/2026/12/28/sungshin-kimbap-jjambbong-gamjatang-best3/)
 - [성신여대입구역 가성비 한 그릇 맛집 3곳 (돈까스·쌀국수·마제소바)](https://moonstar0312.github.io/2026/12/28/sungshin-donkatsu-pho-mazesoba-best3/)
 
