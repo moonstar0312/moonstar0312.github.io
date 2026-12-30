@@ -25,6 +25,7 @@
   --on-accent: #ffffff;
 
   --cat-food: #7c5a3a;
+  --place: #5c6675;
   --note-bg: #f8fafc;
 
   --sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Noto Sans CJK KR", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
@@ -58,6 +59,7 @@ html[data-theme="dark"] {
   --on-accent: #0b1220;
 
   --cat-food: #c9a27e;
+  --place: #9aa3b2;
   --note-bg: #171a1f;
 }
 
@@ -252,6 +254,7 @@ html[data-theme="dark"] .side-nav a.on { background: #16233d; color: #93c5fd; }
 .bs-card-meta { display: flex; align-items: center; gap: 8px; font-size: .74rem; color: var(--muted); margin-bottom: 3px; }
 .bs-cat { font-weight: 700; color: var(--accent); }
 .bs-card-title { font-size: .95rem; font-weight: 700; color: var(--text); line-height: 1.45; margin-bottom: 3px; }
+.bs-card-places { font-size: .82rem; font-weight: 500; color: var(--place); line-height: 1.5; margin-bottom: 3px; }
 .bs-card-snippet { font-size: .84rem; color: var(--muted); line-height: 1.55; }
 .bs-mark { background: #fde68a; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 700; }
 html[data-theme="dark"] .bs-mark { background: #4d3b12; color: #fde68a; }
@@ -320,6 +323,10 @@ html[data-theme="dark"] .bs-mark { background: #4d3b12; color: #fde68a; }
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding-right: 12px;
 }
 .idx-row:hover .idx-title { color: var(--accent); }
+.idx-title.has-places { white-space: normal; overflow: visible; text-overflow: clip; }
+.idx-row.has-places { align-items: start; }
+.idx-places { color: var(--place); font-weight: 500; font-size: .8rem; letter-spacing: -.01em; }
+.idx-row:hover .idx-places { color: var(--place); }
 .idx-time { font-size: .74rem; color: var(--faint); text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
 
 /* Pagination */
@@ -364,6 +371,9 @@ html[data-theme="dark"] .bs-mark { background: #4d3b12; color: #fde68a; }
 .top5 a { font-size: .79rem; font-weight: 600; line-height: 1.42; display: block; color: var(--text); }
 .top5 a:hover { color: var(--accent); }
 .top5 .tm { font-size: .67rem; color: var(--faint); margin-top: 1px; }
+.rail-places { color: var(--place); font-weight: 500; font-size: .92em; }
+.list-places { color: var(--place); font-weight: 500; font-size: .86em; }
+.post-card-places { color: var(--place); font-weight: 500; font-size: .82em; }
 .search-terms { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 10px; }
 .search-terms li { border-bottom: 1px solid var(--line-soft); }
 .search-terms li:nth-last-child(-n+2) { border-bottom: 0; }
@@ -710,6 +720,8 @@ html[data-theme="dark"] .post-content img[src*="/assets/img/muscle/"] { backgrou
     -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
     padding-right: 10px; font-size: .92rem;
   }
+  .idx-title.has-places { display: block; -webkit-line-clamp: unset; overflow: visible; }
+  .idx-places { font-size: .8rem; }
   .idx-time { grid-column: 2; grid-row: 1; align-self: start; padding-top: 2px; }
   .idx-cat { grid-column: 1; grid-row: 2; padding-right: 0; font-size: .72rem; }
   .idx-date { grid-column: 2; grid-row: 2; text-align: right; font-size: .72rem; }

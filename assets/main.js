@@ -475,7 +475,8 @@
       return a.date < b.date ? 1 : (a.date > b.date ? -1 : 0);
     }).slice(0, 5);
     el.innerHTML = sorted.map(function (p, i) {
-      return '<li><span class="rn">' + (i + 1) + '</span><div><a href="' + escapeHtml(p.url) + '">' + escapeHtml(p.title) +
+      var placesText = (p.places && p.places.length) ? ' <span class="rail-places">(' + escapeHtml(p.places.join(', ')) + ')</span>' : '';
+      return '<li><span class="rn">' + (i + 1) + '</span><div><a href="' + escapeHtml(p.url) + '">' + escapeHtml(p.title) + placesText +
         '</a><div class="tm">' + escapeHtml(p.category || '') + ' · 조회 ' + (p._count || 0) + '</div></div></li>';
     }).join('');
   };
@@ -695,13 +696,16 @@
         items.forEach(function (item) {
           var titleLower = String(item.title || '').toLowerCase();
           var bodyLower = String(item.content || '').toLowerCase();
+          var placesArr = Array.isArray(item.places) ? item.places : [];
+          var placesLower = placesArr.join(' ').toLowerCase();
           var allMatch = terms.every(function (t) {
-            return titleLower.indexOf(t) !== -1 || bodyLower.indexOf(t) !== -1;
+            return titleLower.indexOf(t) !== -1 || placesLower.indexOf(t) !== -1 || bodyLower.indexOf(t) !== -1;
           });
           if (!allMatch) return;
           var score = 0;
           terms.forEach(function (t) {
             if (titleLower.indexOf(t) !== -1) score += 10;
+            if (placesLower.indexOf(t) !== -1) score += 5;
             if (bodyLower.indexOf(t) !== -1) score += 1;
           });
           hits.push({ item: item, score: score });
@@ -715,10 +719,19 @@
         var html = '<div class="bs-head"><strong>' + escapeHtml(q) + '</strong> 검색 결과 <span>' + hits.length + '건</span></div><div class="bs-list">';
         hits.forEach(function (h) {
           var it = h.item;
-          var snippet = makeSnippet(it.content, terms);
+          var placesArr = Array.isArray(it.places) ? it.places : [];
+          var placesJoined = placesArr.join(', ');
+          var placesLower = placesJoined.toLowerCase();
+          var contentLower = String(it.content || '').toLowerCase();
+          var placesOnlyHit = placesArr.length && terms.some(function (t) {
+            return placesLower.indexOf(t) !== -1 && contentLower.indexOf(t) === -1;
+          });
+          var snippet = makeSnippet(placesOnlyHit ? ('(' + placesJoined + ') ' + String(it.content || '')) : it.content, terms);
+          var placesHtml = placesArr.length ? '<div class="bs-card-places">(' + highlightText(placesJoined, terms) + ')</div>' : '';
           html += '<a class="bs-card" href="' + escapeHtml(it.url) + '">' +
             '<div class="bs-card-meta"><span class="bs-cat">' + escapeHtml(it.groupLabel || '정보') + '</span><span>' + escapeHtml(it.date || '') + '</span></div>' +
             '<div class="bs-card-title">' + highlightText(it.title || '', terms) + '</div>' +
+            placesHtml +
             '<div class="bs-card-snippet">' + highlightText(snippet, terms) + '</div>' +
           '</a>';
         });
