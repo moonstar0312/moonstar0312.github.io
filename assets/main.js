@@ -468,14 +468,14 @@
     try { postsData = JSON.parse(postIndexEl.textContent || '[]'); } catch (e) { postsData = []; }
   }
 
-  /* Index list: per-row view count cells (GoatCounter 실측, 0·로딩 중은 —) */
+  /* Index list: per-row view count cells (GoatCounter 실측, 0·로딩 중은 -) */
   var viewCells = {};
   rows.forEach(function (r) {
     var vp = r.getAttribute('href');
     if (vp) viewCells[vp] = r.querySelector('.idx-views');
   });
   var formatViews = function (n) {
-    return n > 0 ? String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',') : '—';
+    return n > 0 ? String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',') : '-';
   };
   var setRowView = function (path, count) {
     var cell = viewCells[path];
