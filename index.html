@@ -64,7 +64,7 @@ layout: default
       </div>
 
       <div class="idx" id="idx" role="table" aria-label="전체 글 인덱스">
-        <div class="idx-head" role="row"><span>카테고리</span><span>제목</span><span>가게·키워드</span><span class="idx-th-views">조회</span></div>
+        <div class="idx-head" role="row"><span>카테고리</span><span>제목</span><span class="idx-th-views">조회</span></div>
         <div id="idx-rows">
           {% for post in all_posts %}{% assign inc_post = post %}{% include index-row.html %}{% endfor %}
         </div>

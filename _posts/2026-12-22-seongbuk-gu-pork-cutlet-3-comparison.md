@@ -13,6 +13,7 @@ places:
   - "정돈 (현대백화점 미아점 B1)"
   - "이공김밥 안암본점"
   - "사보텐 현대백화점 미아점"
+badges: ["parking", "nopo"]
 ---
 성북구에는 푸근한 옛날 경양식 돈까스집이 여럿 있습니다. 두툼한 등심이 아니라 얇게 펴 튀긴 고기 위에 소스를 듬뿍 올린 '추억의 돈까스'를 파는 집들인데, 가격과 주차 조건이 서로 달라 취향에 맞게 고르면 좋습니다. 이 글에서는 성북동 **[금왕돈까스](https://map.naver.com/p/entry/place/11591181) [📷 사진·메뉴](https://map.naver.com/p/entry/place/11591181)**, 성신여대 **[온달왕돈까스](https://map.naver.com/p/entry/place/1566182638) [📷 사진·메뉴](https://map.naver.com/p/entry/place/1566182638)**, 미아사거리 **[정돈](https://map.naver.com/p/entry/place/1261268513) [📷 사진·메뉴](https://map.naver.com/p/entry/place/1261268513)**을 3대장으로 놓고 비교합니다.
 
