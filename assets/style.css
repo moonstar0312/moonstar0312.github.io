@@ -28,6 +28,11 @@
   --place: #5c6675;
   --note-bg: #f8fafc;
 
+  --chip-bg: #f3f4f6;
+  --chip-text: #4b5563;
+  --chip-line: #e5e7eb;
+  --chip-more: #6b7280;
+
   --sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Noto Sans CJK KR", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   --nav-w: 220px;
   --rail-w: 300px;
@@ -61,6 +66,11 @@ html[data-theme="dark"] {
   --cat-food: #c9a27e;
   --place: #9aa3b2;
   --note-bg: #171a1f;
+
+  --chip-bg: #1c2128;
+  --chip-text: #a8b0bc;
+  --chip-line: #2a3038;
+  --chip-more: #7d8590;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -120,8 +130,8 @@ button { font-family: inherit; }
 .brand { display: flex; align-items: center; justify-content: center; text-align: center; gap: 9px; min-width: 0; max-width: 100%; }
 .brand:hover { color: inherit; }
 .brand-text { min-width: 0; text-align: center; }
-.brand-name { display: block; font-weight: 800; font-size: 1.5rem; line-height: 1.2; letter-spacing: -.03em; white-space: nowrap; color: #fff; }
-.brand-tag { display: block; margin-top: 2px; font-size: .84rem; line-height: 1.3; color: var(--side-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.brand-name { display: block; font-weight: 800; font-size: 1.2rem; line-height: 1.2; letter-spacing: -.03em; white-space: nowrap; color: #fff; }
+.brand-tag { display: block; margin-top: 2px; font-size: .75rem; line-height: 1.3; color: var(--side-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .side-close {
   display: none; flex: none; width: 28px; height: 28px;
   border: 1px solid var(--side-line); border-radius: 6px; background: var(--side-soft);
@@ -208,10 +218,6 @@ html[data-theme="dark"] .side-nav a.on { background: #16233d; color: #93c5fd; }
 .vstats { display: flex; align-items: baseline; gap: 5px; font-size: .74rem; letter-spacing: .03em; }
 .vstats strong { color: var(--text); font-weight: 700; margin-left: 3px; }
 .vstats .sep { color: var(--line); margin: 0 1px; }
-.total-pill {
-  border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px;
-  color: var(--text); font-weight: 700; background: var(--bg-soft); font-size: .73rem;
-}
 
 /* Search */
 .search-row { display: flex; align-items: center; gap: 16px; padding: 14px 0 12px; margin: 0; }
@@ -303,13 +309,19 @@ html[data-theme="dark"] .bs-mark { background: #4d3b12; color: #fde68a; }
 .sub-filter-btn.is-active { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 700; }
 
 
-/* 2-column index table (카테고리 | 제목) */
+/* Index table (카테고리 | 제목 | 가게·키워드 | 조회) */
 .idx { margin-top: 8px; }
-.idx-head, .idx-row { display: grid; grid-template-columns: 138px minmax(0, 1fr); column-gap: 16px; align-items: center; }
+.idx-head, .idx-row {
+  display: grid;
+  grid-template-columns: 122px minmax(0, 1fr) 200px 46px;
+  column-gap: 14px;
+  align-items: center;
+}
 .idx-head {
   padding: 8px 4px; border-bottom: 1px solid var(--line-strong);
   font-size: .66rem; font-weight: 700; letter-spacing: .1em; color: var(--faint);
 }
+.idx-head .idx-th-views { text-align: right; }
 .idx-row {
   padding: 9px 4px; border-bottom: 1px solid var(--line); min-height: 40px;
   font-size: .86rem; line-height: 1.45; color: inherit; text-decoration: none;
@@ -325,13 +337,46 @@ html[data-theme="dark"] .bs-mark { background: #4d3b12; color: #fde68a; }
   white-space: normal; line-height: 1.45;
 }
 .idx-row:hover .idx-title { color: var(--accent); }
+.idx-badges { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; min-width: 0; }
+.idx-chip {
+  display: inline-block; min-width: 0; max-width: 100%; flex: 0 1 auto;
+  padding: 2px 7px; border-radius: 5px;
+  background: var(--chip-bg); border: 1px solid var(--chip-line); color: var(--chip-text);
+  font-size: .68rem; font-weight: 600; line-height: 1.35; letter-spacing: -.01em;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.idx-chip-more { flex: none; color: var(--chip-more); background: transparent; border-style: dashed; }
+.idx-views {
+  text-align: right; font-size: .74rem; font-weight: 600; color: var(--faint);
+  font-variant-numeric: tabular-nums; white-space: nowrap;
+}
+.idx-views.has-views { color: var(--muted); }
+/* 1024~1399: rail(300→252)과 사이드바가 같이 있으면 목록 폭이 좁아 열 너비를 줄임 */
+@media (min-width: 1200px) and (max-width: 1399px) {
+  :root { --rail-w: 252px; }
+}
+@media (min-width: 721px) and (max-width: 1399px) {
+  .idx-head, .idx-row { grid-template-columns: 110px minmax(0, 1fr) 164px 38px; column-gap: 10px; }
+  .idx-cat { font-size: .7rem; padding-right: 2px; }
+  .idx-title { font-size: .84rem; }
+  .idx-chip { font-size: .65rem; padding: 2px 5px; }
+  .idx-views { font-size: .7rem; }
+}
 
-/* Pagination (centered, up to 10 numbers) */
+/* Pagination (centered) */
 .idx-foot {
+  position: relative;
   display: flex; align-items: center; justify-content: center; gap: 14px;
   padding: 14px 4px 0; font-size: .78rem; color: var(--muted); flex-wrap: wrap;
 }
 .pager { display: flex; align-items: center; justify-content: center; gap: 4px; flex-wrap: nowrap; width: 100%; }
+.pager-count {
+  position: absolute; right: 4px; top: 50%; transform: translateY(-50%);
+  margin-left: 10px; font-size: .72rem; font-weight: 500; color: var(--faint);
+  opacity: .75; letter-spacing: .01em; white-space: nowrap; pointer-events: none;
+  font-variant-numeric: tabular-nums;
+}
+.pager-count:empty { display: none; }
 .pager button {
   min-width: 30px; height: 30px; display: inline-flex; align-items: center; justify-content: center;
   padding: 0 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg);
@@ -339,11 +384,13 @@ html[data-theme="dark"] .bs-mark { background: #4d3b12; color: #fde68a; }
   cursor: pointer; font-variant-numeric: tabular-nums;
 }
 .pager button:hover { border-color: var(--accent); color: var(--accent); }
+.pager button.arrow { color: var(--text); font-weight: 800; }
 .pager button.cur { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 800; cursor: default; }
 .pager button.cur:hover { color: var(--on-accent); }
 .pager button.gap { border: 0; background: transparent; color: var(--faint); min-width: 18px; padding: 0; cursor: default; }
 .pager button.gap:hover { color: var(--faint); }
 .pager button:disabled { opacity: .4; cursor: default; }
+.pager button.arrow:disabled { color: var(--muted); font-weight: 600; opacity: .28; }
 .pager button:disabled:hover { border-color: var(--line); color: var(--muted); }
 
 /* Right rail (sticky on home / group / page) */
@@ -732,11 +779,21 @@ html[data-theme="dark"] .floating-back-btn { background: rgba(30, 34, 42, .92); 
   .sub-filter-bar::-webkit-scrollbar { display: none; }
   .idx { margin-top: 6px; border-top: 1px solid var(--line-strong); }
   .idx-head { display: none; }
-  .idx-row { grid-template-columns: 96px minmax(0, 1fr); column-gap: 10px; align-items: start; padding: 10px 2px; min-height: 0; }
-  .idx-cat { white-space: normal; overflow: visible; text-overflow: clip; padding-right: 0; font-size: .72rem; line-height: 1.45; }
-  .idx-title { font-size: .92rem; line-height: 1.45; padding-right: 0; }
+  .idx-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "cat views" "title title" "badges badges";
+    column-gap: 8px; row-gap: 5px; align-items: start;
+    padding: 11px 2px; min-height: 0;
+  }
+  .idx-cat { grid-area: cat; white-space: normal; overflow: visible; text-overflow: clip; padding-right: 0; font-size: .72rem; line-height: 1.45; }
+  .idx-title { grid-area: title; font-size: .92rem; line-height: 1.45; padding-right: 0; }
+  .idx-badges { grid-area: badges; gap: 4px; }
+  .idx-chip { font-size: .68rem; }
+  .idx-views { grid-area: views; align-self: start; text-align: right; font-size: .69rem; line-height: 1.5; }
+  .idx-views::before { content: '조회 '; font-weight: 500; color: var(--faint); }
   .idx-foot { gap: 10px; padding: 12px 0 0; }
   .pager { gap: 3px; }
+  .pager-count { position: static; transform: none; width: 100%; margin: 2px 0 0; text-align: center; }
   .pager button { min-width: 26px; height: 28px; padding: 0 4px; font-size: .76rem; }
   .post-header h1 { font-size: 1.55rem; }
   .group-header h1, .page-header h1 { font-size: 1.45rem; }

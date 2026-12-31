@@ -119,6 +119,7 @@
   var rowsRoot = $('#idx-rows');
   var rows = rowsRoot ? $$('.idx-row', rowsRoot) : [];
   var pagerEl = $('#pager');
+  var pagerCountEl = $('#pager-count');
   var filterBtns = $$('.filter-btn[data-filter]');
   var filterBarWrap = $('#filter-bar-wrap');
   var filterBar = $('#filter-bar');
@@ -247,17 +248,22 @@
     return true;
   };
 
-  var PAGE_BLOCK = 10;
   var buildPages = function (totalPages, page) {
     var pages = [];
-    if (totalPages <= PAGE_BLOCK) {
+    if (totalPages <= 7) {
       for (var p = 1; p <= totalPages; p++) pages.push(p);
       return pages;
     }
-    var blockStart = Math.floor((page - 1) / PAGE_BLOCK) * PAGE_BLOCK + 1;
-    var blockEnd = Math.min(blockStart + PAGE_BLOCK - 1, totalPages);
-    for (var q = blockStart; q <= blockEnd; q++) pages.push(q);
-    return pages;
+    if (page <= 4) {
+      // 1 2 3 4 5 … N
+      return [1, 2, 3, 4, 5, '…', totalPages];
+    }
+    if (page >= totalPages - 3) {
+      // 1 … N-4 N-3 N-2 N-1 N
+      return [1, '…', totalPages - 4, totalPages - 3, totalPages - 2, totalPages - 1, totalPages];
+    }
+    // 1 … p-1 p p+1 … N
+    return [1, '…', page - 1, page, page + 1, '…', totalPages];
   };
 
   var renderPager = function (totalPages) {
@@ -281,12 +287,12 @@
       }
       pagerEl.appendChild(b);
     };
-    addBtn('‹', state.page - 1, { cls: 'arrow', aria: '이전 페이지', disabled: state.page <= 1 });
+    addBtn('‹', state.page - 1, { cls: 'arrow prev', aria: '이전 페이지', disabled: state.page <= 1 });
     buildPages(totalPages, state.page).forEach(function (p) {
       if (p === '…') { addBtn('…', 0, { cls: 'gap', gap: true }); return; }
       addBtn(String(p), p, { cls: p === state.page ? 'cur' : '', cur: p === state.page, aria: p + ' 페이지' });
     });
-    addBtn('›', state.page + 1, { cls: 'arrow', aria: '다음 페이지', disabled: state.page >= totalPages });
+    addBtn('›', state.page + 1, { cls: 'arrow next', aria: '다음 페이지', disabled: state.page >= totalPages });
   };
 
   var syncTabs = function () {
@@ -331,6 +337,7 @@
     for (var i = from; i < to; i++) list[i].hidden = false;
 
     renderPager(totalPages);
+    if (pagerCountEl) pagerCountEl.textContent = total + ' posts';
     syncTabs();
     syncSidebar();
     if (scrollToTop) {
@@ -461,6 +468,22 @@
     try { postsData = JSON.parse(postIndexEl.textContent || '[]'); } catch (e) { postsData = []; }
   }
 
+  /* Index list: per-row view count cells (GoatCounter 실측, 0·로딩 중은 —) */
+  var viewCells = {};
+  rows.forEach(function (r) {
+    var vp = r.getAttribute('href');
+    if (vp) viewCells[vp] = r.querySelector('.idx-views');
+  });
+  var formatViews = function (n) {
+    return n > 0 ? String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',') : '—';
+  };
+  var setRowView = function (path, count) {
+    var cell = viewCells[path];
+    if (!cell) return;
+    cell.textContent = formatViews(count);
+    cell.classList.toggle('has-views', count > 0);
+  };
+
   var renderTop5 = function () {
     var el = $('#top5');
     if (!el || !postsData.length) return;
@@ -495,6 +518,7 @@
               batch[i]._count = n;
               readOk++;
               readSum += n;
+              setRowView(batch[i].url, n);
             }
           });
           return runBatch();
@@ -629,7 +653,7 @@
   }
 
   /* Per-post view counts */
-  $$('[data-view-path]').forEach(function (el) {
+  $$('.post-view[data-view-path]').forEach(function (el) {
     var rawPath = el.getAttribute('data-view-path') || '';
     fetchCount(encPath(rawPath), '').then(function (val) {
       if (val !== null) el.textContent = '조회 ' + val;

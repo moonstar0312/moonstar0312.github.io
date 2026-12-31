@@ -16,7 +16,6 @@ layout: default
         <span>Total<strong id="stat-total">-</strong></span><span class="sep">·</span>
         <span>Views<strong id="stat-views">-</strong></span>
       </span>
-      <span class="total-pill">총 게시물 : {{ site.posts.size }}건</span>
     </div>
   </div>
 
@@ -65,7 +64,7 @@ layout: default
       </div>
 
       <div class="idx" id="idx" role="table" aria-label="전체 글 인덱스">
-        <div class="idx-head" role="row"><span>카테고리</span><span>제목</span></div>
+        <div class="idx-head" role="row"><span>카테고리</span><span>제목</span><span>가게·키워드</span><span class="idx-th-views">조회</span></div>
         <div id="idx-rows">
           {% for post in all_posts %}{% assign inc_post = post %}{% include index-row.html %}{% endfor %}
         </div>
@@ -73,6 +72,7 @@ layout: default
 
       <div class="idx-foot" id="idx-foot">
         <nav class="pager" id="pager" aria-label="페이지"></nav>
+        <span class="pager-count" id="pager-count"></span>
       </div>
     </div>
 

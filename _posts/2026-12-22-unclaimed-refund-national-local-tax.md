@@ -5,6 +5,9 @@ category: 생활 절약·지원금
 group: savings
 priority: 7
 description: "정부24에서 국세·지방세 미환급금을 함께 확인한 뒤, 국세는 홈택스·손택스·ARS 1544-9944, 지방세는 위택스·서울 이택스·STAX에서 본인 명의 계좌로 환급 신청하는 방법을 PC·모바일 단계별로 정리했습니다. 소멸시효는 5년입니다."
+keywords:
+  - "국세·지방세"
+  - "미환급금 조회"
 ---
 
 국세·지방세 미환급금은 담당 기관은 달라도 **[정부24](https://www.gov.kr/portal/service/serviceInfo/174100000054)에서 한 번에 조회**하고 소멸시효는 둘 다 **5년**입니다. 국세는 정부24·[홈택스](https://hometax.go.kr/websquare/websquare.html?w2xPath=/ui/pp/index_pp.xml&menuCd=index4)·손택스·ARS 1544-9944에서 신청까지, 지방세는 [위택스](https://www.wetax.go.kr/main.do)(서울 외)나 [서울 이택스](https://etax.seoul.go.kr/)·STAX에서 신청합니다.
