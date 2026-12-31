@@ -553,6 +553,17 @@
     table.parentNode.insertBefore(wrap, table);
     wrap.appendChild(table);
   });
+  var syncTableHints = function () {
+    $$('.table-scroll-wrap').forEach(function (wrap) {
+      var table = wrap.querySelector('table');
+      if (!table) return;
+      wrap.classList.toggle('is-scrollable', table.scrollWidth > table.clientWidth + 1);
+    });
+  };
+  if (document.querySelector('.table-scroll-wrap')) {
+    syncTableHints();
+    window.addEventListener('resize', syncTableHints);
+  }
 
   /* ── External links & map buttons ─────── */
   var MAP_ICONS = {

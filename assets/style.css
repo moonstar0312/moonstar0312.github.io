@@ -469,7 +469,7 @@ body.is-post .rail { position: static; }
 }
 .table-scroll-wrap { position: relative; }
 @media (max-width: 759px) {
-  .table-scroll-wrap::before {
+  .table-scroll-wrap.is-scrollable::before {
     content: attr(data-scroll-hint);
     display: flex; justify-content: flex-end;
     margin: 14px 2px -8px; font-size: .72rem; font-weight: 600; color: var(--muted);
