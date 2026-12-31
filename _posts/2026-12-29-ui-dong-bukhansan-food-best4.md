@@ -12,7 +12,7 @@ places:
   - "북한산인수재"
   - "산두부집"
   - "화생정"
-badges: ["parking", "kids", "reserve", "nopo"]
+badges: ["parking", "reserve"]
 ---
 강북구 우이동·북한산 자락에서 등산 전후나 가족 식사로 많이 찾는 식당 4곳을 따로 모았습니다. 강북구 맛집 전체 목록은 [강북구 맛집 모아보기](/food/?sido=서울&sigungu=강북구)에서 확인할 수 있습니다.
 
