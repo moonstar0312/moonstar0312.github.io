@@ -63,7 +63,7 @@ layout: default
     {% elsif page.group == "health" %}
     <p><strong class="note-label">확인 기준</strong> 이 글은 질병관리청 국가건강정보포털·세계보건기구(WHO) 등 공개된 건강·운동 안내를 바탕으로 정리한 일반 정보입니다. 개인의 건강 상태에 따라 알맞은 운동 강도와 방법이 다르므로, 통증이나 기저질환이 있다면 의사·운동 전문가와 상담하세요.</p>
     {% else %}
-    <p><strong class="note-label">확인 기준</strong> 이 글은 {{ page.date | date: "%Y년 %m월 %d일" }} 공개된 공식 안내를 바탕으로 정리한 일반 정보입니다. 제도·금액·일정은 바뀔 수 있으니 실제 신청·납부 전에 공식 누리집의 최신 공지를 꼭 확인하세요.</p>
+    <p><strong class="note-label">확인 기준</strong> 이 글은 {{ page.date | date: "%Y년 %m월 %d일" }} 공개된 공식 안내를 바탕으로 정리한 일반 정보입니다.{% if page.updated %} {{ page.updated | date: "%Y년 %m월 %d일" }} 최신 기준으로 내용을 갱신했습니다.{% endif %} 제도·금액·일정은 바뀔 수 있으니 실제 신청·납부 전에 공식 누리집의 최신 공지를 꼭 확인하세요.</p>
     {% endif %}
   </aside>
 

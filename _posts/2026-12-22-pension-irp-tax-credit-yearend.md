@@ -1,6 +1,7 @@
 ---
 title: "연금저축·IRP 세액공제 총정리 (2026년 귀속 연말정산·2027년 청년 IRP 15% 우대)"
 date: 2026-12-22 06:00:00 +0900
+updated: "2027-01-01"
 category: 생활 절약·지원금
 group: savings
 priority: 3
