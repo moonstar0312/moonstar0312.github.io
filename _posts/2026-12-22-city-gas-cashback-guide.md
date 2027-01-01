@@ -126,5 +126,5 @@ keywords:
 ### 함께 보면 좋은 글
 
 - [한전 주택용 에너지캐시백 신청·절감 기준](/2026/12/22/kepco-residential-energy-cashback/) — 전기요금 차감
-- [2026 에너지바우처 신청 조건·지원금·사용기간](/2026/12/22/energy-voucher-2026-application/) — 12월 31일 마감
-- [고효율 가전 구매비 지원 신청·대상·서류](/2026/12/22/high-efficiency-appliance-subsidy/) — 복지할인 가구
+- [에너지바우처 신청 조건·지원금·사용기간](/2026/12/22/energy-voucher-2026-application/) — 2026년분 5월 31일까지
+- [고효율 가전 구매비 지원 신청·대상·서류](/2026/12/22/high-efficiency-appliance-subsidy/) — 2026년 사업 종료·2027년 공고 전

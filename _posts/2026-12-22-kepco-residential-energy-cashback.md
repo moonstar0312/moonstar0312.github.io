@@ -120,6 +120,6 @@ keywords:
 
 ### 함께 보면 좋은 글
 
-- [고효율 가전 구매비 지원 신청·대상·서류](/2026/12/22/high-efficiency-appliance-subsidy/) — 복지할인 가구
+- [고효율 가전 구매비 지원 신청·대상·서류](/2026/12/22/high-efficiency-appliance-subsidy/) — 2026년 사업 종료·2027년 공고 전
 - [도시가스 절약 캐시백 신청 방법·절감 기준](/2026/12/22/city-gas-cashback-guide/) — 가입만으로 신청
-- [2026 에너지바우처 신청 조건·지원금·사용기간](/2026/12/22/energy-voucher-2026-application/) — 12월 31일 마감
+- [에너지바우처 신청 조건·지원금·사용기간](/2026/12/22/energy-voucher-2026-application/) — 2026년분 5월 31일까지
