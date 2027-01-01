@@ -90,6 +90,21 @@
     });
   }
 
+  /* ── Sidebar: kids accordion ──────────── */
+  var kidsAcc = $('#kids-acc');
+  var kidsSub = $('#kids-sub');
+  var setKidsSub = function (open) {
+    if (!kidsAcc || !kidsSub) return;
+    kidsSub.hidden = !open;
+    kidsAcc.setAttribute('aria-expanded', open ? 'true' : 'false');
+    kidsAcc.textContent = open ? '∨' : '›';
+  };
+  if (kidsAcc && kidsSub) {
+    kidsAcc.addEventListener('click', function () {
+      setKidsSub(kidsSub.hidden);
+    });
+  }
+
   /* ── Sidebar: food province (시·도) accordion ── */
   $$('.side-prov-acc').forEach(function (btn) {
     btn.addEventListener('click', function () {
@@ -106,13 +121,16 @@
   var isHome = document.body.classList.contains('is-home');
   var isGroup = document.body.classList.contains('is-group');
   var isFoodGroup = document.body.classList.contains('is-group-food');
+  var isKidsGroup = document.body.classList.contains('is-group-kids');
   var groupScopeEl = $('[data-group-scope]');
   var CAT_NAMES = { savings: '생활 절약·지원금', car: '차량관리', kids: '육아정보', food: '맛집공유', health: '운동·건강' };
+  var KIDS_SUBS = ['놀 곳·체험', '구경·관람', '겨울 스포츠'];
   var PER = 15;
   var state = {
     cat: isHome ? 'all' : (groupScopeEl ? groupScopeEl.getAttribute('data-group-scope') : 'all'),
     sido: null,
     sigungu: null,
+    sub: null,
     page: 1
   };
 
@@ -125,6 +143,10 @@
   var filterBar = $('#filter-bar');
   var filterHint = $('#filter-scroll-hint');
   var regionFilters = $('#region-filters');
+  var kidsFilters = $('#kids-filters');
+  var kidsWrap = $('#kids-bar-wrap');
+  var kidsBar = $('#kids-bar');
+  var kidsHint = $('#kids-hint');
   var sidoWrap = $('#food-sido-wrap');
   var sidoBar = $('#food-sido-bar');
   var sidoHint = $('#food-sido-hint');
@@ -135,6 +157,7 @@
   var syncFbHint = attachScrollHint(filterBarWrap, filterBar, filterHint);
   var syncSidoHint = attachScrollHint(sidoWrap, sidoBar, sidoHint);
   var syncSigunguHint = attachScrollHint(sigunguWrap, sigunguBar, sigunguHint);
+  var syncKidsHint = attachScrollHint(kidsWrap, kidsBar, kidsHint);
 
   /* Food region data from rows */
   var foodRows = rows.filter(function (r) { return r.hasAttribute('data-sido'); });
@@ -167,6 +190,35 @@
     b.textContent = label;
     b.addEventListener('click', onClick);
     return b;
+  };
+
+  /* Kids sub-category data from rows */
+  var kidsRows = rows.filter(function (r) { return r.getAttribute('data-group') === 'kids'; });
+  var kidsCounts = {};
+  kidsRows.forEach(function (r) {
+    var sub = r.getAttribute('data-sub') || '';
+    if (sub) kidsCounts[sub] = (kidsCounts[sub] || 0) + 1;
+  });
+  var renderKids = function () {
+    if (!kidsBar) return;
+    kidsBar.innerHTML = '';
+    kidsBar.appendChild(makeSubBtn('전체 (' + kidsRows.length + ')', state.sub === null, function () {
+      state.sub = null; state.page = 1;
+      applyList(false); renderKids();
+    }));
+    KIDS_SUBS.forEach(function (name) {
+      kidsBar.appendChild(makeSubBtn(name + ' (' + (kidsCounts[name] || 0) + ')', state.sub === name, function () {
+        state.sub = name; state.page = 1;
+        applyList(false); renderKids();
+      }));
+    });
+    setTimeout(syncKidsHint, 0);
+  };
+  var showKidsUI = function (on) {
+    if (!kidsFilters) return;
+    kidsFilters.hidden = !on;
+    if (!on) return;
+    renderKids();
   };
 
   var renderSido = function () {
@@ -235,6 +287,9 @@
     if (state.cat === 'food' && state.sido) {
       label += ' · ' + state.sido + (state.sigungu ? ' ' + state.sigungu : '');
     }
+    if (state.cat === 'kids' && state.sub) {
+      label += ' · ' + state.sub;
+    }
     return label;
   };
 
@@ -244,6 +299,9 @@
     if (state.cat === 'food' && state.sido) {
       if (r.getAttribute('data-sido') !== state.sido) return false;
       if (state.sigungu && r.getAttribute('data-sigungu') !== state.sigungu) return false;
+    }
+    if (state.cat === 'kids' && state.sub) {
+      if (r.getAttribute('data-sub') !== state.sub) return false;
     }
     return true;
   };
@@ -311,6 +369,12 @@
       var on = state.cat === 'food' && a.getAttribute('data-sido') === state.sido && a.getAttribute('data-sigungu') === state.sigungu;
       a.classList.toggle('is-current', on);
     });
+    $$('.side-sub a[data-kids-link]').forEach(function (a) {
+      var sub = a.getAttribute('data-sub') || null;
+      var on = state.cat === 'kids' && sub === (state.sub || null);
+      a.classList.toggle('is-current', on);
+    });
+    if (state.cat === 'kids' && kidsSub && kidsSub.hidden) setKidsSub(true);
     $$('.side-prov').forEach(function (li) {
       var cur = li.querySelector('a[data-region-link].is-current');
       if (!cur) return;
@@ -356,8 +420,15 @@
       state.sido = null;
       state.sigungu = null;
     }
-    if (isHome) showRegionUI(cat === 'food');
+    if (cat !== 'kids') {
+      state.sub = null;
+    }
+    if (isHome) {
+      showRegionUI(cat === 'food');
+      showKidsUI(cat === 'kids');
+    }
     if (cat === 'food' && foodSub && foodSub.hidden) setFoodSub(true);
+    if (cat === 'kids' && kidsSub && kidsSub.hidden) setKidsSub(true);
     applyList(false);
   };
 
@@ -392,6 +463,22 @@
       closeDrawer();
     });
   });
+  $$('.side-sub a[data-kids-link]').forEach(function (a) {
+    a.addEventListener('click', function (ev) {
+      if (!(isHome || isKidsGroup)) return; // other pages: navigate to /kids/?sub=...
+      ev.preventDefault();
+      state.cat = 'kids';
+      state.sub = a.getAttribute('data-sub') || null;
+      state.page = 1;
+      if (isHome) {
+        showRegionUI(false);
+        showKidsUI(true);
+      }
+      renderKids();
+      applyList(true);
+      closeDrawer();
+    });
+  });
 
   /* Init list state */
   if (rows.length) {
@@ -406,6 +493,13 @@
         }
       } catch (e) {}
       refreshRegion();
+    } else if (isKidsGroup && kidsBar) {
+      try {
+        var kparams = new URLSearchParams(window.location.search);
+        var ksub = kparams.get('sub');
+        if (ksub && KIDS_SUBS.indexOf(ksub) !== -1) state.sub = ksub;
+      } catch (e) {}
+      renderKids();
     } else if (isHome) {
       if (regionFilters) regionFilters.hidden = true;
       if (sidoBar) { renderSido(); renderSigungu(true); if (sidoWrap) sidoWrap.hidden = true; sidoBar.hidden = true; }
@@ -667,7 +761,7 @@
   var bsResults = $('#blog-search-results');
 
   var setSearchUI = function (on) {
-    ['#filter-bar-wrap', '#region-filters', '#idx', '#idx-foot'].forEach(function (sel) {
+    ['#filter-bar-wrap', '#region-filters', '#kids-filters', '#idx', '#idx-foot'].forEach(function (sel) {
       var el = $(sel);
       if (!el) return;
       if (on) el.setAttribute('data-search-hidden', '1');
@@ -677,11 +771,13 @@
     if (on) {
       hide(filterBarWrap, true);
       hide(regionFilters, true);
+      hide(kidsFilters, true);
       hide($('#idx'), true);
       hide($('#idx-foot'), true);
     } else {
       hide(filterBarWrap, false);
       hide(regionFilters, !(isFoodGroup || state.cat === 'food'));
+      hide(kidsFilters, !(isKidsGroup || state.cat === 'kids'));
       hide($('#idx'), false);
       hide($('#idx-foot'), false);
       if (typeof syncFbHint === 'function') setTimeout(syncFbHint, 0);

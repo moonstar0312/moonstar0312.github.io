@@ -28,11 +28,46 @@
     {% capture seo_places_part %} — 소개 매장: {{ seo_places_show }}{% if seo_places_extra > 0 %} 외 {{ seo_places_extra }}곳{% endif %}{% endcapture %}
     {% assign seo_meta_desc = page.description | append: seo_places_part %}
   {% endif %}
+  {% comment %} 맛집 글 HTML <title>에만 식당 이름 덧붙임 (화면 h1·목록 제목은 그대로) {% endcomment %}
+  {% assign seo_title_page = page.title %}
+  {% if page.group == "food" and page.places and page.places.size > 0 %}
+    {% assign seo_t_all = page.places | join: ", " %}
+    {% assign seo_t_cand = page.title | append: " (" | append: seo_t_all | append: ")" %}
+    {% assign seo_t_full = seo_t_cand | append: " | " | append: site.title %}
+    {% if seo_t_full.size > 100 and page.places.size > 5 %}
+      {% assign seo_t_5 = page.places | slice: 0, 5 | join: ", " %}
+      {% assign seo_t_rest5 = page.places.size | minus: 5 %}
+      {% assign seo_t_cand5 = page.title | append: " (" | append: seo_t_5 | append: " 외 " | append: seo_t_rest5 | append: "곳)" %}
+      {% assign seo_t_full5 = seo_t_cand5 | append: " | " | append: site.title %}
+      {% if seo_t_full5.size <= 100 %}
+        {% assign seo_title_page = seo_t_cand5 %}
+      {% else %}
+        {% assign seo_t_4 = page.places | slice: 0, 4 | join: ", " %}
+        {% assign seo_t_rest4 = page.places.size | minus: 4 %}
+        {% assign seo_title_page = page.title | append: " (" | append: seo_t_4 | append: " 외 " | append: seo_t_rest4 | append: "곳)" %}
+      {% endif %}
+    {% else %}
+      {% assign seo_title_page = seo_t_cand %}
+    {% endif %}
+  {% endif %}
   {% capture seo_html %}{% seo %}{% endcapture %}
   {% if has_places_meta %}
     {% assign seo_desc_old = page.description | escape %}
     {% assign seo_desc_new = seo_meta_desc | escape %}
     {% assign seo_html = seo_html | replace: seo_desc_old, seo_desc_new %}
+  {% endif %}
+  {% if seo_title_page != page.title %}
+    {% assign seo_t_esc = page.title | escape %}
+    {% assign seo_t_new_esc = seo_title_page | escape %}
+    {% assign seo_title_old = seo_t_esc | append: " | " | append: site.title %}
+    {% assign seo_title_new = seo_t_new_esc | append: " | " | append: site.title %}
+    {% assign seo_html = seo_html | replace: seo_title_old, seo_title_new %}
+    {% assign seo_og_old = 'property="og:title" content="' | append: seo_t_esc | append: '"' %}
+    {% assign seo_og_new = 'property="og:title" content="' | append: seo_t_new_esc | append: '"' %}
+    {% assign seo_html = seo_html | replace: seo_og_old, seo_og_new %}
+    {% assign seo_tw_old = 'property="twitter:title" content="' | append: seo_t_esc | append: '"' %}
+    {% assign seo_tw_new = 'property="twitter:title" content="' | append: seo_t_new_esc | append: '"' %}
+    {% assign seo_html = seo_html | replace: seo_tw_old, seo_tw_new %}
   {% endif %}
   {{ seo_html }}
   <meta name="naver-site-verification" content="87a5a91c2c4fad362ec4b02cd882b4aaf2afba92" />
@@ -48,6 +83,9 @@
   {% assign savings_n = site.posts | where: "group", "savings" | size %}
   {% assign car_n = site.posts | where: "group", "car" | size %}
   {% assign kids_n = site.posts | where: "group", "kids" | size %}
+  {% assign kids_play_n = site.posts | where: "group", "kids" | where: "subcat", "놀 곳·체험" | size %}
+  {% assign kids_view_n = site.posts | where: "group", "kids" | where: "subcat", "구경·관람" | size %}
+  {% assign kids_sport_n = site.posts | where: "group", "kids" | where: "subcat", "겨울 스포츠" | size %}
   {% assign health_n = site.posts | where: "group", "health" | size %}
   {% assign food_posts_all = site.posts | where: "group", "food" %}
   {% assign food_n = food_posts_all | size %}
@@ -84,7 +122,18 @@
       <ul class="side-nav" id="side-cats">
         <li><a href="{{ '/savings/' | relative_url }}" data-side="savings" class="{% if cur_group == 'savings' %}on{% endif %}"><span class="chev">›</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/></svg></span>생활 절약·지원금<span class="n">{{ savings_n }}</span></a></li>
         <li><a href="{{ '/car/' | relative_url }}" data-side="car" class="{% if cur_group == 'car' %}on{% endif %}"><span class="chev">›</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg></span>차량관리<span class="n">{{ car_n }}</span></a></li>
-        <li><a href="{{ '/kids/' | relative_url }}" data-side="kids" class="{% if cur_group == 'kids' %}on{% endif %}"><span class="chev">›</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0"/><path d="M9 9.5h.01"/><path d="M15 9.5h.01"/></svg></span>육아정보<span class="n">{{ kids_n }}</span></a></li>
+        <li class="has-sub" id="kids-nav">
+          <div class="side-row">
+            <button type="button" class="side-chev" id="kids-acc" aria-expanded="{% if cur_group == 'kids' %}true{% else %}false{% endif %}" aria-controls="kids-sub" aria-label="육아정보 세부 분류 펼치기">{% if cur_group == 'kids' %}∨{% else %}›{% endif %}</button>
+            <a href="{{ '/kids/' | relative_url }}" data-side="kids" class="{% if cur_group == 'kids' %}on{% endif %}"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0"/><path d="M9 9.5h.01"/><path d="M15 9.5h.01"/></svg></span>육아정보<span class="n">{{ kids_n }}</span></a>
+          </div>
+          <ul class="side-sub side-kids-list" id="kids-sub"{% unless cur_group == 'kids' %} hidden{% endunless %}>
+            <li><a href="{{ '/kids/' | relative_url }}" data-kids-link data-sub=""><span>전체</span><span class="n">{{ kids_n }}</span></a></li>
+            <li><a href="{{ '/kids/' | relative_url }}?sub=놀 곳·체험" data-kids-link data-sub="놀 곳·체험"><span>놀 곳·체험</span><span class="n">{{ kids_play_n }}</span></a></li>
+            <li><a href="{{ '/kids/' | relative_url }}?sub=구경·관람" data-kids-link data-sub="구경·관람"><span>구경·관람</span><span class="n">{{ kids_view_n }}</span></a></li>
+            <li><a href="{{ '/kids/' | relative_url }}?sub=겨울 스포츠" data-kids-link data-sub="겨울 스포츠"><span>겨울 스포츠</span><span class="n">{{ kids_sport_n }}</span></a></li>
+          </ul>
+        </li>
         <li class="has-sub" id="food-nav">
           <div class="side-row">
             <button type="button" class="side-chev" id="food-acc" aria-expanded="{% if cur_group == 'food' %}true{% else %}false{% endif %}" aria-controls="food-sub" aria-label="맛집공유 세부 지역 펼치기">{% if cur_group == 'food' %}∨{% else %}›{% endif %}</button>
